@@ -84,7 +84,8 @@ def main() -> int:
     if OUT.exists():
         old = json.loads(OUT.read_text(encoding="utf-8")).get("items", [])
     merged = {c["id"]: c for c in old}
-    merged.update({c["id"]: c for c in fresh})
+    for c in fresh:  # keep fields added later (the spoken version) when the feed repeats an item
+        merged[c["id"]] = {**merged.get(c["id"], {}), **c}
     items = sorted(merged.values(), key=lambda c: (c["date"], c["title"]), reverse=True)[:KEEP]
     if items == old:
         print("No new circulars.")

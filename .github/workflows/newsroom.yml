@@ -1,0 +1,86 @@
+name: Newsroom
+
+# Times are UTC. Lagos is UTC+1.
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # SEC circulars, every 6 hours
+    - cron: "35 8 * * *"     # business & economy (09:35 Lagos), shown at 10:30
+    - cron: "5 9 * * *"      # business retry, only if the first run failed
+    - cron: "50 15 * * *"    # politics & general (16:50 Lagos), shown at 17:45
+    - cron: "20 16 * * *"    # politics retry
+  push:
+    branches: [main]
+    paths: ["scripts/newsroom.py", ".github/workflows/newsroom.yml"]
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "business, politics or sec"
+        default: business
+
+permissions:
+  contents: read
+
+concurrency:
+  group: newsroom
+  cancel-in-progress: false
+
+jobs:
+  newsroom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      KOKORO_DIR: /home/runner/kokoro
+    steps:
+      - uses: actions/checkout@v4
+      - name: Which edition
+        id: which
+        run: |
+          case "${{ github.event.schedule }}" in
+            "23 */6 * * *") e=sec ;;
+            "35 8 * * *"|"5 9 * * *") e=business ;;
+            "50 15 * * *"|"20 16 * * *") e=politics ;;
+            *) e="${{ github.event.inputs.edition }}" ;;
+          esac
+          [ -z "$e" ] && e=all
+          echo "edition=$e" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the voice
+        run: pip install -q kokoro-onnx soundfile feedparser
+      - name: Cache the voice model
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/kokoro
+          key: kokoro-v1.0
+      - name: Download the voice model (first run only)
+        run: |
+          mkdir -p "$KOKORO_DIR"
+          cd "$KOKORO_DIR"
+          [ -s kokoro-v1.0.onnx ] || curl -fsSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -s voices-v1.0.bin ] || curl -fsSL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - name: SEC circulars
+        if: steps.which.outputs.edition == 'sec' || steps.which.outputs.edition == 'all'
+        continue-on-error: true
+        run: |
+          python scripts/fetch_sec.py
+          python scripts/newsroom.py sec
+      - name: Business and economy bulletin
+        if: steps.which.outputs.edition == 'business' || steps.which.outputs.edition == 'all'
+        run: python scripts/newsroom.py business
+      - name: Politics and general news bulletin
+        if: steps.which.outputs.edition == 'politics'
+        run: python scripts/newsroom.py politics
+      - name: Save
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain data)" ]; then
+            git config user.name "sadiq-planner bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data
+            git commit -m "Newsroom: ${{ steps.which.outputs.edition }}"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
