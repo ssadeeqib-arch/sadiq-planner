@@ -44,7 +44,6 @@ FEEDS = {
         ("BusinessDay", "https://businessday.ng/feed/"),
         ("Premium Times", "https://www.premiumtimesng.com/business/feed"),
         ("Punch", "https://punchng.com/topics/business/feed/"),
-        ("TheCable", "https://www.thecable.ng/category/business/feed"),
     ],
     "business_world": [
         ("BBC News", "https://feeds.bbci.co.uk/news/business/rss.xml"),
@@ -56,7 +55,7 @@ FEEDS = {
         ("Premium Times", "https://www.premiumtimesng.com/news/headlines/feed"),
         ("Punch", "https://punchng.com/topics/politics/feed/"),
         ("Channels TV", "https://www.channelstv.com/category/politics/feed/"),
-        ("TheCable", "https://www.thecable.ng/category/politics/feed"),
+        ("Vanguard", "https://www.vanguardngr.com/category/politics/feed/"),
         ("Premium Times", "https://www.premiumtimesng.com/feed"),
         ("Punch", "https://punchng.com/topics/news/feed/"),
     ],
@@ -79,6 +78,12 @@ POLITICS = re.compile(
     r"budget|appoint|sack|resign|defect|coalition|constitution",
     re.I,
 )
+# Stories that move the whole economy (or the country) are put first.
+PRIORITY = {
+    "business": re.compile(r"naira|inflation|\bcbn\b|central bank|interest rate|monetary policy|\bmpr\b|budget|\btax|crude|oil price|brent|\bgdp\b|reserves|exchange rate|\bsec\b|capital market|fuel price|petrol price|federal reserve|\bimf\b|world bank", re.I),
+    "politics": re.compile(r"tinubu|president|senate|national assembly|\binec\b|election|governor|security|supreme court|minister|budget|strike|\bnlc\b", re.I),
+}
+
 SKIP = re.compile(r"buy, sell or hold|where to invest|sponsored|advertorial|promo|giveaway|photos?:|video:|watch:|"
                   r"live updates|horoscope|recipe|quiz|opinion|editorial|column|letter to|podcast|transcript", re.I)
 
@@ -220,10 +225,10 @@ def dedupe(items: list[dict]) -> list[dict]:
     return out
 
 
-def rank(items: list[dict], pattern: re.Pattern, now: datetime, must_match: bool) -> list[dict]:
+def rank(items: list[dict], pattern: re.Pattern, now: datetime, must_match: bool, priority: re.Pattern | None = None) -> list[dict]:
     def score(it):
         text = f"{it['title']} {it['summary']} {it['cats']}"
-        hits = len(pattern.findall(text))
+        hits = len(pattern.findall(text)) + (4 if priority and priority.search(it["title"]) else 0)
         age_h = (now - datetime.fromisoformat(it["when"])).total_seconds() / 3600
         return hits * 2 + (3 if it["summary"] else -4) - age_h / 6
 
@@ -361,11 +366,11 @@ def build_edition(kind: str, now_local: datetime, status: list) -> dict | None:
     for hours in (30, 48, 72):
         since = now - timedelta(hours=hours)
         if kind == "business":
-            local = pick_varied(rank(collect("business_local", since, status), ECON, now, False), 5)
-            world = pick_varied(rank(collect("business_world", since, status), ECON, now, True), 3, per_source=1)
+            local = pick_varied(rank(collect("business_local", since, status), ECON, now, False, PRIORITY["business"]), 5)
+            world = pick_varied(rank(collect("business_world", since, status), ECON, now, True, PRIORITY["business"]), 3, per_source=1)
             stories = [("local", it) for it in local] + [("world", it) for it in world]
         else:
-            stories = [("local", it) for it in pick_varied(rank(collect("politics_local", since, status), POLITICS, now, True), 7)]
+            stories = [("local", it) for it in pick_varied(rank(collect("politics_local", since, status), POLITICS, now, True, PRIORITY["politics"]), 7)]
         if len(stories) >= 5:
             break
         status.append({"note": f"only {len(stories)} stories in {hours}h, widening"})
