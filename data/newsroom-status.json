@@ -1,0 +1,52 @@
+{
+ "business": {
+  "at": "2026-12-01T09:10:00+00:00",
+  "log": [
+   {
+    "feed": "https://nairametrics.com/feed/",
+    "ok": true,
+    "recent": 18
+   },
+   {
+    "feed": "https://businessday.ng/feed/",
+    "ok": true,
+    "recent": 5
+   },
+   {
+    "feed": "https://www.premiumtimesng.com/business/feed",
+    "ok": true,
+    "recent": 6
+   },
+   {
+    "feed": "https://punchng.com/topics/business/feed/",
+    "ok": true,
+    "recent": 29
+   },
+   {
+    "feed": "https://www.thecable.ng/category/business/feed",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+   },
+   {
+    "feed": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "ok": true,
+    "recent": 20
+   },
+   {
+    "feed": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+    "ok": true,
+    "recent": 29
+   },
+   {
+    "feed": "https://www.theguardian.com/business/economics/rss",
+    "ok": true,
+    "recent": 1
+   },
+   {
+    "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+    "ok": true,
+    "recent": 25
+   }
+  ]
+ }
+}

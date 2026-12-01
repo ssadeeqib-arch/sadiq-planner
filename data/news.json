@@ -1,0 +1,127 @@
+{
+ "editions": [
+  {
+   "id": "business-2026-12-01",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-01",
+   "publishAt": "2026-12-01T10:30:00+01:00",
+   "createdAt": "2026-12-01T09:09:55+00:00",
+   "items": [
+    {
+     "id": "0d1b59b25cad",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted",
+     "summary": "The Nigerian Exchange (NGX) has suspended its daily share price limits and associated trading halt mechanisms for companies making their debut through an initial public offering (IPO), a move that will allow Dangote Petroleum Refinery shares to trade freely on their first day of listing.",
+     "explain": "An initial public offering is when a company sells its shares to the public for the first time and lists on the stock exchange.",
+     "link": "https://nairametrics.com/2026/12/01/ngx-scraps-first-day-ipo-price-limits-dangote-refinery-shares-could-soar-unrestricted/"
+    },
+    {
+     "id": "67136a0b0da1",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "NGX gains N379 billion as Nigerian Breweries, Oando fuel market rebound",
+     "summary": "The Nigerian Exchange (NGX) opened the final trading day of November on a bullish note, as market capitalisation surged by N379.12 billion to close at N159.40 trillion.",
+     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+     "link": "https://nairametrics.com/2026/11/30/ngx-gains-n379-billion-as-nigerian-breweries-oando-fuel-market-rebound/"
+    },
+    {
+     "id": "8c3c112a342e",
+     "section": "local",
+     "source": "Premium Times",
+     "title": "Dangote Refinery completes allotment of 5.3 billion IPO shares worth N2.8 trillion",
+     "summary": "The offer attracted 3.7 million applications for 11.1 billion shares worth N5.9 trillion, the document said, with no application rejected as all orders were considered valid.",
+     "explain": null,
+     "link": "https://www.premiumtimesng.com/news/top-news/928973-dangote-refinery-completes-allotment-of-5-3-billion-ipo-shares-worth-n2-8-trillion.html"
+    },
+    {
+     "id": "550b83894f08",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "Afreximbank commits $1.45bn to Africa’s fertiliser self-sufficiency drive",
+     "summary": "The African Export-Import Bank (Afreximbank) has signed a $1.45 billion financing agreement with Angola-based AMUFERT (SU), S.A. to develop a read more Afreximbank commits $1.45bn to Africa’s fertiliser self-sufficiency drive",
+     "explain": null,
+     "link": "https://businessday.ng/news/article/afreximbank-commits-1-45bn-to-africas-fertiliser-self-sufficiency-drive/"
+    },
+    {
+     "id": "2990c2d6f9bc",
+     "section": "local",
+     "source": "Premium Times",
+     "title": "Nigeria’s GDP growth up 4.99% as services remain dominant",
+     "summary": "Industry and services strengthened in the third quarter, while oil production declined from the previous quarter, the NBS reports.",
+     "explain": "Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
+     "link": "https://www.premiumtimesng.com/business/business-news/929079-nigerias-gdp-growth-up-4-99-as-services-remain-dominant.html"
+    },
+    {
+     "id": "da1a479ad24d",
+     "section": "world",
+     "source": "The Guardian",
+     "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
+     "summary": "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.",
+     "explain": null,
+     "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
+    },
+    {
+     "id": "d01977eb6af0",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Treasury yields inch higher as investors await jobs data",
+     "summary": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
+     "explain": "A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
+     "link": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+    },
+    {
+     "id": "07affb468356",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "US warns of ‘significant deterioration in China’s investment climate’",
+     "summary": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
+     "explain": null,
+     "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Tuesday, the first of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted.",
+    "NGX gains N379 billion as Nigerian Breweries, Oando fuel market rebound.",
+    "Dangote Refinery completes allotment of 5.3 billion IPO shares worth N2.8 trillion.",
+    "We begin at home.",
+    "The Nigerian Exchange (NGX) has suspended its daily share price limits and associated trading halt mechanisms for companies making their debut through an initial public offering (IPO), a move that will allow Dangote Petroleum Refinery shares to trade freely on their first day of listing.",
+    "That's from Nairametrics.",
+    "In simple terms: An initial public offering is when a company sells its shares to the public for the first time and lists on the stock exchange.",
+    "Also at home.",
+    "The Nigerian Exchange (NGX) opened the final trading day of November on a bullish note, as market capitalisation surged by N379.12 billion to close at N159.40 trillion.",
+    "That's from Nairametrics.",
+    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+    "Still in Nigeria.",
+    "The offer attracted 3.7 million applications for 11.1 billion shares worth N5.9 trillion, the document said, with no application rejected as all orders were considered valid.",
+    "That's from Premium Times.",
+    "In other business news.",
+    "The African Export-Import Bank (Afreximbank) has signed a $1.45 billion financing agreement with Angola-based AMUFERT (SU), S.A. to develop a read more Afreximbank commits $1.45bn to Africa’s fertiliser self-sufficiency drive.",
+    "That's from BusinessDay.",
+    "Elsewhere at home.",
+    "Industry and services strengthened in the third quarter, while oil production declined from the previous quarter, the NBS reports.",
+    "That's from Premium Times.",
+    "In simple terms: Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
+    "Now, to the global economy.",
+    "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.",
+    "That's from The Guardian.",
+    "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
+    "That's from CNBC.",
+    "In simple terms: A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
+    "And finally.",
+    "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing.",
+    "That's from Al Jazeera.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-01.mp3",
+    "seconds": 213.3,
+    "voice": "af_heart"
+   }
+  }
+ ],
+ "updatedAt": "2026-12-01T09:11:41+00:00"
+}
