@@ -1,21 +1,16 @@
 name: Newsroom
 
-# Times are UTC. Lagos is UTC+1.
+# Runs every hour and builds whatever is due and still missing:
+#   business & economy from 09:30 Lagos (shown at 10:30), politics & general from 16:30 Lagos (shown at 17:45),
+#   and the spoken version of any new SEC circular. A missed hour is simply picked up by the next one.
 on:
   schedule:
-    - cron: "23 */6 * * *"   # SEC circulars, every 6 hours
-    - cron: "35 8 * * *"     # business & economy (09:35 Lagos), shown at 10:30
-    - cron: "5 9 * * *"      # business retry, only if the first run failed
-    - cron: "50 15 * * *"    # politics & general (16:50 Lagos), shown at 17:45
-    - cron: "20 16 * * *"    # politics retry
+    - cron: "17 * * * *"
+    - cron: "47 8,9,15,16 * * *"   # extra chances around the bulletin times
   push:
     branches: [main]
-    paths: ["scripts/newsroom.py", ".github/workflows/newsroom.yml"]
+    paths: ["scripts/newsroom.py", ".github/workflows/newsroom.yml", "data/requests/**"]
   workflow_dispatch:
-    inputs:
-      edition:
-        description: "business, politics or sec"
-        default: business
 
 permissions:
   contents: read
@@ -35,45 +30,34 @@ jobs:
       KOKORO_DIR: /home/runner/kokoro
     steps:
       - uses: actions/checkout@v4
-      - name: Which edition
-        id: which
-        run: |
-          case "${{ github.event.schedule }}" in
-            "23 */6 * * *") e=sec ;;
-            "35 8 * * *"|"5 9 * * *") e=business ;;
-            "50 15 * * *"|"20 16 * * *") e=politics ;;
-            *) e="${{ github.event.inputs.edition }}" ;;
-          esac
-          [ -z "$e" ] && e=all
-          echo "edition=$e" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Collect SEC circulars
+        continue-on-error: true
+        run: python scripts/fetch_sec.py
+      - name: What is due
+        id: plan
+        run: python scripts/newsroom.py plan
       - name: Install the voice
+        if: steps.plan.outputs.todo != ''
         run: pip install -q kokoro-onnx soundfile feedparser
       - name: Cache the voice model
+        if: steps.plan.outputs.todo != ''
         uses: actions/cache@v4
         with:
           path: /home/runner/kokoro
           key: kokoro-v1.0
       - name: Download the voice model (first run only)
+        if: steps.plan.outputs.todo != ''
         run: |
           mkdir -p "$KOKORO_DIR"
           cd "$KOKORO_DIR"
           [ -s kokoro-v1.0.onnx ] || curl -fsSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           [ -s voices-v1.0.bin ] || curl -fsSL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
-      - name: SEC circulars
-        if: steps.which.outputs.edition == 'sec' || steps.which.outputs.edition == 'all'
-        continue-on-error: true
-        run: |
-          python scripts/fetch_sec.py
-          python scripts/newsroom.py sec
-      - name: Business and economy bulletin
-        if: steps.which.outputs.edition == 'business' || steps.which.outputs.edition == 'all'
-        run: python scripts/newsroom.py business
-      - name: Politics and general news bulletin
-        if: steps.which.outputs.edition == 'politics'
-        run: python scripts/newsroom.py politics
+      - name: Build what is due
+        if: steps.plan.outputs.todo != ''
+        run: python scripts/newsroom.py auto
       - name: Save
         if: always()
         run: |
@@ -81,6 +65,6 @@ jobs:
             git config user.name "sadiq-planner bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data
-            git commit -m "Newsroom: ${{ steps.which.outputs.edition }}"
+            git commit -m "Newsroom: ${{ steps.plan.outputs.todo || 'SEC check' }}"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi

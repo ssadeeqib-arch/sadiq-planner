@@ -36,28 +36,38 @@ AUDIO_BASE = f"https://github.com/{REPO}/releases/download/{RELEASE}/"
 VOICE = os.environ.get("NEWS_VOICE", "af_heart")
 MODEL_DIR = Path(os.environ.get("KOKORO_DIR", Path.home() / ".cache" / "kokoro"))
 KEEP_EDITIONS = 16
-UA = "Mozilla/5.0 (compatible; sadiq-planner-newsroom/1.0; +https://ssadeeqib-arch.github.io/sadiq-planner/)"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
+# Each outlet: (name, feeds to try in order, primary?, domain for the Google News fallback, topic words for that fallback).
+# Primary outlets are the major ones Sadiq relies on; the rest only fill gaps.
+WP = lambda d, cat: [f"https://{d}/category/{cat}/feed/", f"https://{d}/feed/"]  # WordPress-style feeds
 FEEDS = {
     "business_local": [
-        ("Nairametrics", "https://nairametrics.com/feed/"),
-        ("BusinessDay", "https://businessday.ng/feed/"),
-        ("Premium Times", "https://www.premiumtimesng.com/business/feed"),
-        ("Punch", "https://punchng.com/topics/business/feed/"),
+        ("Channels TV", WP("www.channelstv.com", "business"), True, "channelstv.com", "business OR economy"),
+        ("TVC News", WP("www.tvcnews.tv", "business"), True, "tvcnews.tv", "business OR economy"),
+        ("Vanguard", WP("www.vanguardngr.com", "business"), True, "vanguardngr.com", "business OR economy"),
+        ("Leadership", WP("leadership.ng", "business"), True, "leadership.ng", "business OR economy"),
+        ("Daily Trust", WP("dailytrust.com", "business"), True, "dailytrust.com", "business OR economy"),
+        ("Blueprint", WP("blueprint.ng", "business"), True, "blueprint.ng", "business OR economy"),
+        ("Reuters", [], True, "reuters.com", "Nigeria"),
+        ("Nairametrics", ["https://nairametrics.com/feed/"], False, None, ""),
+        ("BusinessDay", ["https://businessday.ng/feed/"], False, None, ""),
     ],
     "business_world": [
-        ("BBC News", "https://feeds.bbci.co.uk/news/business/rss.xml"),
-        ("CNBC", "https://www.cnbc.com/id/100727362/device/rss/rss.html"),
-        ("The Guardian", "https://www.theguardian.com/business/economics/rss"),
-        ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
+        ("Reuters", [], True, "reuters.com", "economy OR markets OR oil OR \"central bank\" OR trade"),
+        ("Al Jazeera", ["https://www.aljazeera.com/xml/rss/all.xml"], True, "aljazeera.com", "economy"),
+        ("BBC News", ["https://feeds.bbci.co.uk/news/business/rss.xml"], False, None, ""),
+        ("CNBC", ["https://www.cnbc.com/id/100727362/device/rss/rss.html"], False, None, ""),
     ],
     "politics_local": [
-        ("Premium Times", "https://www.premiumtimesng.com/news/headlines/feed"),
-        ("Punch", "https://punchng.com/topics/politics/feed/"),
-        ("Channels TV", "https://www.channelstv.com/category/politics/feed/"),
-        ("Vanguard", "https://www.vanguardngr.com/category/politics/feed/"),
-        ("Premium Times", "https://www.premiumtimesng.com/feed"),
-        ("Punch", "https://punchng.com/topics/news/feed/"),
+        ("Channels TV", WP("www.channelstv.com", "politics"), True, "channelstv.com", "politics OR Tinubu OR Senate OR governor"),
+        ("TVC News", WP("www.tvcnews.tv", "politics"), True, "tvcnews.tv", "politics OR Tinubu OR Senate OR governor"),
+        ("Vanguard", WP("www.vanguardngr.com", "politics"), True, "vanguardngr.com", "politics OR Tinubu OR Senate OR governor"),
+        ("Leadership", WP("leadership.ng", "politics"), True, "leadership.ng", "politics OR Tinubu OR Senate OR governor"),
+        ("Daily Trust", WP("dailytrust.com", "politics"), True, "dailytrust.com", "politics OR Tinubu OR Senate OR governor"),
+        ("Blueprint", WP("blueprint.ng", "politics"), True, "blueprint.ng", "politics OR Tinubu OR Senate OR governor"),
+        ("Premium Times", ["https://www.premiumtimesng.com/news/headlines/feed"], False, None, ""),
+        ("Punch", ["https://punchng.com/topics/politics/feed/"], False, None, ""),
     ],
 }
 
@@ -180,34 +190,62 @@ def lead(desc: str, title: str) -> str:
     return out
 
 
-def collect(group: str, since: datetime, status: list) -> list[dict]:
+def google_news(site: str, words: str, hours: int) -> str:
+    from urllib.parse import quote
+
+    days = max(1, round(hours / 24))
+    q = f"site:{site} ({words}) when:{days}d" if words else f"site:{site} when:{days}d"
+    return f"https://news.google.com/rss/search?q={quote(q)}&hl=en-NG&gl=NG&ceid=NG:en"
+
+
+def parse_entries(raw: bytes, source: str, since: datetime, google: bool) -> list[dict]:
     import feedparser
 
+    out = []
+    for e in feedparser.parse(raw).entries[:80]:
+        t = e.get("published_parsed") or e.get("updated_parsed")
+        if not t:
+            continue
+        when = datetime(*t[:6], tzinfo=timezone.utc)
+        if when < since:
+            continue
+        title = clean_text(e.get("title", ""))
+        if google:
+            title = re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", title)  # "Headline - Reuters"
+        if not title or SKIP.search(title):
+            continue
+        summary = "" if google else lead(e.get("summary", "") or e.get("description", ""), title)
+        link = e.get("link", "")
+        if not link.startswith("https://"):
+            continue
+        out.append({"source": source, "title": title, "summary": summary, "link": link, "when": when.isoformat(),
+                    "cats": " ".join(c.get("term", "") for c in e.get("tags", []) or [])})
+    return out
+
+
+def collect(group: str, since: datetime, status: list) -> list[dict]:
+    hours = int((datetime.now(timezone.utc) - since).total_seconds() // 3600)
     items = []
-    for source, url in FEEDS[group]:
-        try:
-            parsed = feedparser.parse(fetch(url))
-            n = 0
-            for e in parsed.entries[:60]:
-                t = e.get("published_parsed") or e.get("updated_parsed")
-                if not t:
-                    continue
-                when = datetime(*t[:6], tzinfo=timezone.utc)
-                if when < since:
-                    continue
-                title = clean_text(e.get("title", ""))
-                if not title or SKIP.search(title):
-                    continue
-                summary = lead(e.get("summary", "") or e.get("description", ""), title)
-                link = e.get("link", "")
-                if not link.startswith("https://"):
-                    continue
-                items.append({"source": source, "title": title, "summary": summary, "link": link, "when": when.isoformat(),
-                              "cats": " ".join(c.get("term", "") for c in e.get("tags", []) or [])})
-                n += 1
-            status.append({"feed": url, "ok": True, "recent": n})
-        except Exception as ex:  # a broken feed must never stop the bulletin
-            status.append({"feed": url, "ok": False, "error": str(ex)[:200]})
+    for source, urls, primary, site, words in FEEDS[group]:
+        got: list[dict] = []
+        for url in urls:
+            try:
+                got = parse_entries(fetch(url), source, since, False)
+                status.append({"feed": url, "ok": True, "recent": len(got)})
+                if got:
+                    break
+            except Exception as ex:  # a broken feed must never stop the bulletin
+                status.append({"feed": url, "ok": False, "error": str(ex)[:160]})
+        if not got and site:
+            url = google_news(site, words, hours)
+            try:
+                got = parse_entries(fetch(url), source, since, True)
+                status.append({"feed": f"google:{site}", "ok": True, "recent": len(got)})
+            except Exception as ex:
+                status.append({"feed": f"google:{site}", "ok": False, "error": str(ex)[:160]})
+        for it in got:
+            it["primary"] = primary
+        items += got
     return items
 
 
@@ -229,8 +267,9 @@ def rank(items: list[dict], pattern: re.Pattern, now: datetime, must_match: bool
     def score(it):
         text = f"{it['title']} {it['summary']} {it['cats']}"
         hits = len(pattern.findall(text)) + (4 if priority and priority.search(it["title"]) else 0)
+        hits += 3 if it.get("primary") else 0
         age_h = (now - datetime.fromisoformat(it["when"])).total_seconds() / 3600
-        return hits * 2 + (3 if it["summary"] else -4) - age_h / 6
+        return hits * 2 + (3 if it["summary"] else (0 if it.get("primary") else -4)) - age_h / 6
 
     pool = [it for it in items if not must_match or pattern.search(f"{it['title']} {it['summary']} {it['cats']}")]
     return dedupe(sorted(pool, key=score, reverse=True))
@@ -366,7 +405,7 @@ def build_edition(kind: str, now_local: datetime, status: list) -> dict | None:
     for hours in (30, 48, 72):
         since = now - timedelta(hours=hours)
         if kind == "business":
-            local = pick_varied(rank(collect("business_local", since, status), ECON, now, False, PRIORITY["business"]), 5)
+            local = pick_varied(rank(collect("business_local", since, status), ECON, now, True, PRIORITY["business"]), 5)
             world = pick_varied(rank(collect("business_world", since, status), ECON, now, True, PRIORITY["business"]), 3, per_source=1)
             stories = [("local", it) for it in local] + [("world", it) for it in world]
         else:
@@ -438,6 +477,7 @@ def build_edition(kind: str, now_local: datetime, status: list) -> dict | None:
         segs.append(("And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq.", 0.6))
 
     publish_at = now_local.replace(hour=10 if kind == "business" else 17, minute=30 if kind == "business" else 45, second=0, microsecond=0)
+    publish_at = max(publish_at, now_local.replace(microsecond=0))  # built late: out straight away
     ed_id = f"{kind}-{now_local.date().isoformat()}"
     return {
         "id": ed_id,
@@ -561,9 +601,42 @@ def write_status(kind: str, status: list):
     STATUS.write_text(json.dumps(old, indent=1), encoding="utf-8")
 
 
+DUE_FROM = {"business": (8, 30), "politics": (15, 30)}  # Lagos time from which each bulletin may be built
+
+
+def plan() -> list[str]:
+    """Which bulletins are due and still missing today. Each run of the hourly job builds only those."""
+    now = datetime.now(LAGOS)
+    news = load_news()
+    todo = []
+    for kind, (h, m) in DUE_FROM.items():
+        if (now.hour, now.minute) < (h, m):
+            continue
+        ed_id = f"{kind}-{now.date().isoformat()}"
+        if not any(e["id"] == ed_id and e.get("audio") for e in news["editions"]):
+            todo.append(kind)
+    if SEC.exists():
+        cutoff = (now - timedelta(days=21)).date().isoformat()
+        if any(not c.get("audio") and c["date"] >= cutoff for c in json.loads(SEC.read_text(encoding="utf-8"))["items"]):
+            todo.append("sec")
+    return todo
+
+
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "business"
     force = "--force" in sys.argv
     if what == "sec":
         sys.exit(run_sec())
+    if what == "plan":
+        todo = plan()
+        print(" ".join(todo))
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write(f"todo={' '.join(todo)}\n")
+        sys.exit(0)
+    if what == "auto":
+        code = 0
+        for kind in plan():
+            code |= run_sec() if kind == "sec" else run_edition(kind, False)
+        sys.exit(code)
     sys.exit(run_edition(what, force))
