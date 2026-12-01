@@ -48,5 +48,70 @@
     "recent": 25
    }
   ]
+ },
+ "politics": {
+  "at": "2026-12-01T21:29:46+00:00",
+  "log": [
+   {
+    "feed": "https://www.channelstv.com/category/politics/feed/",
+    "ok": true,
+    "recent": 0
+   },
+   {
+    "feed": "https://www.channelstv.com/feed/",
+    "ok": true,
+    "recent": 9
+   },
+   {
+    "feed": "https://www.tvcnews.tv/category/politics/feed/",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   {
+    "feed": "https://www.tvcnews.tv/feed/",
+    "ok": true,
+    "recent": 10
+   },
+   {
+    "feed": "https://www.vanguardngr.com/category/politics/feed/",
+    "ok": true,
+    "recent": 15
+   },
+   {
+    "feed": "https://leadership.ng/category/politics/feed/",
+    "ok": true,
+    "recent": 10
+   },
+   {
+    "feed": "https://dailytrust.com/category/politics/feed/",
+    "ok": true,
+    "recent": 0
+   },
+   {
+    "feed": "https://dailytrust.com/feed/",
+    "ok": true,
+    "recent": 13
+   },
+   {
+    "feed": "https://blueprint.ng/category/politics/feed/",
+    "ok": true,
+    "recent": 0
+   },
+   {
+    "feed": "https://blueprint.ng/feed/",
+    "ok": true,
+    "recent": 20
+   },
+   {
+    "feed": "https://www.premiumtimesng.com/news/headlines/feed",
+    "ok": true,
+    "recent": 15
+   },
+   {
+    "feed": "https://punchng.com/topics/politics/feed/",
+    "ok": true,
+    "recent": 30
+   }
+  ]
  }
 }
