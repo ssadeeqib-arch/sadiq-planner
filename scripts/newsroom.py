@@ -278,7 +278,8 @@ def rank(items: list[dict], pattern: re.Pattern, now: datetime, must_match: bool
 def pick_varied(ranked: list[dict], n: int, per_source: int = 2) -> list[dict]:
     out, count = [], {}
     for it in ranked:
-        if count.get(it["source"], 0) >= per_source:
+        limit = per_source if it.get("primary") else 1  # backup outlets only fill gaps
+        if count.get(it["source"], 0) >= limit:
             continue
         out.append(it)
         count[it["source"]] = count.get(it["source"], 0) + 1
