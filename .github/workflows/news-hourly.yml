@@ -1,15 +1,15 @@
-name: Newsroom
+name: News hourly
 
 # Runs every hour and builds whatever is due and still missing:
 #   business & economy from 09:30 Lagos (shown at 10:30), politics & general from 16:30 Lagos (shown at 17:45),
 #   and the spoken version of any new SEC circular. A missed hour is simply picked up by the next one.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,37 * * * *"
     - cron: "47 8,9,15,16 * * *"   # extra chances around the bulletin times
   push:
     branches: [main]
-    paths: ["scripts/newsroom.py", ".github/workflows/newsroom.yml", "data/requests/**"]
+    paths: ["scripts/newsroom.py", ".github/workflows/news-hourly.yml", "data/requests/**"]
   workflow_dispatch:
 
 permissions:
