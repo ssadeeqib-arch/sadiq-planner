@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-02",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-02",
+   "publishAt": "2026-12-02T17:45:00+01:00",
+   "createdAt": "2026-12-02T15:51:23+00:00",
+   "items": [
+    {
+     "id": "f1982cc7a0d4",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027: Lagos police, INEC, other security agencies move to strengthen election security",
+     "summary": "The Lagos state Police Command and the Independent National Electoral Commission (INEC) have called for stronger collaboration, intelligence sharing and coordinated security operations among security …",
+     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+     "link": "https://blueprint.ng/2027-lagos-police-inec-other-security-agencies-move-to-strengthen-election-security/"
+    },
+    {
+     "id": "dac08fb36c41",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Kano governor speaks on seeking Tinubu’s intervention in Supreme Court judgment",
+     "summary": "Kano State Governor, Abba Kabir Yusuf, has denied seeking President Bola Tinubu’s intervention in the Supreme Court judgment that upheld his election, describing reports suggesting …",
+     "explain": null,
+     "link": "https://blueprint.ng/kano-governor-speaks-on-seeking-tinubus-intervention-in-supreme-court-judgment/"
+    },
+    {
+     "id": "b2dd84978716",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Court sacks SDP presidential candidate; ‘My mandate intact,’ Adebayo reacts",
+     "summary": "Court nullified the nomination of Dr. Adewole Adebayo as candidate of Social Democratic Party, SDP, for the 2027 presidential election",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/court-sacks-sdp-presidential-candidate-my-mandate-intact-adebayo-reacts/"
+    },
+    {
+     "id": "a50238ece2ea",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Senate Passes Revised N66.46trn 2026 Budget, Approves Extra N150.9bn For INEC",
+     "summary": "The Senate has passed a revised N66.46 trillion 2026 budget, approving an additional N150.9 billion for the Independent National Electoral Commission (INEC) to support preparations for the 2027 general elections.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/senate-passes-revised-n66-46trn-2026-budget-approves-extra-n150-9bn-for-inec/"
+    },
+    {
+     "id": "5466a3bb712f",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Senate Confirms Six INEC Commissioner Nominees Ahead Of 2027 Elections",
+     "summary": "The Senate has confirmed the appointments of six nominees as commissioners of the Independent National Electoral Commission (INEC), as preparations gather momentum for the 2027 general elections.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/senate-confirms-six-inec-commissioner-nominees-ahead-of-2027-elections/"
+    },
+    {
+     "id": "015b1eaea7fb",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "[UPDATED] Senate Screens Six INEC Commissioners, RECs Nominated By Tinubu",
+     "summary": "Before the commencement of the screening exercise, a lawmaker from Bayelsa State, Sen. Seriake Dickson, raised concerns, describing as unusual the submission of the nominations barely six weeks before a consequential general election.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/02/senate-screens-six-inec-commissioners-recs-nominated-by-tinubu/"
+    },
+    {
+     "id": "7996eae6a0e0",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Wike Dismisses Opposition Coalition, Defends Bid To Lead Tinubu Campaigns In Imo, Kwara",
+     "summary": "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has dismissed moves by opposition political parties to unite against President Bola Ahmed Tinubu ahead of the 2027 general elections, describing the proposed coalition as an alliance unlikely to succeed because of conflicting presidential ambitions among its leading figures.",
+     "explain": null,
+     "link": "https://leadership.ng/wike-dismisses-opposition-coalition-defends-bid-to-lead-tinubu-campaigns-in-imo-kwara/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Wednesday, the second of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027: Lagos police, INEC, other security agencies move to strengthen election security.",
+    "Kano governor speaks on seeking Tinubu’s intervention in Supreme Court judgment.",
+    "Court sacks SDP presidential candidate; ‘My mandate intact,’ Adebayo reacts.",
+    "We begin with this.",
+    "The Lagos state Police Command and the Independent National Electoral Commission (INEC) have called for stronger collaboration, intelligence sharing and coordinated security operations among security ….",
+    "That's from Blueprint.",
+    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+    "In other news.",
+    "Kano State Governor, Abba Kabir Yusuf, has denied seeking President Bola Tinubu’s intervention in the Supreme Court judgment that upheld his election, describing reports suggesting ….",
+    "That's from Blueprint.",
+    "Also today.",
+    "Court nullified the nomination of Dr. Adewole Adebayo as candidate of Social Democratic Party, SDP, for the 2027 presidential election.",
+    "That's from Vanguard.",
+    "Elsewhere.",
+    "The Senate has passed a revised N66.46 trillion 2026 budget, approving an additional N150.9 billion for the Independent National Electoral Commission (INEC) to support preparations for the 2027 general elections.",
+    "That's from TVC News.",
+    "Meanwhile.",
+    "The Senate has confirmed the appointments of six nominees as commissioners of the Independent National Electoral Commission (INEC), as preparations gather momentum for the 2027 general elections.",
+    "That's from TVC News.",
+    "In another development.",
+    "Before the commencement of the screening exercise, a lawmaker from Bayelsa State, Sen. Seriake Dickson, raised concerns, describing as unusual the submission of the nominations barely six weeks before a consequential general election.",
+    "That's from Channels TV.",
+    "And finally.",
+    "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has dismissed moves by opposition political parties to unite against President Bola Ahmed Tinubu ahead of the 2027 general elections, describing the proposed coalition as an alliance unlikely to succeed because of conflicting presidential ambitions among its leading figures.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-02.mp3",
+    "seconds": 171.1,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-02",
    "kind": "business",
    "title": "Business & Economy",
@@ -353,5 +461,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-02T08:47:59+00:00"
+ "updatedAt": "2026-12-02T15:53:07+00:00"
 }
