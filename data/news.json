@@ -1,6 +1,128 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-02",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-02",
+   "publishAt": "2026-12-02T10:30:00+01:00",
+   "createdAt": "2026-12-02T08:47:00+00:00",
+   "items": [
+    {
+     "id": "5fda9d94a963",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "NGX starts December in the red as banking stocks erase N357 billion",
+     "summary": "The Nigerian Exchange (NGX) opened the month of December on a bearish note, with equity investors losing N357.46 billion in market capitalisation as profit-taking dragged key stock benchmarks lower.",
+     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+     "link": "https://nairametrics.com/2026/12/02/ngx-starts-december-in-the-red-as-banking-stocks-erase-n357-billion/"
+    },
+    {
+     "id": "9fd0a5552401",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Naira extends November slide, loses more ground to dollar at N1,382/$",
+     "summary": "The naira extended its depreciation against the US dollar on Tuesday, December 1, closing at N1,382/$ on the Nigerian Foreign Exchange Market (NFEM) as pressure on the currency carried into the new month.",
+     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+     "link": "https://nairametrics.com/2026/12/02/naira-extends-november-slide-loses-more-ground-to-dollar-at-n1382/"
+    },
+    {
+     "id": "00871940a59a",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Shettima Arrives NGX For Listing Of Dangote Refinery Shares",
+     "summary": "Vice-President Kashim Shettima has arrived at the Nigerian Exchange (NGX) in Lagos for the official listing of Dangote Petroleum Refinery and Petrochemicals on the capital market.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/shettima-arrives-ngx-for-listing-of-dangote-refinery-shares/"
+    },
+    {
+     "id": "803626fa17a6",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Private sector credit hits N84.83 trillion as CBN rate cuts begin to bite",
+     "summary": "Nigeria’s credit to the private sector rose 14 per cent year-on-year to N84.83 trillion in October 2026, even as overall domestic credit contracted, according to …",
+     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+     "link": "https://blueprint.ng/private-sector-credit-hits-n84-83-trillion-as-cbn-rate-cuts-begin-to-bite/"
+    },
+    {
+     "id": "6d98df79ea51",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Economic expert backs VAT modification, urges government to fix CNG access",
+     "summary": "An economic expert, Dr Aliyu Ilias has described the federal government’s modification of Value Added Tax (VAT) and other taxes as a good move, but …",
+     "explain": "Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
+     "link": "https://blueprint.ng/economic-expert-backs-vat-modification-urges-government-to-fix-cng-access/"
+    },
+    {
+     "id": "9ddd368aba4e",
+     "section": "world",
+     "source": "Reuters",
+     "title": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1VXUHR6YmRlem5DMUFyYnZjOW5QU1d3V3JCaWw4anVIZ1BMY2RqVkw1a0F6VXAtTmkzTkNBMzJERmwyYnViYVZrVmp1WVMweVdNbWVITElvNzcweEwtTVR6RFN2cmFWb3dhSENOOFJvSXpsQ3pHM2F2bkl3T0ZCYlpyMThGeEgzb1dwekJuc0tpOTNnOEdRWXliS3dFVld4VUN0YjhoX0tnMEVNWXVxU3FqUXNWbVRnLV9qYnpRLThLcjA?oc=5"
+    },
+    {
+     "id": "83b0ac99c862",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "France strike puts wages and students’ futures in the spotlight",
+     "summary": "Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss"
+    },
+    {
+     "id": "ff1a5d92515c",
+     "section": "world",
+     "source": "CNBC",
+     "title": "China restricts exports of humanoid robots — and underlying tech",
+     "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Wednesday, the second of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "NGX starts December in the red as banking stocks erase N357 billion.",
+    "Naira extends November slide, loses more ground to dollar at N1,382/$.",
+    "Shettima Arrives NGX For Listing Of Dangote Refinery Shares.",
+    "We begin at home.",
+    "The Nigerian Exchange (NGX) opened the month of December on a bearish note, with equity investors losing N357.46 billion in market capitalisation as profit-taking dragged key stock benchmarks lower.",
+    "That's from Nairametrics.",
+    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+    "Also at home.",
+    "The naira extended its depreciation against the US dollar on Tuesday, December 1, closing at N1,382/$ on the Nigerian Foreign Exchange Market (NFEM) as pressure on the currency carried into the new month.",
+    "That's from Nairametrics.",
+    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+    "Still in Nigeria.",
+    "Vice-President Kashim Shettima has arrived at the Nigerian Exchange (NGX) in Lagos for the official listing of Dangote Petroleum Refinery and Petrochemicals on the capital market.",
+    "That's from TVC News.",
+    "In other business news.",
+    "Nigeria’s credit to the private sector rose 14 per cent year-on-year to N84.83 trillion in October 2026, even as overall domestic credit contracted, according to ….",
+    "That's from Blueprint.",
+    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+    "Elsewhere at home.",
+    "An economic expert, Dr Aliyu Ilias has described the federal government’s modification of Value Added Tax (VAT) and other taxes as a good move, but ….",
+    "That's from Blueprint.",
+    "In simple terms: Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
+    "Now, to the global economy.",
+    "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom.",
+    "That's from Reuters.",
+    "Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+    "That's from CNBC.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-02.mp3",
+    "seconds": 191.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-01",
    "kind": "politics",
    "title": "Politics & General News",
@@ -231,5 +353,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-01T21:30:36+00:00"
+ "updatedAt": "2026-12-02T08:47:59+00:00"
 }
