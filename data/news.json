@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-03",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-03",
+   "publishAt": "2026-12-03T17:45:00+01:00",
+   "createdAt": "2026-12-03T14:41:48+00:00",
+   "items": [
+    {
+     "id": "d898c6b454dd",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Tinubu stood by Yar’Adua, Buhari; while Atiku fought them – Shettima tells Katsina residents",
+     "summary": "Vice President Kashim Shettima on Wednesday revealed how President Bola Tinubu has been standing by the late Presidents Umaru Yar'Adua and Muhammadu Buhari families, contrasting him with \"some of the people\" who claim loyalty to the Yar'Adua family but \"took Umar Yar'Adua to the court\".",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/tinubu-stood-by-yaradua-buhari-while-atiku-fought-them-shettima-tells-katsina-residents/"
+    },
+    {
+     "id": "cff25853c3ac",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: APC National chairman Yilwatda rejects Rainbow Coalition in Plateau",
+     "summary": "The National Chairman of the All Progressives Congress (APC), Prof. Nentawe Yilwatda, has ruled out the Rainbow Coalition arrangement for governorship and legislative elections in …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-apc-national-chairman-yilwatda-rejects-rainbow-coalition-in-plateau/"
+    },
+    {
+     "id": "4f690ec0735b",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Atiku Rejects INEC’s Use Of Form EEC8A, Says It Has No Legal Authority",
+     "summary": "Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has called on the Independent National Electoral Commission (INEC) to immediately withdraw Form EEC8A from its preparations for the 2027 presidential election, questioning the legal authority behind its introduction.",
+     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+     "link": "https://leadership.ng/2027-atiku-rejects-inecs-use-of-form-eec8a-says-it-has-no-legal-authority/"
+    },
+    {
+     "id": "e26bbe1e5bc3",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "ADC in Abuja, Kabiyesi in Kwara: Inside Two Worlds of Tinubu’s Aide",
+     "summary": "In Abuja, he is Colonel Nurudeen Alowonle Yusuf, the Aide-de-Camp (ADC) to President Bola Tinubu, a military officer entrusted with responsibilities within the immediate security circle of Nigeria’s number one citizen.",
+     "explain": null,
+     "link": "https://dailytrust.com/adc-in-abuja-kabiyesi-in-kwara-inside-two-worlds-of-tinubus-aide/"
+    },
+    {
+     "id": "2fa0bafc5285",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Atiku asks INEC to withdraw form EEC8A",
+     "summary": "Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has demanded the immediate withdrawal of Form EEC8A from INEC’s preparations for the 2027 presidential election.",
+     "explain": null,
+     "link": "https://dailytrust.com/atiku-asks-inec-to-withdraw-form-eec8a/"
+    },
+    {
+     "id": "4601d122cf37",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: GIFWIL founder Sarah Umahi joins Tinubu ’s APC campaign council",
+     "summary": "Founder of the Global Initiative for Women in Leadership (GIFWIL), Lady Sarah Hipson Umahi, has been appointed a member of the Security and Intelligence Unit …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-gifwil-founder-sarah-umahi-joins-tinubu-s-apc-campaign-council/"
+    },
+    {
+     "id": "99b729c9c707",
+     "section": "local",
+     "source": "Leadership",
+     "title": "INEC Must Open Up To Regain Public Confidence – Bugaje",
+     "summary": "The vice presidential candidate of the Social Democratic Party (SDP), Dr. Usman Bugaje, has said many Nigerians do not trust the Independent National Electoral Commission (INEC) because of a huge trust deficit built up since the 2023 elections, insisting that INEC must open up to regain public confidence.",
+     "explain": null,
+     "link": "https://leadership.ng/inec-must-open-up-to-regain-public-confidence-bugaje/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Thursday, the third of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Tinubu stood by Yar’Adua, Buhari; while Atiku fought them – Shettima tells Katsina residents.",
+    "2027 elections: APC National chairman Yilwatda rejects Rainbow Coalition in Plateau.",
+    "2027: Atiku Rejects INEC’s Use Of Form EEC8A, Says It Has No Legal Authority.",
+    "We begin with this.",
+    "Vice President Kashim Shettima on Wednesday revealed how President Bola Tinubu has been standing by the late Presidents Umaru Yar'Adua and Muhammadu Buhari families, contrasting him with \"some of the people\" who claim loyalty to the Yar'Adua family but \"took Umar Yar'Adua to the court\".",
+    "That's from Vanguard.",
+    "In other news.",
+    "The National Chairman of the All Progressives Congress (APC), Prof. Nentawe Yilwatda, has ruled out the Rainbow Coalition arrangement for governorship and legislative elections in ….",
+    "That's from Blueprint.",
+    "Also today.",
+    "Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has called on the Independent National Electoral Commission (INEC) to immediately withdraw Form EEC8A from its preparations for the 2027 presidential election, questioning the legal authority behind its introduction.",
+    "That's from Leadership.",
+    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+    "Elsewhere.",
+    "In Abuja, he is Colonel Nurudeen Alowonle Yusuf, the Aide-de-Camp (ADC) to President Bola Tinubu, a military officer entrusted with responsibilities within the immediate security circle of Nigeria’s number one citizen.",
+    "That's from Daily Trust.",
+    "Meanwhile.",
+    "Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has demanded the immediate withdrawal of Form EEC8A from INEC’s preparations for the 2027 presidential election.",
+    "That's from Daily Trust.",
+    "In another development.",
+    "Founder of the Global Initiative for Women in Leadership (GIFWIL), Lady Sarah Hipson Umahi, has been appointed a member of the Security and Intelligence Unit ….",
+    "That's from Blueprint.",
+    "And finally.",
+    "The vice presidential candidate of the Social Democratic Party (SDP), Dr. Usman Bugaje, has said many Nigerians do not trust the Independent National Electoral Commission (INEC) because of a huge trust deficit built up since the 2023 elections, insisting that INEC must open up to regain public confidence.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-03.mp3",
+    "seconds": 178.6,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-03",
    "kind": "business",
    "title": "Business & Economy",
@@ -580,5 +688,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-03T08:07:54+00:00"
+ "updatedAt": "2026-12-03T14:43:34+00:00"
 }
