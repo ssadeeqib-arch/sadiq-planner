@@ -1,6 +1,125 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-03",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-03",
+   "publishAt": "2026-12-03T10:30:00+01:00",
+   "createdAt": "2026-12-03T08:05:48+00:00",
+   "items": [
+    {
+     "id": "d37c52e9701f",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Dangote Refinery listing propels NGX market cap to record N229.7 trillion",
+     "summary": "The Nigerian Exchange (NGX) equities market reached a milestone on Wednesday, December 2, 2026, as total market capitalisation surged to an all-time high of N229.71 trillion.",
+     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+     "link": "https://nairametrics.com/2026/12/02/dangote-refinery-listing-propels-ngx-market-cap-to-record-n229-7-trillion/"
+    },
+    {
+     "id": "91996368c8f5",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Federal Government, World Bank Clear 26 States for NG-CARES 2.0 Participation",
+     "summary": "The federal government and the World Bank have cleared 26 states to participate in the second phase of the Nigeria Community Action for Resilience and Economic Stimulus Programme, NG-CARES 2.0.",
+     "explain": null,
+     "link": "https://leadership.ng/federal-government-world-bank-clear-26-states-for-ng-cares-2-0-participation/"
+    },
+    {
+     "id": "9039983bb426",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports",
+     "summary": "The Nigerian Export Promotion Council (NEPC) and DHL International Nigeria Limited have launched an export capacity-building initiative... read more NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports",
+     "explain": null,
+     "link": "https://businessday.ng/news/article/nepc-dhl-target-1250-smes-with-export-training-initiative-to-boost-non-oil-exports/"
+    },
+    {
+     "id": "22e9e203c733",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Electricity: 66% Of Band A Consumers Get Less Than Eight Hours Of Power – CADEF",
+     "summary": "The Executive Director of CADEF, Chiso Ndukwe, disclosed this during her appearance on Channels Television's Sunrise Daily programme on Wednesday, where she presented findings from the organisation's survey on electricity affordability, accessibility and consumer experiences.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/03/electricity-66-of-band-a-consumers-get-less-than-eight-hours-of-power-cadef/"
+    },
+    {
+     "id": "43cb27a824d9",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Nigerians can now access pension services from home – PenCom",
+     "summary": "Nigerians can now register for pensions, update their personal details and transfer their Retirement Savings Accounts (RSAs) without visiting pension offices, following the launch of a new digital platform by the National Pension Commission (PenCom).",
+     "explain": null,
+     "link": "https://dailytrust.com/nigerians-can-now-access-pension-services-from-home-pencom/"
+    },
+    {
+     "id": "cd4764b05bbc",
+     "section": "world",
+     "source": "Reuters",
+     "title": "German fuel price cap will only slow pump price rises, economy minister says",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNFRhby1QaE1sb3gxa25xMVN6ek85N0lJTFNSSVR0V2pZejUwdGFQQ085ZVFlX2t0NWpaUHN6Tms5VXZwaWFNdmE2Ync2UFdCYlpHSy1vLUtEbXFoZ3FxMHN6VEdRZW5USW5zRjlxbWc0V1pudFF6TmdBZ1ZwQzlGNmNaczZVam9LUVpnQTh2OE1VZw?oc=5"
+    },
+    {
+     "id": "e9c7ed4b310f",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Trump pardons boxing legend Joe Louis over tax issues",
+     "summary": "Louis, who defended his heavyweight title 25 times, was 'one of the Greatest Boxing Champions of All Time', Trump said.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
+    },
+    {
+     "id": "9300133d4ff0",
+     "section": "world",
+     "source": "BBC News",
+     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+     "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Thursday, the third of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Dangote Refinery listing propels NGX market cap to record N229.7 trillion.",
+    "Federal Government, World Bank Clear 26 States for NG-CARES 2.0 Participation.",
+    "NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports.",
+    "We begin at home.",
+    "The Nigerian Exchange (NGX) equities market reached a milestone on Wednesday, December 2, 2026, as total market capitalisation surged to an all-time high of N229.71 trillion.",
+    "That's from Nairametrics.",
+    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+    "Also at home.",
+    "The federal government and the World Bank have cleared 26 states to participate in the second phase of the Nigeria Community Action for Resilience and Economic Stimulus Programme, NG-CARES 2.0.",
+    "That's from Leadership.",
+    "Still in Nigeria.",
+    "The Nigerian Export Promotion Council (NEPC) and DHL International Nigeria Limited have launched an export capacity-building initiative... read more NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports.",
+    "That's from BusinessDay.",
+    "In other business news.",
+    "The Executive Director of CADEF, Chiso Ndukwe, disclosed this during her appearance on Channels Television's Sunrise Daily programme on Wednesday, where she presented findings from the organisation's survey on electricity affordability, accessibility and consumer experiences.",
+    "That's from Channels TV.",
+    "Elsewhere at home.",
+    "Nigerians can now register for pensions, update their personal details and transfer their Retirement Savings Accounts (RSAs) without visiting pension offices, following the launch of a new digital platform by the National Pension Commission (PenCom).",
+    "That's from Daily Trust.",
+    "Now, to the global economy.",
+    "German fuel price cap will only slow pump price rises, economy minister says.",
+    "That's from Reuters.",
+    "Louis, who defended his heavyweight title 25 times, was 'one of the Greatest Boxing Champions of All Time', Trump said.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-03.mp3",
+    "seconds": 178.6,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-02",
    "kind": "politics",
    "title": "Politics & General News",
@@ -461,5 +580,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-02T15:53:07+00:00"
+ "updatedAt": "2026-12-03T08:07:54+00:00"
 }
