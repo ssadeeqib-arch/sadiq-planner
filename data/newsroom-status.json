@@ -1,6 +1,6 @@
 {
  "business": {
-  "at": "2026-12-03T08:06:29+00:00",
+  "at": "2026-12-04T08:41:40+00:00",
   "log": [
    {
     "feed": "https://www.channelstv.com/category/business/feed/",
@@ -15,7 +15,7 @@
    {
     "feed": "https://www.tvcnews.tv/category/business/feed/",
     "ok": true,
-    "recent": 6
+    "recent": 5
    },
    {
     "feed": "https://www.vanguardngr.com/category/business/feed/",
@@ -24,8 +24,8 @@
    },
    {
     "feed": "https://leadership.ng/category/business/feed/",
-    "ok": false,
-    "error": "The read operation timed out"
+    "ok": true,
+    "recent": 0
    },
    {
     "feed": "https://leadership.ng/feed/",
@@ -50,17 +50,17 @@
    {
     "feed": "https://blueprint.ng/feed/",
     "ok": true,
-    "recent": 20
+    "recent": 18
    },
    {
     "feed": "google:reuters.com",
     "ok": true,
-    "recent": 24
+    "recent": 31
    },
    {
     "feed": "https://nairametrics.com/feed/",
     "ok": true,
-    "recent": 20
+    "recent": 19
    },
    {
     "feed": "https://businessday.ng/feed/",
@@ -80,12 +80,12 @@
    {
     "feed": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "ok": true,
-    "recent": 21
+    "recent": 19
    },
    {
     "feed": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
     "ok": true,
-    "recent": 30
+    "recent": 29
    }
   ]
  },

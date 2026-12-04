@@ -1,6 +1,128 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-04",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-04",
+   "publishAt": "2026-12-04T10:30:00+01:00",
+   "createdAt": "2026-12-04T08:41:30+00:00",
+   "items": [
+    {
+     "id": "07d646bf8f5d",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "CBN introduces three-tier FX dealer categories, sets N20bn capital for non-banks",
+     "summary": "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation for participants in the Nigerian foreign exchange (FX) market, setting minimum capital requirements of N20 billion and N10 billion for two categories of non-bank authorised dealers.",
+     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+     "link": "https://www.vanguardngr.com/2026/12/cbn-introduces-three-tier-fx-dealer-categories-sets-n20bn-capital-for-non-banks/"
+    },
+    {
+     "id": "52a7b75f857c",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "CBN ‘s 3-tier FX framework sets N20 billion, N10 billion capital for non-bank dealers",
+     "summary": "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation framework for participants in the Nigerian Foreign Exchange Market (NFEM), setting minimum share capital …",
+     "explain": "The Nigerian Foreign Exchange Market is the official market where banks and big companies buy and sell dollars.",
+     "link": "https://blueprint.ng/cbn-s-3-tier-fx-framework-sets-n20-billion-n10-billion-capital-for-non-bank-dealers/"
+    },
+    {
+     "id": "6d4ee217ee10",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "CBN restructures FX market, introduces 3 dealer categories",
+     "summary": "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/cbn-restructures-fx-market-introduces-3-dealer-categories/"
+    },
+    {
+     "id": "abaabad27dd1",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Ododo approves N940.18 billion 2027 budget, prioritises infrastructure, pensioners’ welfare",
+     "summary": "The Kogi state governor, Alhaji Ahmed Usman Ododo, has approved a proposed ₦940.18 billion 2027 budget estimate, with emphasis on capital expenditure, infrastructure development, human …",
+     "explain": null,
+     "link": "https://blueprint.ng/ododo-approves-n940-18-billion-2027-budget-prioritises-infrastructure-pensioners-welfare/"
+    },
+    {
+     "id": "79955c4bb622",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Nigeria’s GDP Rebounds 53.4% To $386.67bn, Becomes Africa’s Third-Largest Economy – IMPI",
+     "summary": "Nigeria’s economy has recorded a 53.4 per cent rebound in dollar-denominated Gross Domestic Product (GDP) from its 2024 low, reclaiming its position as Africa’s third-largest economy, according to the Independent Media and Policy Initiative (IMPI).",
+     "explain": "Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
+     "link": "https://www.tvcnews.tv/nigerias-gdp-rebounds-53-4-to-386-67bn-becomes-africas-third-largest-economy-impi/"
+    },
+    {
+     "id": "1378d28890b0",
+     "section": "world",
+     "source": "CNBC",
+     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+     "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+     "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+    },
+    {
+     "id": "945fb32cd3fb",
+     "section": "world",
+     "source": "Reuters",
+     "title": "India central bank sees no systemic risk in gold loans, urges restraint on auctions",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2VhZjhvY2tZU1hwQmxHZjhja0pzOUtRNkJhSDJDMEgzbHFhV0xIVm9PaXVuX1Vka01FR2o5RGlEYXZUdzExVUJuN1VTbzdRM182ejI3R1FPZWdHZ0FqMTFKWmduYzdVREV0SXFjWUg4dGcyZmhwd0NsblRDTDhxT2lwQVd2UGZYMXNiYkxBZDJwT1FId0p2MnRXZkNodlZEMHVXWl9KeWFBSm1mSHVXS0I4ZW1ZWnRwUHp1ajE5OHVydw?oc=5"
+    },
+    {
+     "id": "cda033464aeb",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+     "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Friday, the fourth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "CBN introduces three-tier FX dealer categories, sets N20bn capital for non-banks.",
+    "CBN ‘s 3-tier FX framework sets N20 billion, N10 billion capital for non-bank dealers.",
+    "CBN restructures FX market, introduces 3 dealer categories.",
+    "We begin at home.",
+    "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation for participants in the Nigerian foreign exchange (FX) market, setting minimum capital requirements of N20 billion and N10 billion for two categories of non-bank authorised dealers.",
+    "That's from Vanguard.",
+    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+    "Also at home.",
+    "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation framework for participants in the Nigerian Foreign Exchange Market (NFEM), setting minimum share capital ….",
+    "That's from Blueprint.",
+    "In simple terms: The Nigerian Foreign Exchange Market is the official market where banks and big companies buy and sell dollars.",
+    "Still in Nigeria.",
+    "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "The Kogi state governor, Alhaji Ahmed Usman Ododo, has approved a proposed ₦940.18 billion 2027 budget estimate, with emphasis on capital expenditure, infrastructure development, human ….",
+    "That's from Blueprint.",
+    "Elsewhere at home.",
+    "Nigeria’s economy has recorded a 53.4 per cent rebound in dollar-denominated Gross Domestic Product (GDP) from its 2024 low, reclaiming its position as Africa’s third-largest economy, according to the Independent Media and Policy Initiative (IMPI).",
+    "That's from TVC News.",
+    "In simple terms: Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
+    "Now, to the global economy.",
+    "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+    "That's from CNBC.",
+    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+    "India central bank sees no systemic risk in gold loans, urges restraint on auctions.",
+    "That's from Reuters.",
+    "And finally.",
+    "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
+    "That's from Al Jazeera.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-04.mp3",
+    "seconds": 201.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-03",
    "kind": "politics",
    "title": "Politics & General News",
@@ -688,5 +810,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-03T14:43:34+00:00"
+ "updatedAt": "2026-12-04T08:42:39+00:00"
 }
