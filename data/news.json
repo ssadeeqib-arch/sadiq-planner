@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-05",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-05",
+   "publishAt": "2026-12-05T17:45:00+01:00",
+   "createdAt": "2026-12-05T14:41:09+00:00",
+   "items": [
+    {
+     "id": "afba3bf69535",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "APC, ADC tackle Obasanjo over call on Tinubu, Atiku to quit race",
+     "summary": "Former President Olusegun Obasanjo’s call on President Bola Ahmed Tinubu and former Vice President Atiku Abubakar to abandon their 2027 presidential ambitions and allow younger leaders to emerge has triggered sharp reactions from the All Progressives Congress (APC) and the African Democratic Congress (ADC).",
+     "explain": null,
+     "link": "https://dailytrust.com/apc-adc-tackle-obasanjo-over-call-on-tinubu-atiku-to-quit-race/"
+    },
+    {
+     "id": "8663da24cc82",
+     "section": "local",
+     "source": "TVC News",
+     "title": "2027: Shettima Departs Abuja For APC Presidential Campaign Rally In Delta",
+     "summary": "Vice President Kashim Shettima has departed Abuja for Asaba, Delta State, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 2027 election.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/2027-shettima-departs-abuja-for-apc-presidential-campaign-rally-in-delta/"
+    },
+    {
+     "id": "aa5bf0f38364",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Court Sacks Isa Ashiru As ADC Governorship Candidate In Kaduna",
+     "summary": "The Federal High Court sitting in Kaduna has ordered the Independent National Electoral Commission (INEC) to remove Isa Mohammed Ashiru as the African Democratic Congress (ADC) governorship candidate for the 2027 election in Kaduna State.",
+     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+     "link": "https://leadership.ng/court-sacks-isa-ashiru-as-adc-governorship-candidate-in-kaduna/"
+    },
+    {
+     "id": "eb64b93ad381",
+     "section": "local",
+     "source": "TVC News",
+     "title": "2027: Situation Room Accuses ADC, NDC of Plot To Discredit INEC, Judiciary",
+     "summary": "The Situation Room on the 2027 Elections, a coalition of 100 civil society organisations, has accused the African Democratic Congress (ADC) and the Nigeria Democratic Congress (NDC) of orchestrating what it described as a calculated campaign to undermine public confidence in the Independent National Electoral Commission (INEC) and the Judiciary ahead of the 2027 general …",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/2027-situation-room-accuses-adc-ndc-of-plot-to-discredit-inec-judiciary/"
+    },
+    {
+     "id": "e3694dcfe556",
+     "section": "local",
+     "source": "Leadership",
+     "title": "‘I Might Withdraw Support For Tinubu If Obasanjo Endorses Him’ — Oshiomhole",
+     "summary": "Senator Adams Oshiomhole, representing Edo North, has threatened to withdraw his support for President Bola Tinubu if former President Olusegun Obasanjo publicly endorses him for the 2027 presidential election.",
+     "explain": null,
+     "link": "https://leadership.ng/i-might-withdraw-support-for-tinubu-if-obasanjo-endorses-him-oshiomhole/"
+    },
+    {
+     "id": "30995948c1f6",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Okpebholo explains why he wears Tinubu’s cap; insists he’ll resign if president loses re-election",
+     "summary": "Okpebholo also stood by his earlier pledge to resign as governor if Tinubu fails to secure re-election, saying he was confident of the President’s chances.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/okpebholo-explains-why-he-wears-tinubus-cap-insists-hell-resign-if-president-loses-re-election/"
+    },
+    {
+     "id": "6c23c0079e6e",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Kaduna: Ashiru challenges court judgment, says name in ADC register",
+     "summary": "The African Democratic Congress (ADC) governorship candidate in Kaduna State, Isa Mohammed Ashiru, has rejected the Federal High Court judgment ordering the Independent National Electoral Commission (INEC) to remove his name from the list of candidates for the 2027 governorship election, describing the decision as difficult to comprehend in view of the documentary evidence presented before the court.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/kaduna-ashiru-challenges-court-judgment-says-name-in-adc-register/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Saturday, the fifth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "APC, ADC tackle Obasanjo over call on Tinubu, Atiku to quit race.",
+    "2027: Shettima Departs Abuja For APC Presidential Campaign Rally In Delta.",
+    "Court Sacks Isa Ashiru As ADC Governorship Candidate In Kaduna.",
+    "We begin with this.",
+    "Former President Olusegun Obasanjo’s call on President Bola Ahmed Tinubu and former Vice President Atiku Abubakar to abandon their 2027 presidential ambitions and allow younger leaders to emerge has triggered sharp reactions from the All Progressives Congress (APC) and the African Democratic Congress (ADC).",
+    "That's from Daily Trust.",
+    "In other news.",
+    "Vice President Kashim Shettima has departed Abuja for Asaba, Delta State, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 2027 election.",
+    "That's from TVC News.",
+    "Also today.",
+    "The Federal High Court sitting in Kaduna has ordered the Independent National Electoral Commission (INEC) to remove Isa Mohammed Ashiru as the African Democratic Congress (ADC) governorship candidate for the 2027 election in Kaduna State.",
+    "That's from Leadership.",
+    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+    "Elsewhere.",
+    "The Situation Room on the 2027 Elections, a coalition of 100 civil society organisations, has accused the African Democratic Congress (ADC) and the Nigeria Democratic Congress (NDC) of orchestrating what it described as a calculated campaign to undermine public confidence in the Independent National Electoral Commission (INEC) and the Judiciary ahead of the 2027 general ….",
+    "That's from TVC News.",
+    "Meanwhile.",
+    "Senator Adams Oshiomhole, representing Edo North, has threatened to withdraw his support for President Bola Tinubu if former President Olusegun Obasanjo publicly endorses him for the 2027 presidential election.",
+    "That's from Leadership.",
+    "In another development.",
+    "Okpebholo also stood by his earlier pledge to resign as governor if Tinubu fails to secure re-election, saying he was confident of the President’s chances.",
+    "That's from Vanguard.",
+    "And finally.",
+    "The African Democratic Congress (ADC) governorship candidate in Kaduna State, Isa Mohammed Ashiru, has rejected the Federal High Court judgment ordering the Independent National Electoral Commission (INEC) to remove his name from the list of candidates for the 2027 governorship election, describing the decision as difficult to comprehend in view of the documentary evidence presented before the court.",
+    "That's from Vanguard.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-05.mp3",
+    "seconds": 191.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-05",
    "kind": "business",
    "title": "Business & Economy",
@@ -1038,5 +1146,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-05T08:43:03+00:00"
+ "updatedAt": "2026-12-05T14:42:36+00:00"
 }

@@ -90,7 +90,7 @@
   ]
  },
  "politics": {
-  "at": "2026-12-04T14:41:46+00:00",
+  "at": "2026-12-05T14:41:19+00:00",
   "log": [
    {
     "feed": "https://www.channelstv.com/category/politics/feed/",
@@ -145,12 +145,12 @@
    {
     "feed": "https://www.premiumtimesng.com/news/headlines/feed",
     "ok": true,
-    "recent": 6
+    "recent": 5
    },
    {
     "feed": "https://punchng.com/topics/politics/feed/",
     "ok": true,
-    "recent": 30
+    "recent": 29
    }
   ]
  }
