@@ -1,6 +1,6 @@
 {
  "business": {
-  "at": "2026-12-04T08:41:40+00:00",
+  "at": "2026-12-05T08:41:20+00:00",
   "log": [
    {
     "feed": "https://www.channelstv.com/category/business/feed/",
@@ -15,12 +15,12 @@
    {
     "feed": "https://www.tvcnews.tv/category/business/feed/",
     "ok": true,
-    "recent": 5
+    "recent": 4
    },
    {
     "feed": "https://www.vanguardngr.com/category/business/feed/",
     "ok": true,
-    "recent": 9
+    "recent": 1
    },
    {
     "feed": "https://leadership.ng/category/business/feed/",
@@ -50,17 +50,17 @@
    {
     "feed": "https://blueprint.ng/feed/",
     "ok": true,
-    "recent": 18
+    "recent": 20
    },
    {
     "feed": "google:reuters.com",
     "ok": true,
-    "recent": 31
+    "recent": 9
    },
    {
     "feed": "https://nairametrics.com/feed/",
     "ok": true,
-    "recent": 19
+    "recent": 20
    },
    {
     "feed": "https://businessday.ng/feed/",
@@ -70,7 +70,7 @@
    {
     "feed": "google:reuters.com",
     "ok": true,
-    "recent": 79
+    "recent": 80
    },
    {
     "feed": "https://www.aljazeera.com/xml/rss/all.xml",
@@ -85,7 +85,7 @@
    {
     "feed": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
     "ok": true,
-    "recent": 29
+    "recent": 25
    }
   ]
  },

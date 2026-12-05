@@ -1,6 +1,127 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-05",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-05",
+   "publishAt": "2026-12-05T10:30:00+01:00",
+   "createdAt": "2026-12-05T08:41:09+00:00",
+   "items": [
+    {
+     "id": "6d4ee217ee10",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "CBN restructures FX market, introduces 3 dealer categories",
+     "summary": "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
+     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+     "link": "https://www.vanguardngr.com/2026/12/cbn-restructures-fx-market-introduces-3-dealer-categories/"
+    },
+    {
+     "id": "5f1fb75353af",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Zamfara Gov Presents N798.2bn 2027 Budget, Bets N607.76bn On Capital Projects",
+     "summary": "Zamfara State Governor, Dauda Lawal, on Friday presented a proposed budget of N798.20 billion for the 2027 fiscal year to the State House of Assembly, committing 76.1 per cent of the entire budget to capital expenditure in what he described as a decisive push to rebuild infrastructure, strengthen security and revive the economy.",
+     "explain": null,
+     "link": "https://leadership.ng/zamfara-gov-presents-n798-2bn-2027-budget-bets-n607-76bn-on-capital-projects/"
+    },
+    {
+     "id": "e53b8ef71836",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "NGX adds N4.25 trillion in single day to hit all-time high of N233.92 trillion market cap",
+     "summary": "The Nigerian equity market closed the trading week on a strong bullish note on Friday, December 4, 2026, as market capitalization expanded by N4.25 trillion (+1.85%) to hit an all-time high of N233.92 trillion from Thursday's N229.67 trillion.",
+     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+     "link": "https://nairametrics.com/2026/12/04/ngx-adds-n4-25-trillion-in-single-day-to-hit-all-time-high-of-n233-92-trillion-market-cap/"
+    },
+    {
+     "id": "2b4524ea3e0b",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Oborevwori Signs N1.27trn 2027 Delta Budget Into Law",
+     "summary": "Delta State governor, Sheriff Oborevwori, has signed the N1.27 trillion 2027 Appropriation Bill into law, with a major focus on infrastructure development, economic growth and improved welfare.",
+     "explain": null,
+     "link": "https://leadership.ng/oborevwori-signs-n1-27trn-2027-delta-budget-into-law/"
+    },
+    {
+     "id": "4484b869697a",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Governor Lawal Presents N798.2bn Zamfara 2027 Budget Proposal",
+     "summary": "He urged ministries, departments and agencies to ensure transparency, accountability and strict compliance with procurement procedures in the implementation of the budget.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/05/governor-lawal-presents-n798-2bn-zamfara-2027-budget-proposal/"
+    },
+    {
+     "id": "bdb7478cff31",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Brazil's trade surplus rises 33% as higher oil prices boost exports",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUtvY1BDS000WFoyZ2dONVZKamxjUUMwRUl5YWRUTTE5M3Z5SlZJaldvM1RPMVM2T0gwVmFPUWtxNGlMMWUzY3hmNEFocDBKdnVkZi1SZElpZUdBSmZoUEVwTUowUG1PajFxTVRfckwtdzFUYVJ6NmZPOW1uTV84SUIzQTFkWGkwMmVhZnB5S3FtR2I2Z0dmSVZmZ2hWU2VCNlRNRFEyNHhRVkE1UGtqckJqOA?oc=5"
+    },
+    {
+     "id": "1378d28890b0",
+     "section": "world",
+     "source": "CNBC",
+     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+     "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+     "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+    },
+    {
+     "id": "d30471c9f18e",
+     "section": "world",
+     "source": "BBC News",
+     "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+     "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Saturday, the fifth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "CBN restructures FX market, introduces 3 dealer categories.",
+    "Zamfara Gov Presents N798.2bn 2027 Budget, Bets N607.76bn On Capital Projects.",
+    "NGX adds N4.25 trillion in single day to hit all-time high of N233.92 trillion market cap.",
+    "We begin at home.",
+    "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
+    "That's from Vanguard.",
+    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+    "Also at home.",
+    "Zamfara State Governor, Dauda Lawal, on Friday presented a proposed budget of N798.20 billion for the 2027 fiscal year to the State House of Assembly, committing 76.1 per cent of the entire budget to capital expenditure in what he described as a decisive push to rebuild infrastructure, strengthen security and revive the economy.",
+    "That's from Leadership.",
+    "Still in Nigeria.",
+    "The Nigerian equity market closed the trading week on a strong bullish note on Friday, December 4, 2026, as market capitalization expanded by N4.25 trillion (+1.85%) to hit an all-time high of N233.92 trillion from Thursday's N229.67 trillion.",
+    "That's from Nairametrics.",
+    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+    "In other business news.",
+    "Delta State governor, Sheriff Oborevwori, has signed the N1.27 trillion 2027 Appropriation Bill into law, with a major focus on infrastructure development, economic growth and improved welfare.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "He urged ministries, departments and agencies to ensure transparency, accountability and strict compliance with procurement procedures in the implementation of the budget.",
+    "That's from Channels TV.",
+    "Now, to the global economy.",
+    "Brazil's trade surplus rises 33% as higher oil prices boost exports.",
+    "That's from Reuters.",
+    "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+    "That's from CNBC.",
+    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+    "And finally.",
+    "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-05.mp3",
+    "seconds": 211.6,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-04",
    "kind": "politics",
    "title": "Politics & General News",
@@ -917,5 +1038,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-04T14:42:47+00:00"
+ "updatedAt": "2026-12-05T08:43:03+00:00"
 }
