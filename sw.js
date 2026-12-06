@@ -1,7 +1,7 @@
 /* Sadiq planner service worker — makes the app open quickly and work offline. */
-const VERSION = "sadiq-planner-v1.9.1";
+const VERSION = "sadiq-planner-v1.9.2";
 const SHELL = "sadiq-planner-" + VERSION;
-const PRECACHE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/favicon-48.png", "icons/icon-96.png"];
+const PRECACHE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/favicon-48.png", "icons/icon-96.png", "icons/badge-96.png"];
 /** On a slow connection, don't wait longer than this for the newest version before opening the saved one. */
 const NETWORK_WAIT_MS = 4000;
 
