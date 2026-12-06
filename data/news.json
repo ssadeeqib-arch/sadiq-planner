@@ -1,6 +1,126 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-06",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-06",
+   "publishAt": "2026-12-06T10:30:00+01:00",
+   "createdAt": "2026-12-06T08:41:08+00:00",
+   "items": [
+    {
+     "id": "9767971ecb9a",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds",
+     "summary": "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden.",
+     "explain": "Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
+     "link": "https://nairametrics.com/2026/12/06/delayed-vat-refunds-weigh-more-heavily-on-small-businesses-imf-study-finds/"
+    },
+    {
+     "id": "2fbbd90daa20",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Zamfara: Lawal Presents ₦798.2bn 2027 Budget, Allocates 76% To Capital Projects",
+     "summary": "Zamfara State Governor, Dauda Lawal, has presented a proposed ₦798.2 billion budget for the 2027 fiscal year to the State House of Assembly, with 76.1 per cent earmarked for capital expenditure.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/zamfara-lawal-presents-%e2%82%a6798-2bn-2027-budget-allocates-76-to-capital-projects/"
+    },
+    {
+     "id": "5088603d6a21",
+     "section": "local",
+     "source": "Leadership",
+     "title": "NESG: Only 28% Of 2025 Human Capital Budget Spent, Urges NASS Oversight",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXJUTHZHQVhFQjZLdklYb2s5M3QtWlg5MlNYNDhDbDI5R2YwNlE3YmNNS3Mta2h2T1ZhQVJDdEZ2YW94OTdKb2oyYlZuUGhBQmhpUXhIY2JWdGUyNEc1UUZEU3lRMHpESDcxRWF2SXJNcjdSSGFvTEx4WTJaUkRxWnN2MUM4aXpUZ29TdU9zRTFYc3BMaHc?oc=5"
+    },
+    {
+     "id": "546c2bff67fe",
+     "section": "local",
+     "source": "Leadership",
+     "title": "FACT CHECK: Obasanjo Wrong On $147bn Debt, 1979 Naira Rate, Right On Debt Cut",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2FaLXVMOEQyYzViRXdvRU5DUWhLc2syUUY3ZFd0YmRuWDU0Wk5JS01sX2QxODVkMzk3dzVGT0l4aHdJWFUxUUs0MUtJQVZHZHJMTTQ3ZnQ5X25CZkNfLVl0VldneFJIdVN6SjQ3SmYyTmpEcm1sWVpWdHBwdlBabXkxSkcwSER0RmNxS1RYYjE5MVZUNnRzWTN1UzI?oc=5"
+    },
+    {
+     "id": "2063ed8d768b",
+     "section": "local",
+     "source": "TVC News",
+     "title": "NNPC Signs China Deal For Proposed Technical Partnership On Port Harcourt, Warri Refineries",
+     "summary": "The Nigerian National Petroleum Company Limited (NNPC) has signed a collaboration agreement with the Sanjiang-New Future Consortium in China for a proposed technical equity partnership to revive and operate the Port Harcourt and Warri refineries.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/nnpc-signs-china-deal-for-proposed-technical-partnership-on-port-harcourt-warri-refineries/"
+    },
+    {
+     "id": "050a90a91ba0",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+     "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss"
+    },
+    {
+     "id": "fe1da93a8472",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Xtrackers II J.P. Morgan USD Emerging Markets Bond UCITS 2D ETF (XUEM.DE) | Stock Price & Latest News",
+     "summary": "",
+     "explain": "A bond is a loan that investors give to a government or company, which pays them interest and returns the money at a set date.",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zWHdUSVhqNUttYmN3NFlkZ1podEVQTTJtRWJaQWU4My1DSmpqYWhxOHV5cnRkNVNtN0hOQ1M0T3dRZ3JOOGFvakpuN0JRMXlrakFJMjcxa0tNZw?oc=5"
+    },
+    {
+     "id": "12f4b5e913a2",
+     "section": "world",
+     "source": "BBC News",
+     "title": "People going without heating due to 'diabolical' price of oil",
+     "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Sunday, the sixth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds.",
+    "Zamfara: Lawal Presents ₦798.2bn 2027 Budget, Allocates 76% To Capital Projects.",
+    "NESG: Only 28% Of 2025 Human Capital Budget Spent, Urges NASS Oversight.",
+    "We begin at home.",
+    "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden.",
+    "That's from Nairametrics.",
+    "In simple terms: Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
+    "Also at home.",
+    "Zamfara State Governor, Dauda Lawal, has presented a proposed ₦798.2 billion budget for the 2027 fiscal year to the State House of Assembly, with 76.1 per cent earmarked for capital expenditure.",
+    "That's from TVC News.",
+    "Still in Nigeria.",
+    "NESG: Only 28% Of 2025 Human Capital Budget Spent, Urges NASS Oversight.",
+    "That's from Leadership.",
+    "In other business news.",
+    "FACT CHECK: Obasanjo Wrong On $147bn Debt, 1979 Naira Rate, Right On Debt Cut.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "The Nigerian National Petroleum Company Limited (NNPC) has signed a collaboration agreement with the Sanjiang-New Future Consortium in China for a proposed technical equity partnership to revive and operate the Port Harcourt and Warri refineries.",
+    "That's from TVC News.",
+    "Now, to the global economy.",
+    "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+    "That's from Al Jazeera.",
+    "Xtrackers II J.P. Morgan USD Emerging Markets Bond UCITS 2D ETF (XUEM.DE) | Stock Price & Latest News.",
+    "That's from Reuters.",
+    "In simple terms: A bond is a loan that investors give to a government or company, which pays them interest and returns the money at a set date.",
+    "And finally.",
+    "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-06.mp3",
+    "seconds": 171.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-05",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1146,5 +1266,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-05T14:42:36+00:00"
+ "updatedAt": "2026-12-06T08:43:07+00:00"
 }
