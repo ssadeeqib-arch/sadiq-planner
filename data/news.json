@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-06",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-06",
+   "publishAt": "2026-12-06T17:45:00+01:00",
+   "createdAt": "2026-12-06T14:40:59+00:00",
+   "items": [
+    {
+     "id": "aa22c3072dd2",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Signs Bill Increasing FCT High Court Judges To 100",
+     "summary": "President Bola Tinubu has signed into law a bill sponsored by the Deputy Speaker of the House of Representatives, Benjamin Kalu, to increase the number of judges in the High Court of the Federal Capital Territory (FCT), Abuja, from 75 to 100.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-signs-bill-increasing-fct-high-court-judges-to-100/"
+    },
+    {
+     "id": "c75f95a85189",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "MOCK ELECTION: INEC’s readiness under scrutiny as CSOs, others flag gaps",
+     "summary": "Following the mock election conducted by the Independent National Electoral Commission (INEC) on November 28, 2026, Civil Society Organisations (CSOs) and election stakeholders have raised concerns over the Commission’s preparedness for the 2027 general elections, particularly regarding the functionality of its electoral technology, logistics and voter mobilisation.",
+     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+     "link": "https://www.vanguardngr.com/2026/12/mock-election-inecs-readiness-under-scrutiny-as-csos-others-flag-gaps/"
+    },
+    {
+     "id": "029c1a7015bf",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Nasarawa APC governorship candidate Wadada promises to revive Obi oil exploration",
+     "summary": "The All Progressives Congress (APC) governorship candidate in Nasarawa state, Senator Ahmed Aliyu Wadada, has promised to revive the oil exploration activities in Obi Local …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-nasarawa-apc-governorship-candidate-wadada-promises-to-revive-obi-oil-exploration/"
+    },
+    {
+     "id": "c3844d6cfdc4",
+     "section": "local",
+     "source": "Leadership",
+     "title": "‘No Atiku, No Election’: ADC Chieftain Issues Strong Warning Ahead Of 2027",
+     "summary": "A chieftain of the African Democratic Congress (ADC) in Yobe State, Alhaji Adamu Maina Waziri, has declared that there will be no presidential election in Nigeria in 2027 if former Vice President Atiku Abubakar is prevented from contesting.",
+     "explain": null,
+     "link": "https://leadership.ng/no-atiku-no-election-adc-chieftain-issues-strong-warning-ahead-of-2027/"
+    },
+    {
+     "id": "cf6846aa517c",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027 Elections Face Credibility Crisis Over Insecurity, Low Trust In INEC – NDI",
+     "summary": "International election observers have warned that Nigeria’s January 16, 2027 general election risks a credibility crisis amid widespread insecurity, political violence, declining public confidence in electoral institutions and concerns over the country’s preparedness for the polls.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-elections-face-credibility-crisis-over-insecurity-low-trust-in-inec-ndi/"
+    },
+    {
+     "id": "447814c0ffa9",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "2027: Election won’t hold if Atiku is not On the Ballot – Waziri",
+     "summary": "The African Democratic Congress (ADC) leader in Yobe State, Alhaji Adamu Maina Waziri, has insisted that the party’s presidential candidate, Atiku Abubakar, must contest the 2027 presidential election, declaring that there would be no election if he is excluded.",
+     "explain": null,
+     "link": "https://dailytrust.com/2027-election-wont-hold-if-atiku-is-not-on-the-ballot-waziri/"
+    },
+    {
+     "id": "3c0154b71eb1",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 polls: Makinde promises to reset Nigeria, tackle insecurity, hunger",
+     "summary": "The presidential candidate of the Allied People’s Movement (APM), Engr. Oluseyi Abiodun Makinde, has promised to reset Nigeria’s economy, tackle insecurity and address the growing …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-polls-makinde-promises-to-reset-nigeria-tackle-insecurity-hunger/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Sunday, the sixth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Tinubu Signs Bill Increasing FCT High Court Judges To 100.",
+    "MOCK ELECTION: INEC’s readiness under scrutiny as CSOs, others flag gaps.",
+    "2027 elections: Nasarawa APC governorship candidate Wadada promises to revive Obi oil exploration.",
+    "We begin with this.",
+    "President Bola Tinubu has signed into law a bill sponsored by the Deputy Speaker of the House of Representatives, Benjamin Kalu, to increase the number of judges in the High Court of the Federal Capital Territory (FCT), Abuja, from 75 to 100.",
+    "That's from TVC News.",
+    "In other news.",
+    "Following the mock election conducted by the Independent National Electoral Commission (INEC) on November 28, 2026, Civil Society Organisations (CSOs) and election stakeholders have raised concerns over the Commission’s preparedness for the 2027 general elections, particularly regarding the functionality of its electoral technology, logistics and voter mobilisation.",
+    "That's from Vanguard.",
+    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+    "Also today.",
+    "The All Progressives Congress (APC) governorship candidate in Nasarawa state, Senator Ahmed Aliyu Wadada, has promised to revive the oil exploration activities in Obi Local ….",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "A chieftain of the African Democratic Congress (ADC) in Yobe State, Alhaji Adamu Maina Waziri, has declared that there will be no presidential election in Nigeria in 2027 if former Vice President Atiku Abubakar is prevented from contesting.",
+    "That's from Leadership.",
+    "Meanwhile.",
+    "International election observers have warned that Nigeria’s January 16, 2027 general election risks a credibility crisis amid widespread insecurity, political violence, declining public confidence in electoral institutions and concerns over the country’s preparedness for the polls.",
+    "That's from Leadership.",
+    "In another development.",
+    "The African Democratic Congress (ADC) leader in Yobe State, Alhaji Adamu Maina Waziri, has insisted that the party’s presidential candidate, Atiku Abubakar, must contest the 2027 presidential election, declaring that there would be no election if he is excluded.",
+    "That's from Daily Trust.",
+    "And finally.",
+    "The presidential candidate of the Allied People’s Movement (APM), Engr. Oluseyi Abiodun Makinde, has promised to reset Nigeria’s economy, tackle insecurity and address the growing ….",
+    "That's from Blueprint.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-06.mp3",
+    "seconds": 184.8,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-06",
    "kind": "business",
    "title": "Business & Economy",
@@ -1266,5 +1374,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-06T08:43:07+00:00"
+ "updatedAt": "2026-12-06T14:42:21+00:00"
 }
