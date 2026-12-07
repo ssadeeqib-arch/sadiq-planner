@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-07",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-07",
+   "publishAt": "2026-12-07T17:45:00+01:00",
+   "createdAt": "2026-12-07T14:41:52+00:00",
+   "items": [
+    {
+     "id": "71b0d48b1ec0",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: APC Seeks 2.3m Votes For Tinubu In Ogun",
+     "summary": "The Director-General of the All Progressives Congress (APC) Presidential Campaign Council, Senator Abdulaziz Yari, has challenged Ogun state residents to deliver at least 2.3 million votes for President Bola Tinubu in the 2027 presidential election.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-apc-seeks-2-3m-votes-for-tinubu-in-ogun/"
+    },
+    {
+     "id": "2d50d42a514a",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Kwara APC Chairman Tackles Wike Over Attack On Governor AbdulRazaq",
+     "summary": "The chairman of the All Progressives Congress(APC) in Kwara State, Prince Sunday Fagbemi, on Monday, criticised the minister of the Federal Capital Territory (FCT), Abuja, Nyesom Wike, for attacking the Kwara State governor, AbdulRahman AbdulRazaq, describing the minister as a man with bloated ego.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-kwara-apc-chairman-tackles-wike-over-attack-on-governor-abdulrazaq/"
+    },
+    {
+     "id": "3cc816d2a8f6",
+     "section": "local",
+     "source": "Premium Times",
+     "title": "NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections",
+     "summary": "The opposition party claimed it gathered that the INEC's resident electoral commissioners and administrative secretaries across several states have been instructed to “collaborate” with governors, ministers and government officials from the APC in their respective states ahead of next year's general elections",
+     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+     "link": "https://www.premiumtimesng.com/news/top-news/930536-ndc-accuses-apc-of-holding-secret-meetings-with-inec-ahead-of-2027-elections.html"
+    },
+    {
+     "id": "bc58804dae93",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Wike traces OBJ’s grudge with Tinubu to 1999, 2003 elections",
+     "summary": "*…Reveals how ex-President lobbied G-5 Govs against Tinubu By Omeiza Ajayi ABUJA: The Federal Capital Territory FCT minister, Nyesom Wike, has accused former President Olusegun Obasanjo of nursing a political grievance against President Bola Tinubu that goes back to the 1999 and 2003 general elections.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/wike-traces-objs-grudge-with-tinubu-to-1999-2003-elections/"
+    },
+    {
+     "id": "97c8a972ddef",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Natasha gets SDP, ADP endorsement for re-election",
+     "summary": "By John Alechenu ABUJA — Senator Natasha Akpoti-Uduaghan, the Peoples Democratic Party (PDP) senatorial candidate for Kogi Central, has received the endorsement of members and supporters of the Social Democratic Party (SDP) and Action Democratic Party (ADP) ahead of the January 16, 2027 senatorial election.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/natasha-gets-sdp-adp-endorsement-for-re-election/"
+    },
+    {
+     "id": "5798ee0c7b96",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2028 US elections: AI emerges as potential major talking point",
+     "summary": "Artificial intelligence (AI) is emerging as a potential defining issue in the 2028 United States presidential election, with politicians across party lines raising concerns about …",
+     "explain": null,
+     "link": "https://blueprint.ng/2028-us-elections-ai-emerges-as-potential-major-talking-point/"
+    },
+    {
+     "id": "ac01afaeae4b",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Why Tinubu Govt Still Borrows Despite Rising Revenue- Oyedele",
+     "summary": "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained why the Federal Government continues to borrow despite increased revenue collections, saying the Federal Government receives less than 40 per cent of funds distributed from the Federation Account.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/why-tinubu-govt-still-borrows-despite-rising-revenue-oyedele/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Monday, the seventh of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027: APC Seeks 2.3m Votes For Tinubu In Ogun.",
+    "2027: Kwara APC Chairman Tackles Wike Over Attack On Governor AbdulRazaq.",
+    "NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections.",
+    "We begin with this.",
+    "The Director-General of the All Progressives Congress (APC) Presidential Campaign Council, Senator Abdulaziz Yari, has challenged Ogun state residents to deliver at least 2.3 million votes for President Bola Tinubu in the 2027 presidential election.",
+    "That's from Leadership.",
+    "In other news.",
+    "The chairman of the All Progressives Congress(APC) in Kwara State, Prince Sunday Fagbemi, on Monday, criticised the minister of the Federal Capital Territory (FCT), Abuja, Nyesom Wike, for attacking the Kwara State governor, AbdulRahman AbdulRazaq, describing the minister as a man with bloated ego.",
+    "That's from Leadership.",
+    "Also today.",
+    "The opposition party claimed it gathered that the INEC's resident electoral commissioners and administrative secretaries across several states have been instructed to “collaborate” with governors, ministers and government officials from the APC in their respective states ahead of next year's general elections.",
+    "That's from Premium Times.",
+    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+    "Elsewhere.",
+    "*…Reveals how ex-President lobbied G-5 Govs against Tinubu By Omeiza Ajayi ABUJA: The Federal Capital Territory FCT minister, Nyesom Wike, has accused former President Olusegun Obasanjo of nursing a political grievance against President Bola Tinubu that goes back to the 1999 and 2003 general elections.",
+    "That's from Vanguard.",
+    "Meanwhile.",
+    "By John Alechenu ABUJA — Senator Natasha Akpoti-Uduaghan, the Peoples Democratic Party (PDP) senatorial candidate for Kogi Central, has received the endorsement of members and supporters of the Social Democratic Party (SDP) and Action Democratic Party (ADP) ahead of the January 16, 2027 senatorial election.",
+    "That's from Vanguard.",
+    "In another development.",
+    "Artificial intelligence (AI) is emerging as a potential defining issue in the 2028 United States presidential election, with politicians across party lines raising concerns about ….",
+    "That's from Blueprint.",
+    "And finally.",
+    "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained why the Federal Government continues to borrow despite increased revenue collections, saying the Federal Government receives less than 40 per cent of funds distributed from the Federation Account.",
+    "That's from TVC News.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-07.mp3",
+    "seconds": 197.3,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-07",
    "kind": "business",
    "title": "Business & Economy",
@@ -1496,5 +1604,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-07T08:43:01+00:00"
+ "updatedAt": "2026-12-07T14:43:27+00:00"
 }
