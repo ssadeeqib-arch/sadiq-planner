@@ -1,6 +1,128 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-07",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-07",
+   "publishAt": "2026-12-07T10:30:00+01:00",
+   "createdAt": "2026-12-07T08:41:37+00:00",
+   "items": [
+    {
+     "id": "c27e6396e6fa",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Dangote Refinery records N6.99 trillion post-tax profit in 9 months",
+     "summary": "Nigeria’s listed oil and gas companies recorded a combined profit after tax of N6.99 trillion in the first nine months of 2026, with Dangote Petroleum …",
+     "explain": "Profit after tax is what a company actually keeps after paying all its costs and taxes.",
+     "link": "https://blueprint.ng/dangote-refinery-records-n6-99-trillion-post-tax-profit-in-9-months/"
+    },
+    {
+     "id": "a975e350ca60",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "CBN approves Parthian Bank to operate as commercial lender",
+     "summary": "The Central Bank of Nigeria (CBN) has approved Parthian Bank Limited to operate as a commercial bank, with operations expected to begin in the first …",
+     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+     "link": "https://blueprint.ng/cbn-approves-parthian-bank-to-operate-as-commercial-lender/"
+    },
+    {
+     "id": "9767971ecb9a",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds",
+     "summary": "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden.",
+     "explain": "Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
+     "link": "https://nairametrics.com/2026/12/06/delayed-vat-refunds-weigh-more-heavily-on-small-businesses-imf-study-finds/"
+    },
+    {
+     "id": "1d1ef06796a5",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Selling pressure persists in stock market",
+     "summary": "…as market capitalisation rises to N74.9trn By Peter Egwuatu The Nigerian stock market sustained its downward trend last week despite the listing of Dangote Petroleum Refinery and Petrochemicals Plc on the Nigerian Exchange Limited, NGX.",
+     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+     "link": "https://www.vanguardngr.com/2026/12/selling-pressure-persists-in-stock-market/"
+    },
+    {
+     "id": "ad7152b295bf",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Why FG should review 15% minimum tax provision — Onafowokan",
+     "summary": "By Providence Ayanfeoluwa The Managing Director and Chief Executive Officer of Coleman Wires and Cables, George Onafowokan, has urged the Federal Government to review the 15 per cent minimum tax provision under the new tax reforms, warning that it could increase the financial burden on struggling businesses.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/why-fg-should-review-15-minimum-tax-provision-onafowokan-2/"
+    },
+    {
+     "id": "301bddd2c09d",
+     "section": "world",
+     "source": "Reuters",
+     "title": "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTm9YNDZNaU40OGotZGNIeG1pVUdCTVFvaDhyRzZuQ0JBRFRSYVR4bUpCQ09yX0NaUUxaSVViWS1oNGg1OVhuRjhKbnNoenZSTTIyS0dhbm90UXlHNUZxY0NUQnVmT2ZvTVlWVGE0dnpCQlROZ2pjNG9Tczd2OE5Vdk9xYVl6V0ZwaEZPazE5VXUwenFkbGF5UE1wYlVtTVZvTE9zWXZGNGtJclMzdGV4VDA3OWwxeTFwaGl1SHRxZ056SkNEUmgzZEdwVHRXQQ?oc=5"
+    },
+    {
+     "id": "01c581274e2e",
+     "section": "world",
+     "source": "BBC News",
+     "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+     "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "020326a8ab91",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+     "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Monday, the seventh of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Dangote Refinery records N6.99 trillion post-tax profit in 9 months.",
+    "CBN approves Parthian Bank to operate as commercial lender.",
+    "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds.",
+    "We begin at home.",
+    "Nigeria’s listed oil and gas companies recorded a combined profit after tax of N6.99 trillion in the first nine months of 2026, with Dangote Petroleum ….",
+    "That's from Blueprint.",
+    "In simple terms: Profit after tax is what a company actually keeps after paying all its costs and taxes.",
+    "Also at home.",
+    "The Central Bank of Nigeria (CBN) has approved Parthian Bank Limited to operate as a commercial bank, with operations expected to begin in the first ….",
+    "That's from Blueprint.",
+    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+    "Still in Nigeria.",
+    "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden.",
+    "That's from Nairametrics.",
+    "In simple terms: Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
+    "In other business news.",
+    "…as market capitalisation rises to N74.9trn By Peter Egwuatu The Nigerian stock market sustained its downward trend last week despite the listing of Dangote Petroleum Refinery and Petrochemicals Plc on the Nigerian Exchange Limited, NGX.",
+    "That's from Vanguard.",
+    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+    "Elsewhere at home.",
+    "By Providence Ayanfeoluwa The Managing Director and Chief Executive Officer of Coleman Wires and Cables, George Onafowokan, has urged the Federal Government to review the 15 per cent minimum tax provision under the new tax reforms, warning that it could increase the financial burden on struggling businesses.",
+    "That's from Vanguard.",
+    "Now, to the global economy.",
+    "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs.",
+    "That's from Reuters.",
+    "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+    "That's from BBC News.",
+    "And finally.",
+    "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+    "That's from CNBC.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-07.mp3",
+    "seconds": 190.3,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-06",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1374,5 +1496,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-06T14:42:21+00:00"
+ "updatedAt": "2026-12-07T08:43:01+00:00"
 }
