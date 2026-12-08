@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-08",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-08",
+   "publishAt": "2026-12-08T17:45:00+01:00",
+   "createdAt": "2026-12-08T14:41:05+00:00",
+   "items": [
+    {
+     "id": "6590a31cab7d",
+     "section": "local",
+     "source": "TVC News",
+     "title": "BREAKING: Tinubu Signs State Police Bill Into Law",
+     "summary": "President Bola Tinubu has signed the Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill, 2026, paving the way for state governments to establish their own police services alongside the Federal Police Service.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/breaking-tinubu-signs-state-police-bill-into-law/"
+    },
+    {
+     "id": "8952427c7d4a",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Why Tinubu, APC candidates will win in Bayelsa – Diri",
+     "summary": "Governor of Bayelsa state, Senator Douye Diri, has said President Bola Tinubu and other candidates of the All Progressives Congress (APC) in the 2027 general …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-why-tinubu-apc-candidates-will-win-in-bayelsa-diri/"
+    },
+    {
+     "id": "1915be7188ee",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Kano Fulani Leaders Pledge Support For Tinubu, Yusuf’s Re-election",
+     "summary": "Over 3,500 Fulani traditional leaders, elders, women, and youth representatives from across the 44 Local Government Areas of Kano State have endorsed President Bola Tinubu and Governor Abba Yusuf for re-election ahead of the 2027 general elections.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-kano-fulani-leaders-pledge-support-for-tinubu-yusufs-re-election/"
+    },
+    {
+     "id": "b6dfbbdceb2f",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Again, Sowore loses in court as judge rejects bid to summon INEC chairman",
+     "summary": "Human rights activist and publisher, Omoyele Sowore, has suffered another setback in his ongoing trial over alleged cyberbullying of President Bola Tinubu, following the rejection …",
+     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+     "link": "https://blueprint.ng/again-sowore-loses-in-court-as-judge-rejects-bid-to-summon-inec-chairman/"
+    },
+    {
+     "id": "3377b60117fc",
+     "section": "local",
+     "source": "Punch",
+     "title": "Namadi presents N996.4bn 2027 budget to Jigawa Assembly",
+     "summary": "Governor Umar Namadi presents a N996.4bn Jigawa 2027 budget to the State Assembly, N34.6bn above the 2026 revised budget, focusing on infrastructure and jo Read More: https://punchng.com/namadi-presents-n996-4bn-2027-budget-to-jigawa-assembly/",
+     "explain": null,
+     "link": "https://punchng.com/namadi-presents-n996-4bn-2027-budget-to-jigawa-assembly/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+     "id": "4bd9eea5fdef",
+     "section": "local",
+     "source": "TVC News",
+     "title": "2027: NDC Candidate Demands INEC Explanation Over 2,363 PVCs Found In Lagos Residence",
+     "summary": "The Nigerian Democratic Congress (NDC) candidate for Ibeju-Lekki Constituency I in the 2027 Lagos State House of Assembly election, Augustine Adikwu, has called on the Independent National Electoral Commission (INEC) to explain how 2,363 Permanent Voter Cards (PVCs) were found concealed in the kitchen ceiling of a private residence in Bogije, Ibeju-Lekki.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/2027-ndc-candidate-demands-inec-explanation-over-2363-pvcs-found-in-lagos-residence/"
+    },
+    {
+     "id": "07bc81439db4",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Gombe-led ADC Warns Against Threats To Nigeria’s Peace, Says 2027 Election Will Hold",
+     "summary": "The African Democratic Congress (ADC) led by Nafiu Bala Gombe has condemned a statement attributed to Alhaji Adamu Maina Waziri that the 2027 general election would not hold if former Vice-President Atiku Abubakar was not on the ballot.",
+     "explain": null,
+     "link": "https://leadership.ng/gombe-led-adc-warns-against-threats-to-nigerias-peace-says-2027-election-will-hold/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Tuesday, the eighth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "BREAKING: Tinubu Signs State Police Bill Into Law.",
+    "2027 elections: Why Tinubu, APC candidates will win in Bayelsa – Diri.",
+    "2027: Kano Fulani Leaders Pledge Support For Tinubu, Yusuf’s Re-election.",
+    "We begin with this.",
+    "President Bola Tinubu has signed the Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill, 2026, paving the way for state governments to establish their own police services alongside the Federal Police Service.",
+    "That's from TVC News.",
+    "In other news.",
+    "Governor of Bayelsa state, Senator Douye Diri, has said President Bola Tinubu and other candidates of the All Progressives Congress (APC) in the 2027 general ….",
+    "That's from Blueprint.",
+    "Also today.",
+    "Over 3,500 Fulani traditional leaders, elders, women, and youth representatives from across the 44 Local Government Areas of Kano State have endorsed President Bola Tinubu and Governor Abba Yusuf for re-election ahead of the 2027 general elections.",
+    "That's from Leadership.",
+    "Elsewhere.",
+    "Human rights activist and publisher, Omoyele Sowore, has suffered another setback in his ongoing trial over alleged cyberbullying of President Bola Tinubu, following the rejection ….",
+    "That's from Blueprint.",
+    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
+    "Meanwhile.",
+    "Governor Umar Namadi presents a N996.4bn Jigawa 2027 budget to the State Assembly, N34.6bn above the 2026 revised budget, focusing on infrastructure and jo Read More: https://punchng.com/namadi-presents-n996-4bn-2027-budget-to-jigawa-assembly/.",
+    "That's from Punch.",
+    "In another development.",
+    "The Nigerian Democratic Congress (NDC) candidate for Ibeju-Lekki Constituency I in the 2027 Lagos State House of Assembly election, Augustine Adikwu, has called on the Independent National Electoral Commission (INEC) to explain how 2,363 Permanent Voter Cards (PVCs) were found concealed in the kitchen ceiling of a private residence in Bogije, Ibeju-Lekki.",
+    "That's from TVC News.",
+    "And finally.",
+    "The African Democratic Congress (ADC) led by Nafiu Bala Gombe has condemned a statement attributed to Alhaji Adamu Maina Waziri that the 2027 general election would not hold if former Vice-President Atiku Abubakar was not on the ballot.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-08.mp3",
+    "seconds": 188.8,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-08",
    "kind": "business",
    "title": "Business & Economy",
@@ -1723,5 +1831,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-08T08:42:56+00:00"
+ "updatedAt": "2026-12-08T14:42:46+00:00"
 }
