@@ -1,6 +1,125 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-08",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-08",
+   "publishAt": "2026-12-08T10:30:00+01:00",
+   "createdAt": "2026-12-08T08:41:17+00:00",
+   "items": [
+    {
+     "id": "433c982b3f80",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "NGX sell-off wipes out N4.26 trillion, MTN and energy stocks lead losses",
+     "summary": "The Nigerian Exchange (NGX) equities market opened the week on a sharply negative note on Monday, 7th December 2026, as intense profit-taking and sell-offs in major market heavyweights wiped out N4.26 trillion in equity market capitalisation.",
+     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+     "link": "https://nairametrics.com/2026/12/07/ngx-sell-off-wipes-out-n4-26-trillion-mtn-and-energy-stocks-lead-losses/"
+    },
+    {
+     "id": "a66c1ed1d055",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "FG cuts 2026 oil revenue forecast, adjusts budget for production shortfall",
+     "summary": "The federal government has revised its 2026 oil revenue projections to reflect lower-than-expected crude production.",
+     "explain": null,
+     "link": "https://blueprint.ng/fg-cuts-2026-oil-revenue-forecast-adjusts-budget-for-production-shortfall/"
+    },
+    {
+     "id": "e02174a1c885",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Nigeria’s trade surplus jumps 63% to N9.57trn",
+     "summary": "Nigeria’s trade surplus fell by 31.44% month-on-month to $2.03bn in July from $2.96bn in June, as decline in exports aggravated impact of sharp rise in imports",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/nigerias-trade-surplus-jumps-63-to-n9-57trn/"
+    },
+    {
+     "id": "1d1ef06796a5",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Selling pressure persists in stock market",
+     "summary": "…as market capitalisation rises to N74.9trn By Peter Egwuatu The Nigerian stock market sustained its downward trend last week despite the listing of Dangote Petroleum Refinery and Petrochemicals Plc on the Nigerian Exchange Limited, NGX.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/selling-pressure-persists-in-stock-market/"
+    },
+    {
+     "id": "8e8680e7ba37",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "Nigeria eyes export revenue as TCN, NISO signal readiness for West African power market",
+     "summary": "Nigeria is positioning to monetise its stranded generation capacity and boost foreign exchange earnings ahead of the early 2027 launch... read more Nigeria eyes export revenue as TCN, NISO signal readiness for West African power market",
+     "explain": null,
+     "link": "https://businessday.ng/energy/power/article/nigeria-eyes-export-revenue-as-tcn-niso-signal-readiness-for-west-african-power-market/"
+    },
+    {
+     "id": "5820b44e7c5f",
+     "section": "world",
+     "source": "Reuters",
+     "title": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5"
+    },
+    {
+     "id": "090cc8279699",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Brazil proposes tax on Big Tech companies",
+     "summary": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss"
+    },
+    {
+     "id": "6c596c1fdd3f",
+     "section": "world",
+     "source": "CNBC",
+     "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+     "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Tuesday, the eighth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "NGX sell-off wipes out N4.26 trillion, MTN and energy stocks lead losses.",
+    "FG cuts 2026 oil revenue forecast, adjusts budget for production shortfall.",
+    "Nigeria’s trade surplus jumps 63% to N9.57trn.",
+    "We begin at home.",
+    "The Nigerian Exchange (NGX) equities market opened the week on a sharply negative note on Monday, 7th December 2026, as intense profit-taking and sell-offs in major market heavyweights wiped out N4.26 trillion in equity market capitalisation.",
+    "That's from Nairametrics.",
+    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
+    "Also at home.",
+    "The federal government has revised its 2026 oil revenue projections to reflect lower-than-expected crude production.",
+    "That's from Blueprint.",
+    "Still in Nigeria.",
+    "Nigeria’s trade surplus fell by 31.44% month-on-month to $2.03bn in July from $2.96bn in June, as decline in exports aggravated impact of sharp rise in imports.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "…as market capitalisation rises to N74.9trn By Peter Egwuatu The Nigerian stock market sustained its downward trend last week despite the listing of Dangote Petroleum Refinery and Petrochemicals Plc on the Nigerian Exchange Limited, NGX.",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "Nigeria is positioning to monetise its stranded generation capacity and boost foreign exchange earnings ahead of the early 2027 launch... read more Nigeria eyes export revenue as TCN, NISO signal readiness for West African power market.",
+    "That's from BusinessDay.",
+    "Now, to the global economy.",
+    "COMMENTARY: China's crude oil imports roar in November, but may whimper by January.",
+    "That's from Reuters.",
+    "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+    "That's from CNBC.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-08.mp3",
+    "seconds": 176.0,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-07",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1604,5 +1723,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-07T14:43:27+00:00"
+ "updatedAt": "2026-12-08T08:42:56+00:00"
 }
