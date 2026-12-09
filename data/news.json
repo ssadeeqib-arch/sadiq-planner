@@ -1,6 +1,127 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-09",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-09",
+   "publishAt": "2026-12-09T10:30:00+01:00",
+   "createdAt": "2026-12-09T07:52:37+00:00",
+   "items": [
+    {
+     "id": "58759a091388",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Naira weakens to N1,390/$ as interbank turnover hits $249 million",
+     "summary": "The naira weakened slightly against the US dollar on Tuesday, December 8, 2026, closing at N1,390/$ at the Nigerian Foreign Exchange Market (NFEM), compared with N1,389/$ in the previous trading session.",
+     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+     "link": "https://nairametrics.com/2026/12/09/naira-weakens-to-n1390-as-interbank-turnover-hits-249-million/"
+    },
+    {
+     "id": "94bf427eef9c",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Nigeria’s PMI rises to 54.3pts as 26 sectors grow – CBN",
+     "summary": "By Babajide Komolafe The Central Bank of Nigeria, CBN, yesterday said economic activities across the country sustained their expansion for the sixth consecutive month in November 2026, with 26 sectors recording growth while the Composite PMI rose to 54.3 points from 53.2 points in October.",
+     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+     "link": "https://www.vanguardngr.com/2026/12/nigerias-pmi-rises-to-54-3pts-as-26-sectors-grow-cbn/"
+    },
+    {
+     "id": "ab10a88c5c95",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Oando Seeks ₦203.8bn From Shareholders To Fund Oil, Gas Expansion",
+     "summary": "Oando Plc has launched a ₦203.8 billion rights issue in Nigeria and South Africa to raise funds for its upstream operations, strengthen its balance sheet and support further investments in oil and gas production.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/oando-seeks-%e2%82%a6203-8bn-from-shareholders-to-fund-oil-gas-expansion/"
+    },
+    {
+     "id": "f5cc2f494ff6",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Kefas presents 848.82bn 2027 budget to Taraba assembly",
+     "summary": "The Taraba state governor, Agbu Kefas, Tuesday proposed a total of ₦848.82 billion budget to the state House of Assembly for the 2027 fiscal year. …",
+     "explain": null,
+     "link": "https://blueprint.ng/kefas-presents-848-82bn-2027-budget-to-taraba-assembly/"
+    },
+    {
+     "id": "3ff15a1de5f6",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "WAPP: Nigeria targets 100% rise in electricity export",
+     "summary": "By Obas Esiedesa, Abuja Nigeria is targeting a 100 per cent increase in electricity exports to West African countries as the West African Power Pool (WAPP) prepares to launch Phase II of its Regional Electricity Market in early 2027.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/wapp-nigeria-targets-100-rise-in-electricity-export/"
+    },
+    {
+     "id": "62db41ac89fb",
+     "section": "world",
+     "source": "CNBC",
+     "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+     "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+     "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+    },
+    {
+     "id": "060eede23e63",
+     "section": "world",
+     "source": "Reuters",
+     "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5"
+    },
+    {
+     "id": "6f96392c8220",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Mamdani unveils plan to tax the super rich",
+     "summary": "New York Mayor Zohran Mamdani campaigned on taxing the rich, and on Tuesday, he unveiled his plan to do just that.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Wednesday, the ninth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Naira weakens to N1,390/$ as interbank turnover hits $249 million.",
+    "Nigeria’s PMI rises to 54.3pts as 26 sectors grow – CBN.",
+    "Oando Seeks ₦203.8bn From Shareholders To Fund Oil, Gas Expansion.",
+    "We begin at home.",
+    "The naira weakened slightly against the US dollar on Tuesday, December 8, 2026, closing at N1,390/$ at the Nigerian Foreign Exchange Market (NFEM), compared with N1,389/$ in the previous trading session.",
+    "That's from Nairametrics.",
+    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+    "Also at home.",
+    "By Babajide Komolafe The Central Bank of Nigeria, CBN, yesterday said economic activities across the country sustained their expansion for the sixth consecutive month in November 2026, with 26 sectors recording growth while the Composite PMI rose to 54.3 points from 53.2 points in October.",
+    "That's from Vanguard.",
+    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+    "Still in Nigeria.",
+    "Oando Plc has launched a ₦203.8 billion rights issue in Nigeria and South Africa to raise funds for its upstream operations, strengthen its balance sheet and support further investments in oil and gas production.",
+    "That's from TVC News.",
+    "In other business news.",
+    "The Taraba state governor, Agbu Kefas, Tuesday proposed a total of ₦848.82 billion budget to the state House of Assembly for the 2027 fiscal year. ….",
+    "That's from Blueprint.",
+    "Elsewhere at home.",
+    "By Obas Esiedesa, Abuja Nigeria is targeting a 100 per cent increase in electricity exports to West African countries as the West African Power Pool (WAPP) prepares to launch Phase II of its Regional Electricity Market in early 2027.",
+    "That's from Vanguard.",
+    "Now, to the global economy.",
+    "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+    "That's from CNBC.",
+    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+    "China's producer price inflation eases in November amid lower oil prices, soft demand.",
+    "That's from Reuters.",
+    "And finally.",
+    "New York Mayor Zohran Mamdani campaigned on taxing the rich, and on Tuesday, he unveiled his plan to do just that.",
+    "That's from Al Jazeera.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-09.mp3",
+    "seconds": 202.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-08",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1707,129 +1828,7 @@
     "seconds": 174.0,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-01",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-01",
-   "publishAt": "2026-12-01T10:30:00+01:00",
-   "createdAt": "2026-12-01T09:09:55+00:00",
-   "items": [
-    {
-     "id": "0d1b59b25cad",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted",
-     "summary": "The Nigerian Exchange (NGX) has suspended its daily share price limits and associated trading halt mechanisms for companies making their debut through an initial public offering (IPO), a move that will allow Dangote Petroleum Refinery shares to trade freely on their first day of listing.",
-     "explain": "An initial public offering is when a company sells its shares to the public for the first time and lists on the stock exchange.",
-     "link": "https://nairametrics.com/2026/12/01/ngx-scraps-first-day-ipo-price-limits-dangote-refinery-shares-could-soar-unrestricted/"
-    },
-    {
-     "id": "67136a0b0da1",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "NGX gains N379 billion as Nigerian Breweries, Oando fuel market rebound",
-     "summary": "The Nigerian Exchange (NGX) opened the final trading day of November on a bullish note, as market capitalisation surged by N379.12 billion to close at N159.40 trillion.",
-     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-     "link": "https://nairametrics.com/2026/11/30/ngx-gains-n379-billion-as-nigerian-breweries-oando-fuel-market-rebound/"
-    },
-    {
-     "id": "8c3c112a342e",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "Dangote Refinery completes allotment of 5.3 billion IPO shares worth N2.8 trillion",
-     "summary": "The offer attracted 3.7 million applications for 11.1 billion shares worth N5.9 trillion, the document said, with no application rejected as all orders were considered valid.",
-     "explain": null,
-     "link": "https://www.premiumtimesng.com/news/top-news/928973-dangote-refinery-completes-allotment-of-5-3-billion-ipo-shares-worth-n2-8-trillion.html"
-    },
-    {
-     "id": "550b83894f08",
-     "section": "local",
-     "source": "BusinessDay",
-     "title": "Afreximbank commits $1.45bn to Africa’s fertiliser self-sufficiency drive",
-     "summary": "The African Export-Import Bank (Afreximbank) has signed a $1.45 billion financing agreement with Angola-based AMUFERT (SU), S.A. to develop a read more Afreximbank commits $1.45bn to Africa’s fertiliser self-sufficiency drive",
-     "explain": null,
-     "link": "https://businessday.ng/news/article/afreximbank-commits-1-45bn-to-africas-fertiliser-self-sufficiency-drive/"
-    },
-    {
-     "id": "2990c2d6f9bc",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "Nigeria’s GDP growth up 4.99% as services remain dominant",
-     "summary": "Industry and services strengthened in the third quarter, while oil production declined from the previous quarter, the NBS reports.",
-     "explain": "Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
-     "link": "https://www.premiumtimesng.com/business/business-news/929079-nigerias-gdp-growth-up-4-99-as-services-remain-dominant.html"
-    },
-    {
-     "id": "da1a479ad24d",
-     "section": "world",
-     "source": "The Guardian",
-     "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
-     "summary": "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.",
-     "explain": null,
-     "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
-    },
-    {
-     "id": "d01977eb6af0",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Treasury yields inch higher as investors await jobs data",
-     "summary": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
-     "explain": "A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
-     "link": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
-    },
-    {
-     "id": "07affb468356",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "US warns of ‘significant deterioration in China’s investment climate’",
-     "summary": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
-     "explain": null,
-     "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Tuesday, the first of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "NGX scraps first-day IPO price limits, Dangote Refinery shares could soar unrestricted.",
-    "NGX gains N379 billion as Nigerian Breweries, Oando fuel market rebound.",
-    "Dangote Refinery completes allotment of 5.3 billion IPO shares worth N2.8 trillion.",
-    "We begin at home.",
-    "The Nigerian Exchange (NGX) has suspended its daily share price limits and associated trading halt mechanisms for companies making their debut through an initial public offering (IPO), a move that will allow Dangote Petroleum Refinery shares to trade freely on their first day of listing.",
-    "That's from Nairametrics.",
-    "In simple terms: An initial public offering is when a company sells its shares to the public for the first time and lists on the stock exchange.",
-    "Also at home.",
-    "The Nigerian Exchange (NGX) opened the final trading day of November on a bullish note, as market capitalisation surged by N379.12 billion to close at N159.40 trillion.",
-    "That's from Nairametrics.",
-    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-    "Still in Nigeria.",
-    "The offer attracted 3.7 million applications for 11.1 billion shares worth N5.9 trillion, the document said, with no application rejected as all orders were considered valid.",
-    "That's from Premium Times.",
-    "In other business news.",
-    "The African Export-Import Bank (Afreximbank) has signed a $1.45 billion financing agreement with Angola-based AMUFERT (SU), S.A. to develop a read more Afreximbank commits $1.45bn to Africa’s fertiliser self-sufficiency drive.",
-    "That's from BusinessDay.",
-    "Elsewhere at home.",
-    "Industry and services strengthened in the third quarter, while oil production declined from the previous quarter, the NBS reports.",
-    "That's from Premium Times.",
-    "In simple terms: Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
-    "Now, to the global economy.",
-    "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.",
-    "That's from The Guardian.",
-    "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
-    "That's from CNBC.",
-    "In simple terms: A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
-    "And finally.",
-    "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing.",
-    "That's from Al Jazeera.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-01.mp3",
-    "seconds": 213.3,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-08T14:42:46+00:00"
+ "updatedAt": "2026-12-09T07:54:12+00:00"
 }
