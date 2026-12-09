@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-09",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-09",
+   "publishAt": "2026-12-09T17:45:00+01:00",
+   "createdAt": "2026-12-09T14:41:18+00:00",
+   "items": [
+    {
+     "id": "0348305f4307",
+     "section": "local",
+     "source": "Punch",
+     "title": "Why I signed state police bill into law – Tinubu",
+     "summary": "Tinubu says he signed the state police bill into law so states can tackle local insecurity, citing the limits of centralised policing and the need for safe Read More: https://punchng.com/why-i-signed-state-police-bill-into-law-tinubu/",
+     "explain": null,
+     "link": "https://punchng.com/why-i-signed-state-police-bill-into-law-tinubu/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+     "id": "9fa44b384efd",
+     "section": "local",
+     "source": "Leadership",
+     "title": "NNPP Backs State Police, Dismisses Election Timing Fears",
+     "summary": "The New Nigeria Peoples Party (NNPP) has backed President Bola Tinubu’s signing of the State Police Bill into law, dismissing concerns that the timing, one month to the 2027 general elections, makes the reform suspicious.",
+     "explain": null,
+     "link": "https://leadership.ng/nnpp-backs-state-police-dismisses-election-timing-fears/"
+    },
+    {
+     "id": "fe99ca3c8c03",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Shettima’s Benue reconciliation and Tinubu’s 2027 victory",
+     "summary": "The political atmosphere in Benue State received a significant boost on November 30, 2026, when Vice President Kashim Shettima, representing President Bola Ahmed Tinubu, used …",
+     "explain": null,
+     "link": "https://blueprint.ng/shettimas-benue-reconciliation-and-tinubus-2027-victory/"
+    },
+    {
+     "id": "8dc4d6e8699f",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Oyebanji hails tribunal judgement affirming his re-election",
+     "summary": "Ekiti State Governor, Mr Biodun Oyebanji, has welcomed the judgement of the Election Petition Tribunal affirming his re-election, describing it as a victory for democracy, the rule of law, and the collective will of the people of Ekiti State.",
+     "explain": "An election tribunal is a special court that hears disputes over election results.",
+     "link": "https://dailytrust.com/oyebanji-hails-tribunal-judgement-affirming-his-re-election/"
+    },
+    {
+     "id": "3a43d4976949",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Adamawa Youth Group Rejects Obi’s Visit, Declares Support For Tinubu, APC Candidate",
+     "summary": "A group of youths in Adamawa State has reportedly rejected the visit of the presidential candidate of the Nigerian Democratic Congress (NDC), Peter Obi, declaring support for President Bola Tinubu and the All Progressives Congress (APC) governorship candidate, Tijjani Galadima, ahead of the 2027 elections.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/adamawa-youth-group-rejects-obis-visit-declares-support-for-tinubu-apc-candidate/"
+    },
+    {
+     "id": "9950663713d8",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Hails Akpabio At 64, Praises Senate President’s Role In Executive-Legislative Relations",
+     "summary": "President Bola Tinubu has congratulated Senate President Godswill Akpabio on his 64th birthday, praising his leadership of the National Assembly and describing cooperation between the Executive and Legislature as essential to national development.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-hails-akpabio-at-64-praises-senate-presidents-role-in-executive-legislative-relations/"
+    },
+    {
+     "id": "0378e5fbcf34",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Bode George, Obasanjo clash over call for Tinubu, Atiku to step down for Obi",
+     "summary": "Former Deputy National Chairman of the Peoples Democratic Party (PDP), Chief Olabode George, has faulted former President Olusegun Obasanjo’s call for President Bola Tinubu and former Vice President Atiku Abubakar to withdraw from the presidential race in favour of Peter Obi.",
+     "explain": null,
+     "link": "https://dailytrust.com/bode-george-obasanjo-clash-over-call-for-tinubu-atiku-to-step-down-for-obi/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Wednesday, the ninth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Why I signed state police bill into law – Tinubu.",
+    "NNPP Backs State Police, Dismisses Election Timing Fears.",
+    "Shettima’s Benue reconciliation and Tinubu’s 2027 victory.",
+    "We begin with this.",
+    "Tinubu says he signed the state police bill into law so states can tackle local insecurity, citing the limits of centralised policing and the need for safe Read More: https://punchng.com/why-i-signed-state-police-bill-into-law-tinubu/.",
+    "That's from Punch.",
+    "In other news.",
+    "The New Nigeria Peoples Party (NNPP) has backed President Bola Tinubu’s signing of the State Police Bill into law, dismissing concerns that the timing, one month to the 2027 general elections, makes the reform suspicious.",
+    "That's from Leadership.",
+    "Also today.",
+    "The political atmosphere in Benue State received a significant boost on November 30, 2026, when Vice President Kashim Shettima, representing President Bola Ahmed Tinubu, used ….",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "Ekiti State Governor, Mr Biodun Oyebanji, has welcomed the judgement of the Election Petition Tribunal affirming his re-election, describing it as a victory for democracy, the rule of law, and the collective will of the people of Ekiti State.",
+    "That's from Daily Trust.",
+    "In simple terms: An election tribunal is a special court that hears disputes over election results.",
+    "Meanwhile.",
+    "A group of youths in Adamawa State has reportedly rejected the visit of the presidential candidate of the Nigerian Democratic Congress (NDC), Peter Obi, declaring support for President Bola Tinubu and the All Progressives Congress (APC) governorship candidate, Tijjani Galadima, ahead of the 2027 elections.",
+    "That's from TVC News.",
+    "In another development.",
+    "President Bola Tinubu has congratulated Senate President Godswill Akpabio on his 64th birthday, praising his leadership of the National Assembly and describing cooperation between the Executive and Legislature as essential to national development.",
+    "That's from TVC News.",
+    "And finally.",
+    "Former Deputy National Chairman of the Peoples Democratic Party (PDP), Chief Olabode George, has faulted former President Olusegun Obasanjo’s call for President Bola Tinubu and former Vice President Atiku Abubakar to withdraw from the presidential race in favour of Peter Obi.",
+    "That's from Daily Trust.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-09.mp3",
+    "seconds": 175.0,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-09",
    "kind": "business",
    "title": "Business & Economy",
@@ -1720,115 +1828,7 @@
     "seconds": 191.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-01",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-01",
-   "publishAt": "2026-12-01T22:29:27+01:00",
-   "createdAt": "2026-12-01T21:29:27+00:00",
-   "items": [
-    {
-     "id": "1e42eaa8e02a",
-     "section": "local",
-     "source": "TVC News",
-     "title": "IPAC Raises Concerns Over INEC’s Preparedness For 2027 Elections",
-     "summary": "The Inter-Party Advisory Council (IPAC) has raised concerns over the preparedness of the Independent National Electoral Commission (INEC) for the 2027 general election, demanding access to the comprehensive voters register and clarification on the electronic transmission of election results.",
-     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-     "link": "https://www.tvcnews.tv/ipac-raises-concerns-over-inecs-preparedness-for-2027-elections/"
-    },
-    {
-     "id": "7996eae6a0e0",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Wike Dismisses Opposition Coalition, Defends Bid To Lead Tinubu Campaigns In Imo, Kwara",
-     "summary": "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has dismissed moves by opposition political parties to unite against President Bola Ahmed Tinubu ahead of the 2027 general elections, describing the proposed coalition as an alliance unlikely to succeed because of conflicting presidential ambitions among its leading figures.",
-     "explain": null,
-     "link": "https://leadership.ng/wike-dismisses-opposition-coalition-defends-bid-to-lead-tinubu-campaigns-in-imo-kwara/"
-    },
-    {
-     "id": "fb8a857310ec",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Violence: INEC Promises To Tighten Security At Vulnerable Polling Units During 2027 Elections",
-     "summary": "The Commission’s Chairman, Joash Amupitan, revealed the development while giving an update on preparations, especially the status of PVC collection, to its national commissioners ahead of the 2027 elections.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/01/violence-inec-promises-to-tighten-security-at-vulnerable-polling-units-during-2027-elections/"
-    },
-    {
-     "id": "2efcadb67e55",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "Opposition parties face 10 December polling-agent test as coalition talks continue",
-     "summary": "As opposition parties negotiate a common presidential candidacy, an approaching deadline for submitting polling agents’ names presents an immediate test of their proposed election protection arrangements.",
-     "explain": null,
-     "link": "https://www.premiumtimesng.com/news/headlines/929292-opposition-parties-face-10-december-polling-agent-test-as-coalition-talks-continue.html"
-    },
-    {
-     "id": "0f04da206251",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Military: We won’t allow terrorists, bandits disrupt 2027 elections",
-     "summary": "The Defence Headquarters has assured Nigerians that the Armed Forces will not allow terrorists, bandits or other criminal elements to disrupt the 2027 general elections.",
-     "explain": null,
-     "link": "https://dailytrust.com/military-we-wont-allow-terrorists-bandits-disrupt-2027-elections/"
-    },
-    {
-     "id": "e56eea93c334",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Group Moves To Counter Disinformation On Tinubu’s Reforms, Unveils Ambassadors",
-     "summary": "The Tinubu Movement for Sustainable Governance Foundation, also known as Tinubu Must Stay (TMS), has taken steps to counter disinformation on the reforms of the President Bola Tinubu administration.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-group-moves-to-counter-disinformation-on-tinubus-reforms-unveils-ambassadors/"
-    },
-    {
-     "id": "9d690422cdb5",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Electoral Act 2026: Key provisions, election rules, offences and what Nigerians should know ahead of 2027",
-     "summary": "Nigeria’s preparations for the 2027 general elections have renewed attention on the legal framework governing the country’s electoral system, particularly the procedures for voter registration, …",
-     "explain": null,
-     "link": "https://blueprint.ng/electoral-act-2026-key-provisions-election-rules-offences-and-what-nigerians-should-know-ahead-of-2027/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Tuesday, the first of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "IPAC Raises Concerns Over INEC’s Preparedness For 2027 Elections.",
-    "Wike Dismisses Opposition Coalition, Defends Bid To Lead Tinubu Campaigns In Imo, Kwara.",
-    "Violence: INEC Promises To Tighten Security At Vulnerable Polling Units During 2027 Elections.",
-    "We begin with this.",
-    "The Inter-Party Advisory Council (IPAC) has raised concerns over the preparedness of the Independent National Electoral Commission (INEC) for the 2027 general election, demanding access to the comprehensive voters register and clarification on the electronic transmission of election results.",
-    "That's from TVC News.",
-    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-    "In other news.",
-    "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has dismissed moves by opposition political parties to unite against President Bola Ahmed Tinubu ahead of the 2027 general elections, describing the proposed coalition as an alliance unlikely to succeed because of conflicting presidential ambitions among its leading figures.",
-    "That's from Leadership.",
-    "Also today.",
-    "The Commission’s Chairman, Joash Amupitan, revealed the development while giving an update on preparations, especially the status of PVC collection, to its national commissioners ahead of the 2027 elections.",
-    "That's from Channels TV.",
-    "Elsewhere.",
-    "As opposition parties negotiate a common presidential candidacy, an approaching deadline for submitting polling agents’ names presents an immediate test of their proposed election protection arrangements.",
-    "That's from Premium Times.",
-    "Meanwhile.",
-    "The Defence Headquarters has assured Nigerians that the Armed Forces will not allow terrorists, bandits or other criminal elements to disrupt the 2027 general elections.",
-    "That's from Daily Trust.",
-    "In another development.",
-    "The Tinubu Movement for Sustainable Governance Foundation, also known as Tinubu Must Stay (TMS), has taken steps to counter disinformation on the reforms of the President Bola Tinubu administration.",
-    "That's from Leadership.",
-    "And finally.",
-    "Nigeria’s preparations for the 2027 general elections have renewed attention on the legal framework governing the country’s electoral system, particularly the procedures for voter registration, ….",
-    "That's from Blueprint.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-01.mp3",
-    "seconds": 174.0,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-09T07:54:12+00:00"
+ "updatedAt": "2026-12-09T14:42:44+00:00"
 }

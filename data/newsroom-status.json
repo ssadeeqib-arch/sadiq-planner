@@ -90,7 +90,7 @@
   ]
  },
  "politics": {
-  "at": "2026-12-08T14:41:15+00:00",
+  "at": "2026-12-09T14:41:30+00:00",
   "log": [
    {
     "feed": "https://www.channelstv.com/category/politics/feed/",
@@ -140,17 +140,17 @@
    {
     "feed": "https://blueprint.ng/feed/",
     "ok": true,
-    "recent": 20
+    "recent": 19
    },
    {
     "feed": "https://www.premiumtimesng.com/news/headlines/feed",
     "ok": true,
-    "recent": 12
+    "recent": 14
    },
    {
     "feed": "https://punchng.com/topics/politics/feed/",
     "ok": true,
-    "recent": 28
+    "recent": 29
    }
   ]
  }
