@@ -90,7 +90,7 @@
   ]
  },
  "politics": {
-  "at": "2026-12-09T14:41:30+00:00",
+  "at": "2026-12-10T14:41:22+00:00",
   "log": [
    {
     "feed": "https://www.channelstv.com/category/politics/feed/",
@@ -115,7 +115,7 @@
    {
     "feed": "https://www.vanguardngr.com/category/politics/feed/",
     "ok": true,
-    "recent": 8
+    "recent": 9
    },
    {
     "feed": "https://leadership.ng/category/politics/feed/",
@@ -140,17 +140,17 @@
    {
     "feed": "https://blueprint.ng/feed/",
     "ok": true,
-    "recent": 19
+    "recent": 20
    },
    {
     "feed": "https://www.premiumtimesng.com/news/headlines/feed",
     "ok": true,
-    "recent": 14
+    "recent": 6
    },
    {
     "feed": "https://punchng.com/topics/politics/feed/",
     "ok": true,
-    "recent": 29
+    "recent": 30
    }
   ]
  }

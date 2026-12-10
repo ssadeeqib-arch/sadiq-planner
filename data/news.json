@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-10",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-10",
+   "publishAt": "2026-12-10T17:45:00+01:00",
+   "createdAt": "2026-12-10T14:41:11+00:00",
+   "items": [
+    {
+     "id": "c7d2f5f3c70e",
+     "section": "local",
+     "source": "Leadership",
+     "title": "State Police, Army Expansion To Strengthen Nigeria’s Security – APC",
+     "summary": "The All Progressives Congress (APC) Presidential Campaign Council has said the establishment of state police and the expansion of the Nigerian Army from eight to 12 divisions will strengthen the country’s security architecture and improve efforts to tackle terrorism, banditry and kidnapping.",
+     "explain": null,
+     "link": "https://leadership.ng/state-police-army-expansion-to-strengthen-nigerias-security-apc/"
+    },
+    {
+     "id": "590cd85ae51c",
+     "section": "local",
+     "source": "Leadership",
+     "title": "APC Anchors Tinubu’s Re-Election Campaign On Reform Gains",
+     "summary": "The All Progressives Congress (APC) Presidential Campaign Council has anchored President Bola Tinubu’s 2027 re-election campaign on the gains of his administration’s economic and structural reforms, urging Nigerians to assess his performance ahead of the general elections.",
+     "explain": null,
+     "link": "https://leadership.ng/apc-anchors-tinubus-re-election-campaign-on-reform-gains/"
+    },
+    {
+     "id": "9295a6bb0e88",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "ADC Not Proposing Return To What Subsidy Used To Look Like — Party Chieftain",
+     "summary": "The ADC candidate, Eti-osa Constituency II, Lagos State House of Assembly, Ayodele Adio said the debate surrounding the ADC's position on fuel subsidy had been influenced by propaganda aimed at misrepresenting the proposal put forward by the party's presidential candidate, Atiku Abubakar.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/10/adc-not-proposing-return-to-what-subsidy-used-to-look-like-party-chieftain/"
+    },
+    {
+     "id": "cb4cd76fc916",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Sokoto’s ₦866bn budget: Gov Aliyu moves to consolidate gains",
+     "summary": "The presentation of ₦866.12 billion 2027 budget proposal by Governor Ahmed Aliyu to the Sokoto State House of Assembly is more than an annual exercise …",
+     "explain": null,
+     "link": "https://blueprint.ng/sokotos-%e2%82%a6866bn-budget-gov-aliyu-moves-to-consolidate-gains/"
+    },
+    {
+     "id": "10f59da158ab",
+     "section": "local",
+     "source": "Punch",
+     "title": "2027: AA collapses structures for Tinubu, joins rainbow coalition",
+     "summary": "Action Alliance endorses President Tinubu for the 2027 election and pledges its structures to the Rainbow Coalition at its Special National Convention in A Read More: https://punchng.com/2027-aa-collapses-structures-for-tinubu-joins-rainbow-coalition/",
+     "explain": null,
+     "link": "https://punchng.com/2027-aa-collapses-structures-for-tinubu-joins-rainbow-coalition/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+     "id": "6d8cfbcdeac8",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "When a presidential candidate has no manifesto",
+     "summary": "Even in primary school elections for class prefects, pupils understand that anyone seeking votes must first present a manifesto explaining what they intend to achieve …",
+     "explain": null,
+     "link": "https://blueprint.ng/when-a-presidential-candidate-has-no-manifesto/"
+    },
+    {
+     "id": "fad91f1a77e2",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Atiku Alleges Tinubu Politicising State Police Reforms",
+     "summary": "Beyond policing, the ADC candidate promised to construct the proposed Ibom Deep Sea Port if elected, saying its completion would improve the movement of goods and support businesses in the North-East and other parts of the country.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/10/atiku-alleges-tinubu-politicising-state-police-reforms/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Thursday, the tenth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "State Police, Army Expansion To Strengthen Nigeria’s Security – APC.",
+    "APC Anchors Tinubu’s Re-Election Campaign On Reform Gains.",
+    "ADC Not Proposing Return To What Subsidy Used To Look Like — Party Chieftain.",
+    "We begin with this.",
+    "The All Progressives Congress (APC) Presidential Campaign Council has said the establishment of state police and the expansion of the Nigerian Army from eight to 12 divisions will strengthen the country’s security architecture and improve efforts to tackle terrorism, banditry and kidnapping.",
+    "That's from Leadership.",
+    "In other news.",
+    "The All Progressives Congress (APC) Presidential Campaign Council has anchored President Bola Tinubu’s 2027 re-election campaign on the gains of his administration’s economic and structural reforms, urging Nigerians to assess his performance ahead of the general elections.",
+    "That's from Leadership.",
+    "Also today.",
+    "The ADC candidate, Eti-osa Constituency II, Lagos State House of Assembly, Ayodele Adio said the debate surrounding the ADC's position on fuel subsidy had been influenced by propaganda aimed at misrepresenting the proposal put forward by the party's presidential candidate, Atiku Abubakar.",
+    "That's from Channels TV.",
+    "Elsewhere.",
+    "The presentation of ₦866.12 billion 2027 budget proposal by Governor Ahmed Aliyu to the Sokoto State House of Assembly is more than an annual exercise ….",
+    "That's from Blueprint.",
+    "Meanwhile.",
+    "Action Alliance endorses President Tinubu for the 2027 election and pledges its structures to the Rainbow Coalition at its Special National Convention in A Read More: https://punchng.com/2027-aa-collapses-structures-for-tinubu-joins-rainbow-coalition/.",
+    "That's from Punch.",
+    "In another development.",
+    "Even in primary school elections for class prefects, pupils understand that anyone seeking votes must first present a manifesto explaining what they intend to achieve ….",
+    "That's from Blueprint.",
+    "And finally.",
+    "Beyond policing, the ADC candidate promised to construct the proposed Ibom Deep Sea Port if elected, saying its completion would improve the movement of goods and support businesses in the North-East and other parts of the country.",
+    "That's from Channels TV.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-10.mp3",
+    "seconds": 168.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-10",
    "kind": "business",
    "title": "Business & Economy",
@@ -1720,115 +1827,7 @@
     "seconds": 178.6,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-02",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-02",
-   "publishAt": "2026-12-02T17:45:00+01:00",
-   "createdAt": "2026-12-02T15:51:23+00:00",
-   "items": [
-    {
-     "id": "f1982cc7a0d4",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027: Lagos police, INEC, other security agencies move to strengthen election security",
-     "summary": "The Lagos state Police Command and the Independent National Electoral Commission (INEC) have called for stronger collaboration, intelligence sharing and coordinated security operations among security …",
-     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-     "link": "https://blueprint.ng/2027-lagos-police-inec-other-security-agencies-move-to-strengthen-election-security/"
-    },
-    {
-     "id": "dac08fb36c41",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Kano governor speaks on seeking Tinubu’s intervention in Supreme Court judgment",
-     "summary": "Kano State Governor, Abba Kabir Yusuf, has denied seeking President Bola Tinubu’s intervention in the Supreme Court judgment that upheld his election, describing reports suggesting …",
-     "explain": null,
-     "link": "https://blueprint.ng/kano-governor-speaks-on-seeking-tinubus-intervention-in-supreme-court-judgment/"
-    },
-    {
-     "id": "b2dd84978716",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Court sacks SDP presidential candidate; ‘My mandate intact,’ Adebayo reacts",
-     "summary": "Court nullified the nomination of Dr. Adewole Adebayo as candidate of Social Democratic Party, SDP, for the 2027 presidential election",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/court-sacks-sdp-presidential-candidate-my-mandate-intact-adebayo-reacts/"
-    },
-    {
-     "id": "a50238ece2ea",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Senate Passes Revised N66.46trn 2026 Budget, Approves Extra N150.9bn For INEC",
-     "summary": "The Senate has passed a revised N66.46 trillion 2026 budget, approving an additional N150.9 billion for the Independent National Electoral Commission (INEC) to support preparations for the 2027 general elections.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/senate-passes-revised-n66-46trn-2026-budget-approves-extra-n150-9bn-for-inec/"
-    },
-    {
-     "id": "5466a3bb712f",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Senate Confirms Six INEC Commissioner Nominees Ahead Of 2027 Elections",
-     "summary": "The Senate has confirmed the appointments of six nominees as commissioners of the Independent National Electoral Commission (INEC), as preparations gather momentum for the 2027 general elections.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/senate-confirms-six-inec-commissioner-nominees-ahead-of-2027-elections/"
-    },
-    {
-     "id": "015b1eaea7fb",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "[UPDATED] Senate Screens Six INEC Commissioners, RECs Nominated By Tinubu",
-     "summary": "Before the commencement of the screening exercise, a lawmaker from Bayelsa State, Sen. Seriake Dickson, raised concerns, describing as unusual the submission of the nominations barely six weeks before a consequential general election.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/02/senate-screens-six-inec-commissioners-recs-nominated-by-tinubu/"
-    },
-    {
-     "id": "7996eae6a0e0",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Wike Dismisses Opposition Coalition, Defends Bid To Lead Tinubu Campaigns In Imo, Kwara",
-     "summary": "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has dismissed moves by opposition political parties to unite against President Bola Ahmed Tinubu ahead of the 2027 general elections, describing the proposed coalition as an alliance unlikely to succeed because of conflicting presidential ambitions among its leading figures.",
-     "explain": null,
-     "link": "https://leadership.ng/wike-dismisses-opposition-coalition-defends-bid-to-lead-tinubu-campaigns-in-imo-kwara/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Wednesday, the second of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027: Lagos police, INEC, other security agencies move to strengthen election security.",
-    "Kano governor speaks on seeking Tinubu’s intervention in Supreme Court judgment.",
-    "Court sacks SDP presidential candidate; ‘My mandate intact,’ Adebayo reacts.",
-    "We begin with this.",
-    "The Lagos state Police Command and the Independent National Electoral Commission (INEC) have called for stronger collaboration, intelligence sharing and coordinated security operations among security ….",
-    "That's from Blueprint.",
-    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-    "In other news.",
-    "Kano State Governor, Abba Kabir Yusuf, has denied seeking President Bola Tinubu’s intervention in the Supreme Court judgment that upheld his election, describing reports suggesting ….",
-    "That's from Blueprint.",
-    "Also today.",
-    "Court nullified the nomination of Dr. Adewole Adebayo as candidate of Social Democratic Party, SDP, for the 2027 presidential election.",
-    "That's from Vanguard.",
-    "Elsewhere.",
-    "The Senate has passed a revised N66.46 trillion 2026 budget, approving an additional N150.9 billion for the Independent National Electoral Commission (INEC) to support preparations for the 2027 general elections.",
-    "That's from TVC News.",
-    "Meanwhile.",
-    "The Senate has confirmed the appointments of six nominees as commissioners of the Independent National Electoral Commission (INEC), as preparations gather momentum for the 2027 general elections.",
-    "That's from TVC News.",
-    "In another development.",
-    "Before the commencement of the screening exercise, a lawmaker from Bayelsa State, Sen. Seriake Dickson, raised concerns, describing as unusual the submission of the nominations barely six weeks before a consequential general election.",
-    "That's from Channels TV.",
-    "And finally.",
-    "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has dismissed moves by opposition political parties to unite against President Bola Ahmed Tinubu ahead of the 2027 general elections, describing the proposed coalition as an alliance unlikely to succeed because of conflicting presidential ambitions among its leading figures.",
-    "That's from Leadership.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-02.mp3",
-    "seconds": 171.1,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-10T08:42:00+00:00"
+ "updatedAt": "2026-12-10T14:43:21+00:00"
 }
