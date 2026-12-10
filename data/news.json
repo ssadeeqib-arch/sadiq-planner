@@ -1,6 +1,128 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-10",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-10",
+   "publishAt": "2026-12-10T10:30:00+01:00",
+   "createdAt": "2026-12-10T08:41:02+00:00",
+   "items": [
+    {
+     "id": "fa3f6f1f8d61",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Naira weakens to N1,393/$ as dollar firms after Fed rate decision",
+     "summary": "The naira weakened to N1,393 per dollar at the Nigerian Foreign Exchange Market (NFEM) on Wednesday, December 9, amid renewed strength in the US dollar following the Federal Reserve’s latest 25-basis-point interest rate hike.",
+     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+     "link": "https://nairametrics.com/2026/12/10/naira-weakens-to-n1393-as-dollar-firms-after-fed-rate-decision/"
+    },
+    {
+     "id": "0f93f7f7a6d2",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar gains as naira plunges to N1,515 at parallel market",
+     "summary": "The naira weakened further against the US dollar on Wednesday, exchanging at N1,515 per dollar at the parallel foreign exchange market.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-gains-as-naira-plunges-to-n1515-at-parallel-market/"
+    },
+    {
+     "id": "584b48b025f5",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tax Ombud, NIPOST Partner To Extend Taxpayer Protection Services To 774 LGAs",
+     "summary": "The Office of the Tax Ombud has partnered with the Nigerian Postal Service (NIPOST) to extend taxpayer protection and complaint resolution services to communities across Nigeria’s 774 local government areas.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tax-ombud-nipost-partner-to-extend-taxpayer-protection-services-to-774-lgas/"
+    },
+    {
+     "id": "954382b56937",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "CBN insists on January 1 deadline for data localization",
+     "summary": "Warns banks over offshore vendors By Juliet Umeh The Central Bank of Nigeria, CBN, has insisted that its January 1, 2027 deadline for payment data localisation remains unchanged, warning banks and other financial institutions that hosting primary databases locally does not automatically guarantee compliance if third-party vendors continue to process sensitive payment information offshore.",
+     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+     "link": "https://www.vanguardngr.com/2026/12/cbn-insists-on-january-1-deadline-for-data-localization/"
+    },
+    {
+     "id": "3acb981d2f77",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Gov Eno Presents N1.2trn 2027 Budget To Akwa Ibom Assembly",
+     "summary": "The budget, presented on Wednesday, December 9, 2026, is designed to consolidate projects under the ARISE Agenda and support the implementation of ARISE Agenda 2.0.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/10/gov-eno-presents-n1-2trn-2027-budget-to-akwa-ibom-assembly/"
+    },
+    {
+     "id": "f7d64c572810",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+     "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
+     "explain": "A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
+     "link": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
+    },
+    {
+     "id": "5820b44e7c5f",
+     "section": "world",
+     "source": "Reuters",
+     "title": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5"
+    },
+    {
+     "id": "7bd338e59244",
+     "section": "world",
+     "source": "BBC News",
+     "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+     "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+     "explain": "The Federal Reserve is America's central bank. Its interest-rate decisions move the dollar and affect money flowing into countries like Nigeria.",
+     "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Thursday, the tenth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Naira weakens to N1,393/$ as dollar firms after Fed rate decision.",
+    "Dollar gains as naira plunges to N1,515 at parallel market.",
+    "Tax Ombud, NIPOST Partner To Extend Taxpayer Protection Services To 774 LGAs.",
+    "We begin at home.",
+    "The naira weakened to N1,393 per dollar at the Nigerian Foreign Exchange Market (NFEM) on Wednesday, December 9, amid renewed strength in the US dollar following the Federal Reserve’s latest 25-basis-point interest rate hike.",
+    "That's from Nairametrics.",
+    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+    "Also at home.",
+    "The naira weakened further against the US dollar on Wednesday, exchanging at N1,515 per dollar at the parallel foreign exchange market.",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "The Office of the Tax Ombud has partnered with the Nigerian Postal Service (NIPOST) to extend taxpayer protection and complaint resolution services to communities across Nigeria’s 774 local government areas.",
+    "That's from TVC News.",
+    "In other business news.",
+    "Warns banks over offshore vendors By Juliet Umeh The Central Bank of Nigeria, CBN, has insisted that its January 1, 2027 deadline for payment data localisation remains unchanged, warning banks and other financial institutions that hosting primary databases locally does not automatically guarantee compliance if third-party vendors continue to process sensitive payment information offshore.",
+    "That's from Vanguard.",
+    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+    "Elsewhere at home.",
+    "The budget, presented on Wednesday, December 9, 2026, is designed to consolidate projects under the ARISE Agenda and support the implementation of ARISE Agenda 2.0.",
+    "That's from Channels TV.",
+    "Now, to the global economy.",
+    "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
+    "That's from CNBC.",
+    "In simple terms: A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
+    "COMMENTARY: China's crude oil imports roar in November, but may whimper by January.",
+    "That's from Reuters.",
+    "And finally.",
+    "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans.",
+    "That's from BBC News.",
+    "In simple terms: The Federal Reserve is America's central bank. Its interest-rate decisions move the dollar and affect money flowing into countries like Nigeria.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-10.mp3",
+    "seconds": 205.7,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-09",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1706,129 +1828,7 @@
     "seconds": 171.1,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-02",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-02",
-   "publishAt": "2026-12-02T10:30:00+01:00",
-   "createdAt": "2026-12-02T08:47:00+00:00",
-   "items": [
-    {
-     "id": "5fda9d94a963",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "NGX starts December in the red as banking stocks erase N357 billion",
-     "summary": "The Nigerian Exchange (NGX) opened the month of December on a bearish note, with equity investors losing N357.46 billion in market capitalisation as profit-taking dragged key stock benchmarks lower.",
-     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-     "link": "https://nairametrics.com/2026/12/02/ngx-starts-december-in-the-red-as-banking-stocks-erase-n357-billion/"
-    },
-    {
-     "id": "9fd0a5552401",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Naira extends November slide, loses more ground to dollar at N1,382/$",
-     "summary": "The naira extended its depreciation against the US dollar on Tuesday, December 1, closing at N1,382/$ on the Nigerian Foreign Exchange Market (NFEM) as pressure on the currency carried into the new month.",
-     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-     "link": "https://nairametrics.com/2026/12/02/naira-extends-november-slide-loses-more-ground-to-dollar-at-n1382/"
-    },
-    {
-     "id": "00871940a59a",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Shettima Arrives NGX For Listing Of Dangote Refinery Shares",
-     "summary": "Vice-President Kashim Shettima has arrived at the Nigerian Exchange (NGX) in Lagos for the official listing of Dangote Petroleum Refinery and Petrochemicals on the capital market.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/shettima-arrives-ngx-for-listing-of-dangote-refinery-shares/"
-    },
-    {
-     "id": "803626fa17a6",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Private sector credit hits N84.83 trillion as CBN rate cuts begin to bite",
-     "summary": "Nigeria’s credit to the private sector rose 14 per cent year-on-year to N84.83 trillion in October 2026, even as overall domestic credit contracted, according to …",
-     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-     "link": "https://blueprint.ng/private-sector-credit-hits-n84-83-trillion-as-cbn-rate-cuts-begin-to-bite/"
-    },
-    {
-     "id": "6d98df79ea51",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Economic expert backs VAT modification, urges government to fix CNG access",
-     "summary": "An economic expert, Dr Aliyu Ilias has described the federal government’s modification of Value Added Tax (VAT) and other taxes as a good move, but …",
-     "explain": "Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
-     "link": "https://blueprint.ng/economic-expert-backs-vat-modification-urges-government-to-fix-cng-access/"
-    },
-    {
-     "id": "9ddd368aba4e",
-     "section": "world",
-     "source": "Reuters",
-     "title": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1VXUHR6YmRlem5DMUFyYnZjOW5QU1d3V3JCaWw4anVIZ1BMY2RqVkw1a0F6VXAtTmkzTkNBMzJERmwyYnViYVZrVmp1WVMweVdNbWVITElvNzcweEwtTVR6RFN2cmFWb3dhSENOOFJvSXpsQ3pHM2F2bkl3T0ZCYlpyMThGeEgzb1dwekJuc0tpOTNnOEdRWXliS3dFVld4VUN0YjhoX0tnMEVNWXVxU3FqUXNWbVRnLV9qYnpRLThLcjA?oc=5"
-    },
-    {
-     "id": "83b0ac99c862",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "France strike puts wages and students’ futures in the spotlight",
-     "summary": "Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss"
-    },
-    {
-     "id": "ff1a5d92515c",
-     "section": "world",
-     "source": "CNBC",
-     "title": "China restricts exports of humanoid robots — and underlying tech",
-     "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Wednesday, the second of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "NGX starts December in the red as banking stocks erase N357 billion.",
-    "Naira extends November slide, loses more ground to dollar at N1,382/$.",
-    "Shettima Arrives NGX For Listing Of Dangote Refinery Shares.",
-    "We begin at home.",
-    "The Nigerian Exchange (NGX) opened the month of December on a bearish note, with equity investors losing N357.46 billion in market capitalisation as profit-taking dragged key stock benchmarks lower.",
-    "That's from Nairametrics.",
-    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-    "Also at home.",
-    "The naira extended its depreciation against the US dollar on Tuesday, December 1, closing at N1,382/$ on the Nigerian Foreign Exchange Market (NFEM) as pressure on the currency carried into the new month.",
-    "That's from Nairametrics.",
-    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-    "Still in Nigeria.",
-    "Vice-President Kashim Shettima has arrived at the Nigerian Exchange (NGX) in Lagos for the official listing of Dangote Petroleum Refinery and Petrochemicals on the capital market.",
-    "That's from TVC News.",
-    "In other business news.",
-    "Nigeria’s credit to the private sector rose 14 per cent year-on-year to N84.83 trillion in October 2026, even as overall domestic credit contracted, according to ….",
-    "That's from Blueprint.",
-    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-    "Elsewhere at home.",
-    "An economic expert, Dr Aliyu Ilias has described the federal government’s modification of Value Added Tax (VAT) and other taxes as a good move, but ….",
-    "That's from Blueprint.",
-    "In simple terms: Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
-    "Now, to the global economy.",
-    "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom.",
-    "That's from Reuters.",
-    "Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.",
-    "That's from Al Jazeera.",
-    "And finally.",
-    "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-    "That's from CNBC.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-02.mp3",
-    "seconds": 191.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-09T14:42:44+00:00"
+ "updatedAt": "2026-12-10T08:42:00+00:00"
 }
