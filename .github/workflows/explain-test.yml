@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q feedparser
-      - run: python scripts/tmp/probe.py > probe.txt 2>&1 || true
+      - run: bash scripts/tmp/probe.sh > probe.txt 2>&1 || true
       - continue-on-error: true
         run: |
           python - <<'PY'
