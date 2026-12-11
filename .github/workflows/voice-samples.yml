@@ -1,0 +1,27 @@
+name: Voice samples
+on:
+  push:
+    branches: [voice-samples]
+    paths: ["samples/make.py", ".github/workflows/voice-samples.yml"]
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q edge-tts ffmpeg-normalize || pip install -q edge-tts
+      - run: python samples/make.py
+      - run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null 2>&1 || true
+          cd samples
+          for f in *-dua.mp3; do n=${f%-dua.mp3}; ffmpeg -loglevel error -y -i "$f" -f lavfi -t 0.8 -i anullsrc=r=24000:cl=mono -i "$n-english.mp3" -filter_complex "[0:a][1:a][2:a]concat=n=3:v=0:a=1" -b:a 64k "$n.mp3" && rm "$f" "$n-english.mp3"; done
+          ls -la
+      - run: |
+          git config user.name "sadiq-planner bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples && git commit -qm "Voice samples" && git push -q
