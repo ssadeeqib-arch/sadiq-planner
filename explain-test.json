@@ -1,0 +1,86 @@
+{
+ "status": [
+  {
+   "explain_error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "explain_error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "explain_error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "items": [
+  {
+   "title": "Nigerian banking stocks lose N5.53 trillion, but brokers remain bullish",
+   "summary": "Nigerian banking stocks have lost N5.53 trillion in market value since September 2026, despite several lenders reporting strong earnings, while stockbrokers are still maintaining a bullish outlook on the sector.",
+   "explain": null
+  },
+  {
+   "title": "Tax Ombud, NIPOST sign MoU to extend services to 774 LGAs",
+   "summary": "The Office of the Tax Ombud has signed a Memorandum of Understanding (MoU) with the Nigerian Postal Service (NIPOST) to leverage its nationwide network of postal facilities across Nigeria’s 774 Local Government Areas (LGAs) to extend taxpayer protection and administrative justice services to rural communities and underserved populations.",
+   "explain": null
+  },
+  {
+   "title": "Nigeria’s economic outlook for 2027 positive – CBN",
+   "summary": "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence.",
+   "explain": null
+  },
+  {
+   "title": "Governor Aliyu’s ₦866.1bn 2027 Budget: Consolidating the gains of 2026",
+   "summary": "“For me, budgets are more than statements of priorities; their importance lies in their role as the vehicle for fulfilling my promises to the people. …",
+   "explain": null
+  },
+  {
+   "title": "Dangote Refinery drops to N530 as IPO rally evaporates",
+   "summary": "Dangote Petroleum Refinery and Petrochemicals shares fell to N530 at the close of trading on Friday, December 11, leaving the read more Dangote Refinery drops to N530 as IPO rally evaporates",
+   "explain": null
+  },
+  {
+   "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+   "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+   "explain": null
+  },
+  {
+   "title": "US stocks bounce back as oil prices tumble",
+   "summary": "",
+   "explain": null
+  },
+  {
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+   "explain": null
+  }
+ ],
+ "script": [
+  "Good morning, Sadiq. It's Friday, the eleventh of December. This is your business and economy update.",
+  "Here are the headlines.",
+  "Nigerian banking stocks lose N5.53 trillion, but brokers remain bullish.",
+  "Tax Ombud, NIPOST sign MoU to extend services to 774 LGAs.",
+  "Nigeria’s economic outlook for 2027 positive – CBN.",
+  "We begin at home.",
+  "Nigerian banking stocks have lost N5.53 trillion in market value since September 2026, despite several lenders reporting strong earnings, while stockbrokers are still maintaining a bullish outlook on the sector.",
+  "That's from Nairametrics.",
+  "Also at home.",
+  "The Office of the Tax Ombud has signed a Memorandum of Understanding (MoU) with the Nigerian Postal Service (NIPOST) to leverage its nationwide network of postal facilities across Nigeria’s 774 Local Government Areas (LGAs) to extend taxpayer protection and administrative justice services to rural communities and underserved populations.",
+  "That's from Vanguard.",
+  "Still in Nigeria.",
+  "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence.",
+  "That's from Vanguard.",
+  "In other business news.",
+  "“For me, budgets are more than statements of priorities; their importance lies in their role as the vehicle for fulfilling my promises to the people. ….",
+  "That's from Blueprint.",
+  "Elsewhere at home.",
+  "Dangote Petroleum Refinery and Petrochemicals shares fell to N530 at the close of trading on Friday, December 11, leaving the read more Dangote Refinery drops to N530 as IPO rally evaporates.",
+  "That's from BusinessDay.",
+  "Now, to the global economy.",
+  "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+  "That's from CNBC.",
+  "US stocks bounce back as oil prices tumble.",
+  "That's from Reuters.",
+  "And finally.",
+  "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+  "That's from BBC News.",
+  "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+ ]
+}
