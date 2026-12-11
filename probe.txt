@@ -1,4 +1,21 @@
-vnd 200 text/plain b'OK\r\n'
-json 200 text/plain b'OK\r\n'
-nofmt 200 text/plain b'OK\r\n'
-azure ERR URLError(gaierror(-2, 'Name or service not known'))
+== catalog
+HTTP/2 200 
+content-type: text/plain
+
+OK
+
+== chat
+HTTP/2 200 
+content-type: text/plain
+
+OK
+
+== chat no auth
+HTTP/2 200 
+content-type: text/plain
+
+OK
+
+== env
+RUNNER_ENVIRONMENT=github-hosted
+ImageOS=ubuntu26
