@@ -304,8 +304,13 @@ def plain_explanations(stories: list[dict], status: list) -> list[str | None]:
             req = urllib.request.Request(EXPLAIN_URL, data=body, method="POST", headers={
                 "Authorization": f"Bearer {token}", "Content-Type": "application/json", "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=90) as r:
-                reply = json.loads(r.read())
-            out = json.loads(reply["choices"][0]["message"]["content"]).get("explanations", [])
+                raw = r.read().decode("utf-8", "replace")
+            try:
+                content = json.loads(raw)["choices"][0]["message"]["content"]
+                found = re.search(r"\{.*\}", content, re.S)
+                out = json.loads(found.group(0) if found else content).get("explanations", [])
+            except (ValueError, KeyError, IndexError, TypeError, AttributeError) as ex:
+                raise ValueError(f"unreadable reply ({ex}): {raw[:300]}") from ex
             clean = []
             for i in range(len(stories)):
                 e = out[i] if i < len(out) and isinstance(out[i], str) else ""
