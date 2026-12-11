@@ -1,0 +1,36 @@
+name: Explain test
+on:
+  push:
+    branches: [explain-test]
+permissions:
+  contents: write
+  models: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q feedparser
+      - run: |
+          python - <<'PY'
+          import json, sys
+          sys.path.insert(0, "scripts")
+          import newsroom
+          from datetime import datetime
+          st = []
+          ed = newsroom.build_edition("business", datetime.now(newsroom.LAGOS), st)
+          out = {"status": [x for x in st if any(k.startswith("explain") for k in x)],
+                 "items": [{"title": i["title"], "summary": i["summary"], "explain": i["explain"]} for i in ed["items"]],
+                 "script": ed["script"]}
+          open("explain-test.json", "w").write(json.dumps(out, ensure_ascii=False, indent=1))
+          PY
+      - run: |
+          git config user.name "sadiq-planner bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add explain-test.json && git commit -qm "Explain test output" && git push -q

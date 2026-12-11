@@ -5,8 +5,10 @@
     python scripts/newsroom.py sec           # spoken version of new SEC circulars
 
 Stories come from the outlets' public RSS feeds: only the headline and the opening sentence are used,
-always with the outlet named and a link to the full story. There is no AI: stories are chosen by
-recency and relevance rules, and plain-language explanations come from a fixed glossary.
+always with the outlet named and a link to the full story. Stories are chosen by recency and relevance
+rules. Each business story then gets a short plain-language explanation of what it is really about, written
+by a language model on GitHub Models (free with the workflow's own token, no key needed) from the headline
+and opening only. If the model can't be reached, the bulletin goes out without explanations.
 
 The voice is Kokoro (open model, Apache-2.0), run on the GitHub server. Audio files are attached to the
 repository's "media" release, so they never bloat the code history; data/news.json lists the editions.
@@ -97,55 +99,22 @@ PRIORITY = {
 SKIP = re.compile(r"buy, sell or hold|where to invest|sponsored|advertorial|promo|giveaway|photos?:|video:|watch:|"
                   r"live updates|horoscope|recipe|quiz|opinion|editorial|column|letter to|podcast|transcript", re.I)
 
-# Plain-language explanations: the first time a term comes up in a bulletin, one short sentence follows.
-GLOSSARY: list[tuple[str, str]] = [
-    (r"monetary policy rate|\bmpr\b", "The monetary policy rate is the Central Bank's benchmark rate. When it rises, loans become more expensive for banks, businesses and families; when it falls, borrowing gets cheaper."),
-    (r"\binflation", "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before."),
-    (r"depreciat|weaken(s|ed|ing)? (against|to)", "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive."),
-    (r"apprecia|strengthen(s|ed|ing)? (against|to)", "When the naira appreciates, each dollar costs fewer naira, which eases the cost of imports."),
-    (r"money supply|\bm3\b|\bm2\b", "Money supply is the total amount of money circulating in the economy. When it grows too fast, it can push prices up."),
-    (r"external reserves|foreign reserves|fx reserves", "External reserves are the foreign currency the Central Bank keeps. They are the country's buffer for defending the naira and paying for imports."),
-    (r"\bnfem\b|nigerian foreign exchange market", "The Nigerian Foreign Exchange Market is the official market where banks and big companies buy and sell dollars."),
-    (r"market capitali[sz]ation", "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more."),
-    (r"all[- ]share index|\basi\b", "The All-Share Index tracks the average movement of share prices on the Nigerian Exchange. It is the quickest measure of how the stock market did."),
-    (r"\bipo\b|initial public offering", "An initial public offering is when a company sells its shares to the public for the first time and lists on the stock exchange."),
-    (r"\bvat\b|value added tax", "Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer."),
-    (r"withholding tax", "Withholding tax is a portion of a payment that the payer deducts in advance and passes to the tax authority on the receiver's behalf."),
-    (r"treasury bills?|t-bills?", "Treasury bills are short-term loans to the government, usually up to a year, that pay a fixed return."),
-    (r"eurobond", "A Eurobond is a bond a government or company sells abroad in a foreign currency, usually dollars, to raise money from international investors."),
-    (r"\byields?\b", "A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow."),
-    (r"\bbonds?\b", "A bond is a loan that investors give to a government or company, which pays them interest and returns the money at a set date."),
-    (r"\bgdp\b|gross domestic product", "Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking."),
-    (r"recession", "A recession is when the economy shrinks for two quarters in a row, which usually means lost jobs and lower incomes."),
-    (r"\bimf\b|international monetary fund", "The International Monetary Fund lends to countries in financial difficulty and advises them on economic policy."),
-    (r"\bopec\b", "OPEC is the group of major oil-producing countries, including Nigeria, that coordinate how much crude oil they pump."),
-    (r"\bbrent\b", "Brent is the global benchmark price for crude oil. Nigeria's budget and dollar earnings depend heavily on it."),
-    (r"profit after tax", "Profit after tax is what a company actually keeps after paying all its costs and taxes."),
-    (r"dividend", "A dividend is the share of profit a company pays out to its shareholders."),
-    (r"\breit\b|real estate investment trust", "A real estate investment trust pools investors' money to own property and shares the rental income with them."),
-    (r"\bafcfta\b|african continental free trade", "The African Continental Free Trade Area is the agreement to remove trade barriers between African countries, creating one large market."),
-    (r"subsidy", "A subsidy is money the government spends to keep a price below its real cost."),
-    (r"budget deficit|fiscal deficit", "A budget deficit is when the government spends more than it earns and has to borrow to cover the gap."),
-    (r"federal reserve|\bthe fed\b", "The Federal Reserve is America's central bank. Its interest-rate decisions move the dollar and affect money flowing into countries like Nigeria."),
-    (r"tariffs?", "A tariff is a tax on imported goods, which usually makes them more expensive for buyers."),
-    (r"forwards?\b.*(fx|turnover)|fx forwards", "An FX forward is a contract to buy or sell dollars at a fixed rate on a future date, which protects businesses from sudden currency swings."),
-    (r"\bfmdq\b", "FMDQ is the Nigerian exchange where bonds, treasury bills and currency trades are recorded."),
-    (r"joint venture", "A joint venture is a business arrangement where two or more parties share ownership, costs and profits of a project."),
-    (r"\bsukuk\b", "A sukuk is an Islamic bond: investors share in the income from a real asset instead of earning interest."),
-    (r"mutual fund", "A mutual fund pools money from many investors and a professional manager invests it for them."),
-    (r"interest rates?", "Interest rates are the price of borrowing money. Higher rates make loans dearer but savings more rewarding."),
-    (r"liquidity", "Liquidity is how much ready cash is available in the banking system or to a business."),
-    (r"capital gains?", "A capital gain is the profit made when you sell an asset for more than you paid for it."),
-    (r"\bcbn\b|central bank of nigeria", "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks."),
-]
-POLITICS_GLOSSARY: list[tuple[str, str]] = [
-    (r"\binec\b", "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria."),
-    (r"tribunal", "An election tribunal is a special court that hears disputes over election results."),
-    (r"impeach", "Impeachment is the process by which lawmakers can remove a governor or president from office for serious misconduct."),
-    (r"\befcc\b", "The EFCC is the Economic and Financial Crimes Commission, Nigeria's main anti-corruption agency."),
-    (r"plenary", "Plenary is the full sitting of the Senate or House of Representatives where bills are debated and voted on."),
-    (r"defect", "Defection is when a politician leaves one party to join another."),
-]
+# Plain-language explanations of each business story (see plain_explanations below).
+EXPLAIN_MODEL = os.environ.get("EXPLAIN_MODEL", "openai/gpt-4.1-mini")
+EXPLAIN_URL = "https://models.github.ai/inference/chat/completions"
+EXPLAIN_PROMPT = """You help a listener who has no background in finance or economics understand the business news.
+For each story you are given, write what the story is really about, in plain everyday English that anyone understands at once.
+
+Rules:
+- One or two short sentences, no more than 40 words in total.
+- Say what is happening and what it means in practice for ordinary people, businesses or Nigeria. Do not just define a term.
+- No jargon. If a technical idea is unavoidable, put it in everyday words.
+- Use only the facts in the headline and opening. Do not invent figures, names, causes or predictions.
+- If a story is too thin to explain, restate it as plainly as you can.
+- Write figures in words a newsreader can say, and avoid symbols such as %, $ or N.
+- Do not start with "In simple terms" or "This means".
+
+Reply with JSON only: {"explanations": ["...", "..."]}, one entry per story, in the same order."""
 
 ORD = ["", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth", "eleventh",
        "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth", "eighteenth", "nineteenth",
@@ -317,14 +286,38 @@ def say(s: str) -> str:
     return s[:1].upper() + s[1:]
 
 
-def explain(text: str, used: set[str], glossary) -> str | None:
-    for pattern, sentence in glossary:
-        if pattern in used:
-            continue
-        if re.search(pattern, text, re.I):
-            used.add(pattern)
-            return sentence
-    return None
+def plain_explanations(stories: list[dict], status: list) -> list[str | None]:
+    """One plain-language explanation per business story, from GitHub Models. None where unavailable."""
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token or not stories:
+        status.append({"explain": "skipped: no token"})
+        return [None] * len(stories)
+    listing = "\n\n".join(f"Story {i + 1}\nHeadline: {it['title']}\nOpening: {it['summary'] or '(none)'}" for i, it in enumerate(stories))
+    body = json.dumps({
+        "model": EXPLAIN_MODEL,
+        "temperature": 0.3,
+        "response_format": {"type": "json_object"},
+        "messages": [{"role": "system", "content": EXPLAIN_PROMPT}, {"role": "user", "content": listing}],
+    }).encode()
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(EXPLAIN_URL, data=body, method="POST", headers={
+                "Authorization": f"Bearer {token}", "Content-Type": "application/json", "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                reply = json.loads(r.read())
+            out = json.loads(reply["choices"][0]["message"]["content"]).get("explanations", [])
+            clean = []
+            for i in range(len(stories)):
+                e = out[i] if i < len(out) and isinstance(out[i], str) else ""
+                e = re.sub(r"^(in simple terms|this means|simply put)[:,]?\s*", "", e.strip(), flags=re.I)
+                clean.append(e[:1].upper() + e[1:] if 8 <= len(e) <= 400 else None)
+            status.append({"explain": f"ok ({EXPLAIN_MODEL})", "count": sum(1 for e in clean if e)})
+            return clean
+        except Exception as ex:
+            status.append({"explain_error": str(ex)[:200]})
+            import time as _t
+            _t.sleep(5 * (attempt + 1))
+    return [None] * len(stories)
 
 
 class Voice:
@@ -417,18 +410,17 @@ def build_edition(kind: str, now_local: datetime, status: list) -> dict | None:
     if not stories:
         return None
 
-    used: set[str] = set()
-    glossary = GLOSSARY if kind == "business" else POLITICS_GLOSSARY + GLOSSARY[:4]
+    # Only business stories are explained, and the explanation says what the story is about, not what a term means.
+    notes = plain_explanations([it for _, it in stories], status) if kind == "business" else [None] * len(stories)
     items = []
-    for section, it in stories:
-        text = f"{it['title']} {it['summary']}"
+    for (section, it), note in zip(stories, notes):
         items.append({
             "id": hashlib.sha1(it["link"].encode()).hexdigest()[:12],
             "section": section,
             "source": it["source"],
             "title": it["title"],
             "summary": it["summary"],
-            "explain": explain(text, used, glossary),
+            "explain": note,
             "link": it["link"],
         })
 
