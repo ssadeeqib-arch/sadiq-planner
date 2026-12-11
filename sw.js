@@ -1,5 +1,5 @@
 /* Sadiq planner service worker — makes the app open quickly and work offline. */
-const VERSION = "sadiq-planner-v1.10.1";
+const VERSION = "sadiq-planner-v1.11.0";
 const SHELL = "sadiq-planner-" + VERSION;
 const PRECACHE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/favicon-48.png", "icons/icon-96.png", "icons/badge-96.png"];
 /** On a slow connection, don't wait longer than this for the newest version before opening the saved one. */
@@ -60,7 +60,40 @@ self.addEventListener("fetch", (e) => {
   e.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req)));
 });
 
-// Tapping a prayer reminder opens the planner on the Prayer points screen.
+// Reminders sent from GitHub (scripts/notify.py) arrive here, so they show even when the planner is closed.
+// Each one is noted, so the open planner doesn't pop the same reminder a second time.
+const PUSH_SEEN = "sadiq-push";
+self.addEventListener("push", (e) => {
+  let m = {};
+  try {
+    m = e.data ? e.data.json() : {};
+  } catch {
+    m = { body: e.data ? e.data.text() : "" };
+  }
+  const tag = m.tag || "planner";
+  e.waitUntil(
+    Promise.all([
+      self.registration.showNotification(m.title || "Sadiq planner", {
+        body: m.body || "",
+        tag,
+        icon: new URL("icons/icon-192.png", self.registration.scope).href,
+        badge: new URL("icons/badge-96.png", self.registration.scope).href,
+        data: { url: m.url || "./#home" },
+      }),
+      caches
+        .open(PUSH_SEEN)
+        .then(async (c) => {
+          const r = await c.match("seen");
+          const seen = r ? await r.json().catch(() => ({})) : {};
+          seen[tag] = Date.now();
+          await c.put("seen", new Response(JSON.stringify(seen), { headers: { "content-type": "application/json" } }));
+        })
+        .catch(() => {}),
+    ]),
+  );
+});
+
+// Tapping a reminder opens the planner on the Prayer points screen.
 self.addEventListener("notificationclick", (e) => {
   e.notification.close();
   const target = new URL((e.notification.data && e.notification.data.url) || "./#prayer", self.registration.scope).href;
