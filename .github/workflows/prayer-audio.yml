@@ -1,0 +1,46 @@
+name: Prayer audio
+
+# Records new or edited prayer points in the planner's prayer voice (Andrew). See scripts/prayer_audio.py.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+    paths: ["scripts/prayer_audio.py", ".github/workflows/prayer-audio.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prayer-audio
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null)
+          pip install -q edge-tts google-auth requests cryptography
+      - name: Record what is new or changed
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: python scripts/prayer_audio.py
+      - name: Save
+        run: |
+          if [ -n "$(git status --porcelain audio/prayer)" ]; then
+            git config user.name "sadiq-planner bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A audio/prayer
+            git commit -q -m "Prayer audio: new recordings"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
