@@ -1,6 +1,128 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-11",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-11",
+   "publishAt": "2026-12-11T10:30:00+01:00",
+   "createdAt": "2026-12-11T08:41:10+00:00",
+   "items": [
+    {
+     "id": "c8c845651975",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Naira FX gap widens to N95.50 as parallel-market dollar rate climbs to N1,491",
+     "summary": "The gap between Nigeria’s official and parallel foreign exchange rates widened to N95.50 per dollar on Thursday, December 10, 2026, as the naira depreciated across both markets.",
+     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+     "link": "https://nairametrics.com/2026/12/11/naira-fx-gap-widens-to-n95-50-as-parallel-market-dollar-rate-climbs-to-n1491/"
+    },
+    {
+     "id": "42c1900b6383",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Tax Ombud, NIPOST sign MoU to extend services to 774 LGAs",
+     "summary": "The Office of the Tax Ombud has signed a Memorandum of Understanding (MoU) with the Nigerian Postal Service (NIPOST) to leverage its nationwide network of postal facilities across Nigeria’s 774 Local Government Areas (LGAs) to extend taxpayer protection and administrative justice services to rural communities and underserved populations.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/tax-ombud-nipost-sign-mou-to-extend-services-to-774-lgas/"
+    },
+    {
+     "id": "1665ad3502e4",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Nigeria’s economic outlook for 2027 positive – CBN",
+     "summary": "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence.",
+     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+     "link": "https://www.vanguardngr.com/2026/12/nigerias-economic-outlook-for-2027-positive-cbn/"
+    },
+    {
+     "id": "5b5c5e7d9feb",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Anger, Anxiety As ECOWAS MPs Reject 25% Budget Cut",
+     "summary": "Members of ECOWAS Parliament have expressed anger coupled with anxiety and vehemently rejected a proposed 25% reduction in the budget of the regional assembly, warning that this will undermine the legislative oversight and threaten democracy in the region.",
+     "explain": null,
+     "link": "https://leadership.ng/anger-anxiety-as-ecowas-mps-reject-25-budget-cut/"
+    },
+    {
+     "id": "be74cda7c178",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Sanwo-Olu Woos Danish Investors To Explore Opportunities In Lagos",
+     "summary": "Lagos State Governor, Babajide Sanwo-Olu, has invited Danish investors to explore business and investment opportunities in the state, highlighting its growing financial market and ongoing projects in infrastructure, technology, agriculture and manufacturing.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/sanwo-olu-woos-danish-investors-to-explore-opportunities-in-lagos/"
+    },
+    {
+     "id": "0316f304a7bf",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+     "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
+     "explain": "Interest rates are the price of borrowing money. Higher rates make loans dearer but savings more rewarding.",
+     "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
+    },
+    {
+     "id": "4d17f9232c68",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+     "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
+    },
+    {
+     "id": "928277f3a9d0",
+     "section": "world",
+     "source": "BBC News",
+     "title": "US inflation steady at 3.7% - here's what is happening with prices",
+     "summary": "US inflation eased slightly in November due to lower petrol prices.",
+     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+     "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Friday, the eleventh of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Naira FX gap widens to N95.50 as parallel-market dollar rate climbs to N1,491.",
+    "Tax Ombud, NIPOST sign MoU to extend services to 774 LGAs.",
+    "Nigeria’s economic outlook for 2027 positive – CBN.",
+    "We begin at home.",
+    "The gap between Nigeria’s official and parallel foreign exchange rates widened to N95.50 per dollar on Thursday, December 10, 2026, as the naira depreciated across both markets.",
+    "That's from Nairametrics.",
+    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
+    "Also at home.",
+    "The Office of the Tax Ombud has signed a Memorandum of Understanding (MoU) with the Nigerian Postal Service (NIPOST) to leverage its nationwide network of postal facilities across Nigeria’s 774 Local Government Areas (LGAs) to extend taxpayer protection and administrative justice services to rural communities and underserved populations.",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence.",
+    "That's from Vanguard.",
+    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
+    "In other business news.",
+    "Members of ECOWAS Parliament have expressed anger coupled with anxiety and vehemently rejected a proposed 25% reduction in the budget of the regional assembly, warning that this will undermine the legislative oversight and threaten democracy in the region.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "Lagos State Governor, Babajide Sanwo-Olu, has invited Danish investors to explore business and investment opportunities in the state, highlighting its growing financial market and ongoing projects in infrastructure, technology, agriculture and manufacturing.",
+    "That's from TVC News.",
+    "Now, to the global economy.",
+    "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
+    "That's from Al Jazeera.",
+    "In simple terms: Interest rates are the price of borrowing money. Higher rates make loans dearer but savings more rewarding.",
+    "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+    "That's from CNBC.",
+    "And finally.",
+    "US inflation eased slightly in November due to lower petrol prices.",
+    "That's from BBC News.",
+    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-11.mp3",
+    "seconds": 207.4,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-10",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1708,126 +1830,7 @@
     "seconds": 178.6,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-03",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-03",
-   "publishAt": "2026-12-03T10:30:00+01:00",
-   "createdAt": "2026-12-03T08:05:48+00:00",
-   "items": [
-    {
-     "id": "d37c52e9701f",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Dangote Refinery listing propels NGX market cap to record N229.7 trillion",
-     "summary": "The Nigerian Exchange (NGX) equities market reached a milestone on Wednesday, December 2, 2026, as total market capitalisation surged to an all-time high of N229.71 trillion.",
-     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-     "link": "https://nairametrics.com/2026/12/02/dangote-refinery-listing-propels-ngx-market-cap-to-record-n229-7-trillion/"
-    },
-    {
-     "id": "91996368c8f5",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Federal Government, World Bank Clear 26 States for NG-CARES 2.0 Participation",
-     "summary": "The federal government and the World Bank have cleared 26 states to participate in the second phase of the Nigeria Community Action for Resilience and Economic Stimulus Programme, NG-CARES 2.0.",
-     "explain": null,
-     "link": "https://leadership.ng/federal-government-world-bank-clear-26-states-for-ng-cares-2-0-participation/"
-    },
-    {
-     "id": "9039983bb426",
-     "section": "local",
-     "source": "BusinessDay",
-     "title": "NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports",
-     "summary": "The Nigerian Export Promotion Council (NEPC) and DHL International Nigeria Limited have launched an export capacity-building initiative... read more NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports",
-     "explain": null,
-     "link": "https://businessday.ng/news/article/nepc-dhl-target-1250-smes-with-export-training-initiative-to-boost-non-oil-exports/"
-    },
-    {
-     "id": "22e9e203c733",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Electricity: 66% Of Band A Consumers Get Less Than Eight Hours Of Power – CADEF",
-     "summary": "The Executive Director of CADEF, Chiso Ndukwe, disclosed this during her appearance on Channels Television's Sunrise Daily programme on Wednesday, where she presented findings from the organisation's survey on electricity affordability, accessibility and consumer experiences.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/03/electricity-66-of-band-a-consumers-get-less-than-eight-hours-of-power-cadef/"
-    },
-    {
-     "id": "43cb27a824d9",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Nigerians can now access pension services from home – PenCom",
-     "summary": "Nigerians can now register for pensions, update their personal details and transfer their Retirement Savings Accounts (RSAs) without visiting pension offices, following the launch of a new digital platform by the National Pension Commission (PenCom).",
-     "explain": null,
-     "link": "https://dailytrust.com/nigerians-can-now-access-pension-services-from-home-pencom/"
-    },
-    {
-     "id": "cd4764b05bbc",
-     "section": "world",
-     "source": "Reuters",
-     "title": "German fuel price cap will only slow pump price rises, economy minister says",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNFRhby1QaE1sb3gxa25xMVN6ek85N0lJTFNSSVR0V2pZejUwdGFQQ085ZVFlX2t0NWpaUHN6Tms5VXZwaWFNdmE2Ync2UFdCYlpHSy1vLUtEbXFoZ3FxMHN6VEdRZW5USW5zRjlxbWc0V1pudFF6TmdBZ1ZwQzlGNmNaczZVam9LUVpnQTh2OE1VZw?oc=5"
-    },
-    {
-     "id": "e9c7ed4b310f",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Trump pardons boxing legend Joe Louis over tax issues",
-     "summary": "Louis, who defended his heavyweight title 25 times, was 'one of the Greatest Boxing Champions of All Time', Trump said.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
-    },
-    {
-     "id": "9300133d4ff0",
-     "section": "world",
-     "source": "BBC News",
-     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-     "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Thursday, the third of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Dangote Refinery listing propels NGX market cap to record N229.7 trillion.",
-    "Federal Government, World Bank Clear 26 States for NG-CARES 2.0 Participation.",
-    "NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports.",
-    "We begin at home.",
-    "The Nigerian Exchange (NGX) equities market reached a milestone on Wednesday, December 2, 2026, as total market capitalisation surged to an all-time high of N229.71 trillion.",
-    "That's from Nairametrics.",
-    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-    "Also at home.",
-    "The federal government and the World Bank have cleared 26 states to participate in the second phase of the Nigeria Community Action for Resilience and Economic Stimulus Programme, NG-CARES 2.0.",
-    "That's from Leadership.",
-    "Still in Nigeria.",
-    "The Nigerian Export Promotion Council (NEPC) and DHL International Nigeria Limited have launched an export capacity-building initiative... read more NEPC, DHL target 1,250 SMEs with export training initiative to boost non-oil exports.",
-    "That's from BusinessDay.",
-    "In other business news.",
-    "The Executive Director of CADEF, Chiso Ndukwe, disclosed this during her appearance on Channels Television's Sunrise Daily programme on Wednesday, where she presented findings from the organisation's survey on electricity affordability, accessibility and consumer experiences.",
-    "That's from Channels TV.",
-    "Elsewhere at home.",
-    "Nigerians can now register for pensions, update their personal details and transfer their Retirement Savings Accounts (RSAs) without visiting pension offices, following the launch of a new digital platform by the National Pension Commission (PenCom).",
-    "That's from Daily Trust.",
-    "Now, to the global economy.",
-    "German fuel price cap will only slow pump price rises, economy minister says.",
-    "That's from Reuters.",
-    "Louis, who defended his heavyweight title 25 times, was 'one of the Greatest Boxing Champions of All Time', Trump said.",
-    "That's from Al Jazeera.",
-    "And finally.",
-    "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-    "That's from BBC News.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-03.mp3",
-    "seconds": 178.6,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-10T14:43:21+00:00"
+ "updatedAt": "2026-12-11T08:43:14+00:00"
 }
