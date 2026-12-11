@@ -1,0 +1,4 @@
+vnd 200 text/plain b'OK\r\n'
+json 200 text/plain b'OK\r\n'
+nofmt 200 text/plain b'OK\r\n'
+azure ERR URLError(gaierror(-2, 'Name or service not known'))
