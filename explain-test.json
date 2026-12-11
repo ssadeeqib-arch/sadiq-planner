@@ -1,13 +1,13 @@
 {
  "status": [
   {
-   "explain_error": "Expecting value: line 1 column 1 (char 0)"
+   "explain_error": "unreadable reply (Expecting value: line 1 column 1 (char 0)): OK\r\n"
   },
   {
-   "explain_error": "Expecting value: line 1 column 1 (char 0)"
+   "explain_error": "unreadable reply (Expecting value: line 1 column 1 (char 0)): OK\r\n"
   },
   {
-   "explain_error": "Expecting value: line 1 column 1 (char 0)"
+   "explain_error": "unreadable reply (Expecting value: line 1 column 1 (char 0)): OK\r\n"
   }
  ],
  "items": [
