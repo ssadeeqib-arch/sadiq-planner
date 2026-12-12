@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-12",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-12",
+   "publishAt": "2026-12-12T17:45:00+01:00",
+   "createdAt": "2026-12-12T14:41:09+00:00",
+   "items": [
+    {
+     "id": "1f9f063e4cfe",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "2027: Hot spots in race for Senate",
+     "summary": "Elections into the Red Chamber of the National Assembly will be conducted on January 16, 2027, the same day with the presidential and House of Representatives elections.",
+     "explain": null,
+     "link": "https://dailytrust.com/2027-hot-spots-in-race-for-senate/"
+    },
+    {
+     "id": "1885361296ab",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: We Uploaded 75% Of Our Agents On INEC’s Portal – Labour Party",
+     "summary": "The Labour Party (LP), said it has hit 75 per cent in the upload of its polling unit agents to the Independent National Electoral Commission (INEC) portal ahead of the 2027 general elections.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-we-uploaded-75-of-our-agents-on-inecs-portal-labour-party/"
+    },
+    {
+     "id": "9eda33bfd217",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Miami Ad Truck: APC accuses Atiku of ‘attacking Nigeria’; ‘Tinubu is not Nigeria,’ ADC fires back",
+     "summary": "“Atiku’s vile smear campaign doesn’t just target President Tinubu. It targets and scandalises every single Nigerian\"",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/miami-ad-truck-apc-accuses-atiku-of-attacking-nigeria-adc-fires-back-says-tinubu-is-not-nigeria/"
+    },
+    {
+     "id": "ab499bad7524",
+     "section": "local",
+     "source": "Premium Times",
+     "title": "APC accuses Atiku of attacking Nigeria’s image over anti-Tinubu campaign in US",
+     "summary": "APC says Atiku is undermining Nigeria’s international reputation through an advertising campaign targeting President Bola Tinubu around the venue of the forthcoming G20 summit in Miami.",
+     "explain": null,
+     "link": "https://www.premiumtimesng.com/news/top-news/931892-apc-accuses-atiku-of-attacking-nigerias-image-over-anti-tinubu-campaign-in-us.html"
+    },
+    {
+     "id": "69c4c7e29391",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Kwara Has No Reason Not To Vote APC, Shettima Tells Voters",
+     "summary": "Vice President Kashim Shettima has declared that Kwara State has no reason not to vote for the All Progressives Congress (APC) in the 2027 general elections, citing the benefits the state has received under President Bola Tinubu’s administration.",
+     "explain": null,
+     "link": "https://leadership.ng/kwara-has-no-reason-not-to-vote-apc-shettima-tells-voters/"
+    },
+    {
+     "id": "379c17d2af64",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Atiku, Amaechi’ll win 2027 election overwhelmingly, Rivers monarch predicts",
+     "summary": "… Presents ADC presidential candidate with symbolic staff of office, eagle feather A traditional ruler in Rivers State, His Royal Majesty Eze Victor Nnanna, Worluchem …",
+     "explain": null,
+     "link": "https://blueprint.ng/atiku-amaechill-win-2027-election-overwhelmingly-rivers-monarch-predicts/"
+    },
+    {
+     "id": "9991cba4bf57",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Plateau APC resumes campaign after security concerns",
+     "summary": "The All Progressives Congress (APC) in Plateau State has announced plans to resume its governorship campaign through town hall meetings across the state's 17 local government areas ahead of the 2027 general elections.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/plateau-apc-resumes-campaign-after-security-concerns/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Saturday, the twelfth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027: Hot spots in race for Senate.",
+    "2027: We Uploaded 75% Of Our Agents On INEC’s Portal – Labour Party.",
+    "Miami Ad Truck: APC accuses Atiku of ‘attacking Nigeria’; ‘Tinubu is not Nigeria,’ ADC fires back.",
+    "We begin with this.",
+    "Elections into the Red Chamber of the National Assembly will be conducted on January 16, 2027, the same day with the presidential and House of Representatives elections.",
+    "That's from Daily Trust.",
+    "In other news.",
+    "The Labour Party (LP), said it has hit 75 per cent in the upload of its polling unit agents to the Independent National Electoral Commission (INEC) portal ahead of the 2027 general elections.",
+    "That's from Leadership.",
+    "Also today.",
+    "“Atiku’s vile smear campaign doesn’t just target President Tinubu. It targets and scandalises every single Nigerian\".",
+    "That's from Vanguard.",
+    "Elsewhere.",
+    "APC says Atiku is undermining Nigeria’s international reputation through an advertising campaign targeting President Bola Tinubu around the venue of the forthcoming G20 summit in Miami.",
+    "That's from Premium Times.",
+    "Meanwhile.",
+    "Vice President Kashim Shettima has declared that Kwara State has no reason not to vote for the All Progressives Congress (APC) in the 2027 general elections, citing the benefits the state has received under President Bola Tinubu’s administration.",
+    "That's from Leadership.",
+    "In another development.",
+    "… Presents ADC presidential candidate with symbolic staff of office, eagle feather A traditional ruler in Rivers State, His Royal Majesty Eze Victor Nnanna, Worluchem ….",
+    "That's from Blueprint.",
+    "And finally.",
+    "The All Progressives Congress (APC) in Plateau State has announced plans to resume its governorship campaign through town hall meetings across the state's 17 local government areas ahead of the 2027 general elections.",
+    "That's from Vanguard.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-12.mp3",
+    "seconds": 146.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-12",
    "kind": "business",
    "title": "Business & Economy",
@@ -1719,114 +1826,7 @@
     "seconds": 211.6,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-04",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-04",
-   "publishAt": "2026-12-04T17:45:00+01:00",
-   "createdAt": "2026-12-04T14:41:38+00:00",
-   "items": [
-    {
-     "id": "c354e537e6eb",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "APC: Obasanjo’s endorsement of Obi-Kwankwaso won’t determine Nigeria’s political future",
-     "summary": "The All Progressives Congress (APC) has said former President Olusegun Obasanjo’s reported opposition to President Bola Ahmed Tinubu’s re-election bid in 2027 will not determine …",
-     "explain": null,
-     "link": "https://blueprint.ng/apc-obasanjos-endorsement-of-obi-kwankwaso-wont-determine-nigerias-political-future/"
-    },
-    {
-     "id": "30995948c1f6",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Okpebholo explains why he wears Tinubu’s cap; insists he’ll resign if president loses re-election",
-     "summary": "Okpebholo also stood by his earlier pledge to resign as governor if Tinubu fails to secure re-election, saying he was confident of the President’s chances.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/okpebholo-explains-why-he-wears-tinubus-cap-insists-hell-resign-if-president-loses-re-election/"
-    },
-    {
-     "id": "67655975d482",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Gombe PDP heads to Supreme Court over Pantami",
-     "summary": "The Peoples Democratic Party (PDP) in Gombe State has disclosed that it would approach the Supreme Court to appeal the Court of Appeal judgment that invalidated its governorship primary and barred its candidate, Professor Isa Ibrahim Pantami, from participating in a fresh exercise.",
-     "explain": null,
-     "link": "https://dailytrust.com/gombe-pdp-heads-to-supreme-court-over-pantami/"
-    },
-    {
-     "id": "8fc7df4c8d11",
-     "section": "local",
-     "source": "Leadership",
-     "title": "JUST IN: Court Dismisses APM Suits Challenging Shehu Buba’s Bauchi 2027 Governorship Candidacy",
-     "summary": "The Federal High Court in Bauchi has dismissed two lawsuits instituted by the Allied Peoples Movement (APM) challenging the nomination processes that produced the Peoples Redemption Party (PRP) governorship candidate, Senator Shehu Buba Umar, and his running mate, Hon.",
-     "explain": null,
-     "link": "https://leadership.ng/just-in-court-dismisses-apm-suits-challenging-shehu-bubas-bauchi-2027-governorship-candidacy/"
-    },
-    {
-     "id": "662912dc4983",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "NIGERIA DAILY: Pantami’s Governorship Bid: “We Are Appealing the Case” – Campaign DG",
-     "summary": "Download Here The Court of Appeal has ruled against Professor Isa Ali Pantami’s participation in the Gombe governorship race, yet his campaign activities have continued.",
-     "explain": null,
-     "link": "https://dailytrust.com/nigeria-daily-pantamis-governorship-bid-we-are-appealing-the-case-campaign-dg/"
-    },
-    {
-     "id": "74ab2f59a04e",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Tinubu ’s aide knocks Obasanjo over support for Obi-Kwankwaso ticket",
-     "summary": "A Special Assistant to President Bola Tinubu on Social Media, Dada Olusegun, has criticised former President Olusegun Obasanjo over his endorsement of a possible Peter …",
-     "explain": null,
-     "link": "https://blueprint.ng/tinubu-s-aide-knocks-obasanjo-over-support-for-obi-kwankwaso-ticket/"
-    },
-    {
-     "id": "798f0c1405e0",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "2027: APC Trying To Sabotage Opposition Parties, They Can’t Win Elections – Bugaje",
-     "summary": "He argued that the APC's control of several state governments did not necessarily translate into popular support, insisting that the ruling party was concerned about the SDP's growing popularity and policy proposals.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/03/2027-apc-trying-to-sabotage-opposition-parties-they-cant-win-elections-bugaje/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Friday, the fourth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "APC: Obasanjo’s endorsement of Obi-Kwankwaso won’t determine Nigeria’s political future.",
-    "Okpebholo explains why he wears Tinubu’s cap; insists he’ll resign if president loses re-election.",
-    "Gombe PDP heads to Supreme Court over Pantami.",
-    "We begin with this.",
-    "The All Progressives Congress (APC) has said former President Olusegun Obasanjo’s reported opposition to President Bola Ahmed Tinubu’s re-election bid in 2027 will not determine ….",
-    "That's from Blueprint.",
-    "In other news.",
-    "Okpebholo also stood by his earlier pledge to resign as governor if Tinubu fails to secure re-election, saying he was confident of the President’s chances.",
-    "That's from Vanguard.",
-    "Also today.",
-    "The Peoples Democratic Party (PDP) in Gombe State has disclosed that it would approach the Supreme Court to appeal the Court of Appeal judgment that invalidated its governorship primary and barred its candidate, Professor Isa Ibrahim Pantami, from participating in a fresh exercise.",
-    "That's from Daily Trust.",
-    "Elsewhere.",
-    "The Federal High Court in Bauchi has dismissed two lawsuits instituted by the Allied Peoples Movement (APM) challenging the nomination processes that produced the Peoples Redemption Party (PRP) governorship candidate, Senator Shehu Buba Umar, and his running mate, Hon.",
-    "That's from Leadership.",
-    "Meanwhile.",
-    "Download Here The Court of Appeal has ruled against Professor Isa Ali Pantami’s participation in the Gombe governorship race, yet his campaign activities have continued.",
-    "That's from Daily Trust.",
-    "In another development.",
-    "A Special Assistant to President Bola Tinubu on Social Media, Dada Olusegun, has criticised former President Olusegun Obasanjo over his endorsement of a possible Peter ….",
-    "That's from Blueprint.",
-    "And finally.",
-    "He argued that the APC's control of several state governments did not necessarily translate into popular support, insisting that the ruling party was concerned about the SDP's growing popularity and policy proposals.",
-    "That's from Channels TV.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-04.mp3",
-    "seconds": 150.4,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-12T08:42:02+00:00"
+ "updatedAt": "2026-12-12T14:42:30+00:00"
 }

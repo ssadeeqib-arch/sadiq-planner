@@ -98,7 +98,7 @@
   ]
  },
  "politics": {
-  "at": "2026-12-11T14:41:15+00:00",
+  "at": "2026-12-12T14:41:19+00:00",
   "log": [
    {
     "feed": "https://www.channelstv.com/category/politics/feed/",
@@ -123,22 +123,12 @@
    {
     "feed": "https://www.vanguardngr.com/category/politics/feed/",
     "ok": true,
-    "recent": 13
+    "recent": 15
    },
    {
     "feed": "https://leadership.ng/category/politics/feed/",
-    "ok": false,
-    "error": "HTTP Error 502: Bad Gateway"
-   },
-   {
-    "feed": "https://leadership.ng/feed/",
-    "ok": false,
-    "error": "HTTP Error 502: Bad Gateway"
-   },
-   {
-    "feed": "google:leadership.ng",
     "ok": true,
-    "recent": 79
+    "recent": 10
    },
    {
     "feed": "https://dailytrust.com/category/politics/feed/",
@@ -163,12 +153,12 @@
    {
     "feed": "https://www.premiumtimesng.com/news/headlines/feed",
     "ok": true,
-    "recent": 13
+    "recent": 6
    },
    {
     "feed": "https://punchng.com/topics/politics/feed/",
     "ok": true,
-    "recent": 30
+    "recent": 26
    }
   ]
  }
