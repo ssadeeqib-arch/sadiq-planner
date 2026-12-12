@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-12",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-12",
+   "publishAt": "2026-12-12T10:30:00+01:00",
+   "createdAt": "2026-12-12T08:41:02+00:00",
+   "items": [
+    {
+     "id": "58d7d2e7d501",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Nigerian banking stocks lose N5.53 trillion, but brokers remain bullish",
+     "summary": "Nigerian banking stocks have lost N5.53 trillion in market value since September 2026, despite several lenders reporting strong earnings, while stockbrokers are still maintaining a bullish outlook on the sector.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/11/nigerian-banking-stocks-lose-n5-53-trillion-but-brokers-remain-bullish/"
+    },
+    {
+     "id": "da27b32c530d",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Egypt raises petrol, diesel prices in second 2026 hike",
+     "summary": "Egypt has increased the prices of petrol and diesel by between nine and 10 per cent, marking its second fuel price adjustment in 2026 as …",
+     "explain": null,
+     "link": "https://blueprint.ng/egypt-raises-petrol-diesel-prices-in-second-2026-hike/"
+    },
+    {
+     "id": "03c1eedaa61d",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Tax breaks/Highway Extortion: CPPE warns against sabotage",
+     "summary": "ABUJA — THE Centre for the Promotion of Private Enterprise (CPPE) has warned that Federal Government’s latest tax concessions and crackdown on illegal highway collections could provide significant relief to struggling businesses and millions of Nigerians, but failure to enforce the measures or pass the benefits to consumers could undermine their impact.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/tax-breaks-highway-extortion-cppe-warns-against-sabotage/"
+    },
+    {
+     "id": "9e645a9a735a",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Federal Govt Targets Gas Delivery From AKK Pipeline Before Year-end, Eyes $30bn Investments",
+     "summary": "The federal government has said initial gas delivery through the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline will begin before the end of 2026, as it seeks about $30 billion in fresh investments to expand Nigeria’s gas sector.",
+     "explain": null,
+     "link": "https://leadership.ng/federal-govt-targets-gas-delivery-from-akk-pipeline-before-year-end-eyes-30bn-investments/"
+    },
+    {
+     "id": "56b0b26586c3",
+     "section": "local",
+     "source": "Reuters",
+     "title": "Ukraine cannot issue new debt without risking IMF sustainability rules, sources say",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1NqdVVmQ3pSY3dfVF9OWEx4clJybHJaNkNPeXc5VGdXdTZLWXk5UHA1LUQ4cU9KeHdseF9lYW5JX0RYM0QxcGFmZWZENFdIaHpFRDlwbnpoTFNqSE1nZlVhMUwxMXhjcUkxVjFiQ1hZTlhNeXcyLVRqbHRhZ2VkTXQxUjBka2pCRFFrNkJ1cExqS2JFbGM3ay1COUUwM095MDJrSHRRYTdXZFJURWd1enJiTm1YLVBlaHFwUg?oc=5"
+    },
+    {
+     "id": "81bc0723e7e4",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+     "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
+    },
+    {
+     "id": "df5d400d4962",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Fed's Cook says central bank has more rate hikes ahead of it",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5"
+    },
+    {
+     "id": "51211daafa3d",
+     "section": "world",
+     "source": "BBC News",
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Saturday, the twelfth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Nigerian banking stocks lose N5.53 trillion, but brokers remain bullish.",
+    "Egypt raises petrol, diesel prices in second 2026 hike.",
+    "Tax breaks/Highway Extortion: CPPE warns against sabotage.",
+    "We begin at home.",
+    "Nigerian banking stocks have lost N5.53 trillion in market value since September 2026, despite several lenders reporting strong earnings, while stockbrokers are still maintaining a bullish outlook on the sector.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "Egypt has increased the prices of petrol and diesel by between nine and 10 per cent, marking its second fuel price adjustment in 2026 as ….",
+    "That's from Blueprint.",
+    "Still in Nigeria.",
+    "ABUJA — THE Centre for the Promotion of Private Enterprise (CPPE) has warned that Federal Government’s latest tax concessions and crackdown on illegal highway collections could provide significant relief to struggling businesses and millions of Nigerians, but failure to enforce the measures or pass the benefits to consumers could undermine their impact.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "The federal government has said initial gas delivery through the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline will begin before the end of 2026, as it seeks about $30 billion in fresh investments to expand Nigeria’s gas sector.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "Ukraine cannot issue new debt without risking IMF sustainability rules, sources say.",
+    "That's from Reuters.",
+    "Now, to the global economy.",
+    "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+    "That's from CNBC.",
+    "Fed's Cook says central bank has more rate hikes ahead of it.",
+    "That's from Reuters.",
+    "And finally.",
+    "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-12.mp3",
+    "seconds": 154.2,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-11",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1708,129 +1826,7 @@
     "seconds": 150.4,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-04",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-04",
-   "publishAt": "2026-12-04T10:30:00+01:00",
-   "createdAt": "2026-12-04T08:41:30+00:00",
-   "items": [
-    {
-     "id": "07d646bf8f5d",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "CBN introduces three-tier FX dealer categories, sets N20bn capital for non-banks",
-     "summary": "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation for participants in the Nigerian foreign exchange (FX) market, setting minimum capital requirements of N20 billion and N10 billion for two categories of non-bank authorised dealers.",
-     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-     "link": "https://www.vanguardngr.com/2026/12/cbn-introduces-three-tier-fx-dealer-categories-sets-n20bn-capital-for-non-banks/"
-    },
-    {
-     "id": "52a7b75f857c",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "CBN ‘s 3-tier FX framework sets N20 billion, N10 billion capital for non-bank dealers",
-     "summary": "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation framework for participants in the Nigerian Foreign Exchange Market (NFEM), setting minimum share capital …",
-     "explain": "The Nigerian Foreign Exchange Market is the official market where banks and big companies buy and sell dollars.",
-     "link": "https://blueprint.ng/cbn-s-3-tier-fx-framework-sets-n20-billion-n10-billion-capital-for-non-bank-dealers/"
-    },
-    {
-     "id": "6d4ee217ee10",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "CBN restructures FX market, introduces 3 dealer categories",
-     "summary": "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/cbn-restructures-fx-market-introduces-3-dealer-categories/"
-    },
-    {
-     "id": "abaabad27dd1",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Ododo approves N940.18 billion 2027 budget, prioritises infrastructure, pensioners’ welfare",
-     "summary": "The Kogi state governor, Alhaji Ahmed Usman Ododo, has approved a proposed ₦940.18 billion 2027 budget estimate, with emphasis on capital expenditure, infrastructure development, human …",
-     "explain": null,
-     "link": "https://blueprint.ng/ododo-approves-n940-18-billion-2027-budget-prioritises-infrastructure-pensioners-welfare/"
-    },
-    {
-     "id": "79955c4bb622",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Nigeria’s GDP Rebounds 53.4% To $386.67bn, Becomes Africa’s Third-Largest Economy – IMPI",
-     "summary": "Nigeria’s economy has recorded a 53.4 per cent rebound in dollar-denominated Gross Domestic Product (GDP) from its 2024 low, reclaiming its position as Africa’s third-largest economy, according to the Independent Media and Policy Initiative (IMPI).",
-     "explain": "Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
-     "link": "https://www.tvcnews.tv/nigerias-gdp-rebounds-53-4-to-386-67bn-becomes-africas-third-largest-economy-impi/"
-    },
-    {
-     "id": "1378d28890b0",
-     "section": "world",
-     "source": "CNBC",
-     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-     "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-     "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
-    },
-    {
-     "id": "945fb32cd3fb",
-     "section": "world",
-     "source": "Reuters",
-     "title": "India central bank sees no systemic risk in gold loans, urges restraint on auctions",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2VhZjhvY2tZU1hwQmxHZjhja0pzOUtRNkJhSDJDMEgzbHFhV0xIVm9PaXVuX1Vka01FR2o5RGlEYXZUdzExVUJuN1VTbzdRM182ejI3R1FPZWdHZ0FqMTFKWmduYzdVREV0SXFjWUg4dGcyZmhwd0NsblRDTDhxT2lwQVd2UGZYMXNiYkxBZDJwT1FId0p2MnRXZkNodlZEMHVXWl9KeWFBSm1mSHVXS0I4ZW1ZWnRwUHp1ajE5OHVydw?oc=5"
-    },
-    {
-     "id": "cda033464aeb",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-     "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Friday, the fourth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "CBN introduces three-tier FX dealer categories, sets N20bn capital for non-banks.",
-    "CBN ‘s 3-tier FX framework sets N20 billion, N10 billion capital for non-bank dealers.",
-    "CBN restructures FX market, introduces 3 dealer categories.",
-    "We begin at home.",
-    "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation for participants in the Nigerian foreign exchange (FX) market, setting minimum capital requirements of N20 billion and N10 billion for two categories of non-bank authorised dealers.",
-    "That's from Vanguard.",
-    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-    "Also at home.",
-    "The Central Bank of Nigeria (CBN) has introduced a three-tier categorisation framework for participants in the Nigerian Foreign Exchange Market (NFEM), setting minimum share capital ….",
-    "That's from Blueprint.",
-    "In simple terms: The Nigerian Foreign Exchange Market is the official market where banks and big companies buy and sell dollars.",
-    "Still in Nigeria.",
-    "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
-    "That's from Vanguard.",
-    "In other business news.",
-    "The Kogi state governor, Alhaji Ahmed Usman Ododo, has approved a proposed ₦940.18 billion 2027 budget estimate, with emphasis on capital expenditure, infrastructure development, human ….",
-    "That's from Blueprint.",
-    "Elsewhere at home.",
-    "Nigeria’s economy has recorded a 53.4 per cent rebound in dollar-denominated Gross Domestic Product (GDP) from its 2024 low, reclaiming its position as Africa’s third-largest economy, according to the Independent Media and Policy Initiative (IMPI).",
-    "That's from TVC News.",
-    "In simple terms: Gross Domestic Product is the total value of everything the economy produces. Its growth rate shows whether the economy is expanding or shrinking.",
-    "Now, to the global economy.",
-    "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-    "That's from CNBC.",
-    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-    "India central bank sees no systemic risk in gold loans, urges restraint on auctions.",
-    "That's from Reuters.",
-    "And finally.",
-    "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
-    "That's from Al Jazeera.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-04.mp3",
-    "seconds": 201.9,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-11T14:42:43+00:00"
+ "updatedAt": "2026-12-12T08:42:02+00:00"
 }

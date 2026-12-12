@@ -1,6 +1,6 @@
 {
  "business": {
-  "at": "2026-12-11T08:41:50+00:00",
+  "at": "2026-12-12T08:41:15+00:00",
   "log": [
    {
     "feed": "https://www.channelstv.com/category/business/feed/",
@@ -15,17 +15,22 @@
    {
     "feed": "https://www.tvcnews.tv/category/business/feed/",
     "ok": true,
-    "recent": 3
+    "recent": 0
+   },
+   {
+    "feed": "https://www.tvcnews.tv/feed/",
+    "ok": true,
+    "recent": 10
    },
    {
     "feed": "https://www.vanguardngr.com/category/business/feed/",
     "ok": true,
-    "recent": 8
+    "recent": 3
    },
    {
     "feed": "https://leadership.ng/category/business/feed/",
-    "ok": false,
-    "error": "The read operation timed out"
+    "ok": true,
+    "recent": 0
    },
    {
     "feed": "https://leadership.ng/feed/",
@@ -55,7 +60,7 @@
    {
     "feed": "google:reuters.com",
     "ok": true,
-    "recent": 16
+    "recent": 12
    },
    {
     "feed": "https://nairametrics.com/feed/",
@@ -80,12 +85,15 @@
    {
     "feed": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "ok": true,
-    "recent": 24
+    "recent": 15
    },
    {
     "feed": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
     "ok": true,
     "recent": 28
+   },
+   {
+    "explain": "skipped: no ANTHROPIC_API_KEY"
    }
   ]
  },
