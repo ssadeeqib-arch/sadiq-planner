@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-13",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-13",
+   "publishAt": "2026-12-13T17:45:00+01:00",
+   "createdAt": "2026-12-13T14:40:52+00:00",
+   "items": [
+    {
+     "id": "ada41c37e95d",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Tinubu Commends Wike’s Support For APC, Rainbow Coalition",
+     "summary": "President Bola Tinubu has commended the Minister of the Federal Capital Territory (FCT), Nyesom Wike, for his support and political partnership with the All Progressives Congress (APC) administration through the Rainbow Coalition ahead of the 2027 general elections.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-tinubu-commends-wikes-support-for-apc-rainbow-coalition/"
+    },
+    {
+     "id": "7d7db0c3fc63",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Okpebholo Urges Edo Voters To Support Tinubu, APC Candidates In 2027 Elections",
+     "summary": "Okpebholo also reminded party supporters of the APC's pledge to deliver 2.5 million votes for President Tinubu in the forthcoming elections.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/13/okpebholo-urges-edo-voters-to-support-tinubu-apc-candidates-in-2027-elections/"
+    },
+    {
+     "id": "261afad56c89",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Tinubu, Atiku, Obi Intensify Campaigns As 13 Parties Name Consensus Presidential Candidate January 4",
+     "summary": "President Bola Tinubu, the All Progressives Congress (APC) presidential candidate; former Vice-President Atiku Abubakar of the African Democratic Congress (ADC); and the Nigeria Democratic Congress (NDC) presidential candidate, Peter Obi, intensified their campaigns for the 2027 general election.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-tinubu-atiku-obi-intensify-campaigns-as-13-parties-name-consensus-presidential-candidate-january-4/"
+    },
+    {
+     "id": "4aff78d9bef4",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Makinde to Osun Voters: Reject Tinubu same way you rejected APC guber candidate in August",
+     "summary": "Presidential Candidate of the Allied People’s Movement (APM) and Governor of Oyo State, Seyi Makinde, on Saturday stormed Osogbo, Osun State Capital, where he charged residents to reject President Bola Ahmed Tinubu and the All Progressives Congress (APC) at next year’s election.",
+     "explain": null,
+     "link": "https://dailytrust.com/makinde-to-osun-voters-reject-tinubu-same-way-you-rejected-apc-guber-candidate-in-august/"
+    },
+    {
+     "id": "645a3b41db9b",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027: We’ll work with pastoralists, stakeholders in livestock sector to return Tinubu – Minister",
+     "summary": "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-well-work-with-pastoralists-stakeholders-in-livestock-sector-to-return-tinubu-minister/"
+    },
+    {
+     "id": "342a85568a9a",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "2027: ‎Opposition Coalition Raises Fresh Concerns Over Elections",
+     "summary": "The Coalition for Democracy, comprising seven opposition political parties, has raised fresh concerns over the preparedness of the Independent National Electoral Commission (INEC) for the 2027 general elections, demanding urgent action to address alleged irregularities in the voter register, unresolved court cases, weaknesses in electoral technology and political violence. ‎ ‎The coalition warned that failure …",
+     "explain": null,
+     "link": "https://dailytrust.com/2027-opposition-coalition-raises-fresh-concerns-over-elections/"
+    },
+    {
+     "id": "833016423710",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Celebrates Uzodimma At 68, Praises Role In APC, Renewed Hope Agenda",
+     "summary": "President Bola Tinubu has congratulated Imo State Governor Hope Uzodimma on his 68th birthday, describing him as a dependable political ally and friend whose contributions to the All Progressives Congress (APC) and the Renewed Hope Agenda deserve recognition.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-celebrates-uzodimma-at-68-praises-role-in-apc-renewed-hope-agenda/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Sunday, the thirteenth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027: Tinubu Commends Wike’s Support For APC, Rainbow Coalition.",
+    "Okpebholo Urges Edo Voters To Support Tinubu, APC Candidates In 2027 Elections.",
+    "2027: Tinubu, Atiku, Obi Intensify Campaigns As 13 Parties Name Consensus Presidential Candidate January 4.",
+    "We begin with this.",
+    "President Bola Tinubu has commended the Minister of the Federal Capital Territory (FCT), Nyesom Wike, for his support and political partnership with the All Progressives Congress (APC) administration through the Rainbow Coalition ahead of the 2027 general elections.",
+    "That's from Leadership.",
+    "In other news.",
+    "Okpebholo also reminded party supporters of the APC's pledge to deliver 2.5 million votes for President Tinubu in the forthcoming elections.",
+    "That's from Channels TV.",
+    "Also today.",
+    "President Bola Tinubu, the All Progressives Congress (APC) presidential candidate; former Vice-President Atiku Abubakar of the African Democratic Congress (ADC); and the Nigeria Democratic Congress (NDC) presidential candidate, Peter Obi, intensified their campaigns for the 2027 general election.",
+    "That's from Leadership.",
+    "Elsewhere.",
+    "Presidential Candidate of the Allied People’s Movement (APM) and Governor of Oyo State, Seyi Makinde, on Saturday stormed Osogbo, Osun State Capital, where he charged residents to reject President Bola Ahmed Tinubu and the All Progressives Congress (APC) at next year’s election.",
+    "That's from Daily Trust.",
+    "Meanwhile.",
+    "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
+    "That's from Blueprint.",
+    "In another development.",
+    "The Coalition for Democracy, comprising seven opposition political parties, has raised fresh concerns over the preparedness of the Independent National Electoral Commission (INEC) for the 2027 general elections, demanding urgent action to address alleged irregularities in the voter register, unresolved court cases, weaknesses in electoral technology and political violence. ‎ ‎The coalition warned that failure ….",
+    "That's from Daily Trust.",
+    "And finally.",
+    "President Bola Tinubu has congratulated Imo State Governor Hope Uzodimma on his 68th birthday, describing him as a dependable political ally and friend whose contributions to the All Progressives Congress (APC) and the Renewed Hope Agenda deserve recognition.",
+    "That's from TVC News.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-13.mp3",
+    "seconds": 189.2,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-13",
    "kind": "business",
    "title": "Business & Economy",
@@ -1715,115 +1822,7 @@
     "seconds": 171.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-05",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-05",
-   "publishAt": "2026-12-05T17:45:00+01:00",
-   "createdAt": "2026-12-05T14:41:09+00:00",
-   "items": [
-    {
-     "id": "afba3bf69535",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "APC, ADC tackle Obasanjo over call on Tinubu, Atiku to quit race",
-     "summary": "Former President Olusegun Obasanjo’s call on President Bola Ahmed Tinubu and former Vice President Atiku Abubakar to abandon their 2027 presidential ambitions and allow younger leaders to emerge has triggered sharp reactions from the All Progressives Congress (APC) and the African Democratic Congress (ADC).",
-     "explain": null,
-     "link": "https://dailytrust.com/apc-adc-tackle-obasanjo-over-call-on-tinubu-atiku-to-quit-race/"
-    },
-    {
-     "id": "8663da24cc82",
-     "section": "local",
-     "source": "TVC News",
-     "title": "2027: Shettima Departs Abuja For APC Presidential Campaign Rally In Delta",
-     "summary": "Vice President Kashim Shettima has departed Abuja for Asaba, Delta State, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 2027 election.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/2027-shettima-departs-abuja-for-apc-presidential-campaign-rally-in-delta/"
-    },
-    {
-     "id": "aa5bf0f38364",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Court Sacks Isa Ashiru As ADC Governorship Candidate In Kaduna",
-     "summary": "The Federal High Court sitting in Kaduna has ordered the Independent National Electoral Commission (INEC) to remove Isa Mohammed Ashiru as the African Democratic Congress (ADC) governorship candidate for the 2027 election in Kaduna State.",
-     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-     "link": "https://leadership.ng/court-sacks-isa-ashiru-as-adc-governorship-candidate-in-kaduna/"
-    },
-    {
-     "id": "eb64b93ad381",
-     "section": "local",
-     "source": "TVC News",
-     "title": "2027: Situation Room Accuses ADC, NDC of Plot To Discredit INEC, Judiciary",
-     "summary": "The Situation Room on the 2027 Elections, a coalition of 100 civil society organisations, has accused the African Democratic Congress (ADC) and the Nigeria Democratic Congress (NDC) of orchestrating what it described as a calculated campaign to undermine public confidence in the Independent National Electoral Commission (INEC) and the Judiciary ahead of the 2027 general …",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/2027-situation-room-accuses-adc-ndc-of-plot-to-discredit-inec-judiciary/"
-    },
-    {
-     "id": "e3694dcfe556",
-     "section": "local",
-     "source": "Leadership",
-     "title": "‘I Might Withdraw Support For Tinubu If Obasanjo Endorses Him’ — Oshiomhole",
-     "summary": "Senator Adams Oshiomhole, representing Edo North, has threatened to withdraw his support for President Bola Tinubu if former President Olusegun Obasanjo publicly endorses him for the 2027 presidential election.",
-     "explain": null,
-     "link": "https://leadership.ng/i-might-withdraw-support-for-tinubu-if-obasanjo-endorses-him-oshiomhole/"
-    },
-    {
-     "id": "30995948c1f6",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Okpebholo explains why he wears Tinubu’s cap; insists he’ll resign if president loses re-election",
-     "summary": "Okpebholo also stood by his earlier pledge to resign as governor if Tinubu fails to secure re-election, saying he was confident of the President’s chances.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/okpebholo-explains-why-he-wears-tinubus-cap-insists-hell-resign-if-president-loses-re-election/"
-    },
-    {
-     "id": "6c23c0079e6e",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Kaduna: Ashiru challenges court judgment, says name in ADC register",
-     "summary": "The African Democratic Congress (ADC) governorship candidate in Kaduna State, Isa Mohammed Ashiru, has rejected the Federal High Court judgment ordering the Independent National Electoral Commission (INEC) to remove his name from the list of candidates for the 2027 governorship election, describing the decision as difficult to comprehend in view of the documentary evidence presented before the court.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/kaduna-ashiru-challenges-court-judgment-says-name-in-adc-register/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Saturday, the fifth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "APC, ADC tackle Obasanjo over call on Tinubu, Atiku to quit race.",
-    "2027: Shettima Departs Abuja For APC Presidential Campaign Rally In Delta.",
-    "Court Sacks Isa Ashiru As ADC Governorship Candidate In Kaduna.",
-    "We begin with this.",
-    "Former President Olusegun Obasanjo’s call on President Bola Ahmed Tinubu and former Vice President Atiku Abubakar to abandon their 2027 presidential ambitions and allow younger leaders to emerge has triggered sharp reactions from the All Progressives Congress (APC) and the African Democratic Congress (ADC).",
-    "That's from Daily Trust.",
-    "In other news.",
-    "Vice President Kashim Shettima has departed Abuja for Asaba, Delta State, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 2027 election.",
-    "That's from TVC News.",
-    "Also today.",
-    "The Federal High Court sitting in Kaduna has ordered the Independent National Electoral Commission (INEC) to remove Isa Mohammed Ashiru as the African Democratic Congress (ADC) governorship candidate for the 2027 election in Kaduna State.",
-    "That's from Leadership.",
-    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-    "Elsewhere.",
-    "The Situation Room on the 2027 Elections, a coalition of 100 civil society organisations, has accused the African Democratic Congress (ADC) and the Nigeria Democratic Congress (NDC) of orchestrating what it described as a calculated campaign to undermine public confidence in the Independent National Electoral Commission (INEC) and the Judiciary ahead of the 2027 general ….",
-    "That's from TVC News.",
-    "Meanwhile.",
-    "Senator Adams Oshiomhole, representing Edo North, has threatened to withdraw his support for President Bola Tinubu if former President Olusegun Obasanjo publicly endorses him for the 2027 presidential election.",
-    "That's from Leadership.",
-    "In another development.",
-    "Okpebholo also stood by his earlier pledge to resign as governor if Tinubu fails to secure re-election, saying he was confident of the President’s chances.",
-    "That's from Vanguard.",
-    "And finally.",
-    "The African Democratic Congress (ADC) governorship candidate in Kaduna State, Isa Mohammed Ashiru, has rejected the Federal High Court judgment ordering the Independent National Electoral Commission (INEC) to remove his name from the list of candidates for the 2027 governorship election, describing the decision as difficult to comprehend in view of the documentary evidence presented before the court.",
-    "That's from Vanguard.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-05.mp3",
-    "seconds": 191.9,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-13T08:41:50+00:00"
+ "updatedAt": "2026-12-13T14:42:30+00:00"
 }
