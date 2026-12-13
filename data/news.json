@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-13",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-13",
+   "publishAt": "2026-12-13T10:30:00+01:00",
+   "createdAt": "2026-12-13T08:40:54+00:00",
+   "items": [
+    {
+     "id": "a13a00a5a532",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Fidelity Bank reports pre-tax profit of N266.01 billion in 9M 2026 amid rising funding costs",
+     "summary": "Fidelity Bank Plc reported a group pre-tax profit of N266.01 billion for the nine months ended September 30, 2026, down 0.82% from N268.20 billion in the corresponding period of 2025.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/12/fidelity-bank-reports-pre-tax-profit-of-n266-01-billion-in-9m-2026-amid-rising-funding-costs/"
+    },
+    {
+     "id": "1ea765b81ade",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Belgium PM De Wever Resigns Over Budget Deadlock",
+     "summary": "Belgian Prime Minister Bart De Wever has resigned after months of unsuccessful negotiations among members of his five-party coalition government over a proposed national budget and austerity measures.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/belgium-pm-de-wever-resigns-over-budget-deadlock/"
+    },
+    {
+     "id": "645a3b41db9b",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027: We’ll work with pastoralists, stakeholders in livestock sector to return Tinubu – Minister",
+     "summary": "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-well-work-with-pastoralists-stakeholders-in-livestock-sector-to-return-tinubu-minister/"
+    },
+    {
+     "id": "9f440cd74881",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Stock market records N13.84trn weekly loss",
+     "summary": "The market capitalisation, which opened the week at N233.921 trillion, declined by N13.843 trillion or 5.92 per cent to close at N220.078 trillion.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/stock-market-records-n13-84trn-weekly-loss/"
+    },
+    {
+     "id": "3223302fd6c4",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "Heirs Insurance Group advances financial inclusion for 100 women traders in Nigeria through sustainability initiative",
+     "summary": "“I did not know anything about insurance before today, but now I want to insure my children, my shop and read more Heirs Insurance Group advances financial inclusion for 100 women traders in Nigeria through sustainability initiative",
+     "explain": null,
+     "link": "https://businessday.ng/life/article/heirs-insurance-group-advances-financial-inclusion-for-100-women-traders-in-nigeria-through-sustainability-initiative/"
+    },
+    {
+     "id": "041909445fc5",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Galp warns Portugal's windfall tax gives Spanish refiners an edge",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlRVbDJzY1YtN21uZFlzWkVCUjRVRWFTSG1rVXV2dmVqR3p2V2hPM1RKc3I4eFZieXJlSzNmSjdYdmo0NkE2OXRwei1mc0hVbGdtdHpWT3g4NENnWXpNRFN6SmxjQ1l4bnl3TkFrdFV0alNvZDFFUkI0SFYtaDhSaTlUbDA2SUFkT3Z6eHlJQlNaNlVhZjJLc2JUNUFFSHBfb0RoLWtfVVpKZGhpeGdyT0EwV3cxVGM?oc=5"
+    },
+    {
+     "id": "5a7263c0ba2a",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+     "summary": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
+     "explain": null,
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss"
+    },
+    {
+     "id": "7352ed17aa28",
+     "section": "world",
+     "source": "CNBC",
+     "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+     "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Sunday, the thirteenth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Fidelity Bank reports pre-tax profit of N266.01 billion in 9M 2026 amid rising funding costs.",
+    "Belgium PM De Wever Resigns Over Budget Deadlock.",
+    "2027: We’ll work with pastoralists, stakeholders in livestock sector to return Tinubu – Minister.",
+    "We begin at home.",
+    "Fidelity Bank Plc reported a group pre-tax profit of N266.01 billion for the nine months ended September 30, 2026, down 0.82% from N268.20 billion in the corresponding period of 2025.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "Belgian Prime Minister Bart De Wever has resigned after months of unsuccessful negotiations among members of his five-party coalition government over a proposed national budget and austerity measures.",
+    "That's from TVC News.",
+    "Still in Nigeria.",
+    "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
+    "That's from Blueprint.",
+    "In other business news.",
+    "The market capitalisation, which opened the week at N233.921 trillion, declined by N13.843 trillion or 5.92 per cent to close at N220.078 trillion.",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "“I did not know anything about insurance before today, but now I want to insure my children, my shop and read more Heirs Insurance Group advances financial inclusion for 100 women traders in Nigeria through sustainability initiative.",
+    "That's from BusinessDay.",
+    "Now, to the global economy.",
+    "Galp warns Portugal's windfall tax gives Spanish refiners an edge.",
+    "That's from Reuters.",
+    "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+    "That's from CNBC.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-13.mp3",
+    "seconds": 173.6,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-12",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1705,128 +1823,7 @@
     "seconds": 191.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-05",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-05",
-   "publishAt": "2026-12-05T10:30:00+01:00",
-   "createdAt": "2026-12-05T08:41:09+00:00",
-   "items": [
-    {
-     "id": "6d4ee217ee10",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "CBN restructures FX market, introduces 3 dealer categories",
-     "summary": "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
-     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-     "link": "https://www.vanguardngr.com/2026/12/cbn-restructures-fx-market-introduces-3-dealer-categories/"
-    },
-    {
-     "id": "5f1fb75353af",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Zamfara Gov Presents N798.2bn 2027 Budget, Bets N607.76bn On Capital Projects",
-     "summary": "Zamfara State Governor, Dauda Lawal, on Friday presented a proposed budget of N798.20 billion for the 2027 fiscal year to the State House of Assembly, committing 76.1 per cent of the entire budget to capital expenditure in what he described as a decisive push to rebuild infrastructure, strengthen security and revive the economy.",
-     "explain": null,
-     "link": "https://leadership.ng/zamfara-gov-presents-n798-2bn-2027-budget-bets-n607-76bn-on-capital-projects/"
-    },
-    {
-     "id": "e53b8ef71836",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "NGX adds N4.25 trillion in single day to hit all-time high of N233.92 trillion market cap",
-     "summary": "The Nigerian equity market closed the trading week on a strong bullish note on Friday, December 4, 2026, as market capitalization expanded by N4.25 trillion (+1.85%) to hit an all-time high of N233.92 trillion from Thursday's N229.67 trillion.",
-     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-     "link": "https://nairametrics.com/2026/12/04/ngx-adds-n4-25-trillion-in-single-day-to-hit-all-time-high-of-n233-92-trillion-market-cap/"
-    },
-    {
-     "id": "2b4524ea3e0b",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Oborevwori Signs N1.27trn 2027 Delta Budget Into Law",
-     "summary": "Delta State governor, Sheriff Oborevwori, has signed the N1.27 trillion 2027 Appropriation Bill into law, with a major focus on infrastructure development, economic growth and improved welfare.",
-     "explain": null,
-     "link": "https://leadership.ng/oborevwori-signs-n1-27trn-2027-delta-budget-into-law/"
-    },
-    {
-     "id": "4484b869697a",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Governor Lawal Presents N798.2bn Zamfara 2027 Budget Proposal",
-     "summary": "He urged ministries, departments and agencies to ensure transparency, accountability and strict compliance with procurement procedures in the implementation of the budget.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/05/governor-lawal-presents-n798-2bn-zamfara-2027-budget-proposal/"
-    },
-    {
-     "id": "bdb7478cff31",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Brazil's trade surplus rises 33% as higher oil prices boost exports",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUtvY1BDS000WFoyZ2dONVZKamxjUUMwRUl5YWRUTTE5M3Z5SlZJaldvM1RPMVM2T0gwVmFPUWtxNGlMMWUzY3hmNEFocDBKdnVkZi1SZElpZUdBSmZoUEVwTUowUG1PajFxTVRfckwtdzFUYVJ6NmZPOW1uTV84SUIzQTFkWGkwMmVhZnB5S3FtR2I2Z0dmSVZmZ2hWU2VCNlRNRFEyNHhRVkE1UGtqckJqOA?oc=5"
-    },
-    {
-     "id": "1378d28890b0",
-     "section": "world",
-     "source": "CNBC",
-     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-     "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-     "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
-    },
-    {
-     "id": "d30471c9f18e",
-     "section": "world",
-     "source": "BBC News",
-     "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-     "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Saturday, the fifth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "CBN restructures FX market, introduces 3 dealer categories.",
-    "Zamfara Gov Presents N798.2bn 2027 Budget, Bets N607.76bn On Capital Projects.",
-    "NGX adds N4.25 trillion in single day to hit all-time high of N233.92 trillion market cap.",
-    "We begin at home.",
-    "Central Bank of Nigeria (CBN) has restructured the foreign exchange (FX) market, introducing a three-tier categorisation of authorised dealers, with minimum capital requirements of N20 billion and N10 billion for non-bank operators.",
-    "That's from Vanguard.",
-    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-    "Also at home.",
-    "Zamfara State Governor, Dauda Lawal, on Friday presented a proposed budget of N798.20 billion for the 2027 fiscal year to the State House of Assembly, committing 76.1 per cent of the entire budget to capital expenditure in what he described as a decisive push to rebuild infrastructure, strengthen security and revive the economy.",
-    "That's from Leadership.",
-    "Still in Nigeria.",
-    "The Nigerian equity market closed the trading week on a strong bullish note on Friday, December 4, 2026, as market capitalization expanded by N4.25 trillion (+1.85%) to hit an all-time high of N233.92 trillion from Thursday's N229.67 trillion.",
-    "That's from Nairametrics.",
-    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-    "In other business news.",
-    "Delta State governor, Sheriff Oborevwori, has signed the N1.27 trillion 2027 Appropriation Bill into law, with a major focus on infrastructure development, economic growth and improved welfare.",
-    "That's from Leadership.",
-    "Elsewhere at home.",
-    "He urged ministries, departments and agencies to ensure transparency, accountability and strict compliance with procurement procedures in the implementation of the budget.",
-    "That's from Channels TV.",
-    "Now, to the global economy.",
-    "Brazil's trade surplus rises 33% as higher oil prices boost exports.",
-    "That's from Reuters.",
-    "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-    "That's from CNBC.",
-    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-    "And finally.",
-    "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-    "That's from BBC News.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-05.mp3",
-    "seconds": 211.6,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-12T14:42:30+00:00"
+ "updatedAt": "2026-12-13T08:41:50+00:00"
 }
