@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-14",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-14",
+   "publishAt": "2026-12-14T17:45:00+01:00",
+   "createdAt": "2026-12-14T14:41:07+00:00",
+   "items": [
+    {
+     "id": "5bc2a976c57f",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Court nullifies NDC primaries, orders fresh exercise",
+     "summary": "A Federal High Court sitting in Abuja has nullified all primary elections purportedly conducted by the Nigeria Democratic Congress (NDC) in Enugu State for the …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-court-nullifies-ndc-primaries-orders-fresh-exercise/"
+    },
+    {
+     "id": "032df0eddefe",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Abia APC, LP Trade Words Over Alleged Destruction Of Campaign Billboards",
+     "summary": "The All Progressives Congress in Abia State has accused the Labour Party of repeatedly destroying its campaign billboards, a claim the LP has denied while urging the APC to stop what it described as “press release rascality.” In a statement on Monday by the state’s APC Publicity Secretary, Uche Aguoru, the party accused the LP …",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/abia-apc-lp-trade-words-over-alleged-destruction-of-campaign-billboards/"
+    },
+    {
+     "id": "6d473fc25719",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Tinubu invites ECOWAS, international observers, assures free, credible 2027 elections",
+     "summary": "President Bola Ahmed Tinubu has assured the international community that Nigeria’s 2027 general elections would be conducted in a free and fair atmosphere.",
+     "explain": null,
+     "link": "https://blueprint.ng/tinubu-invites-ecowas-international-observers-assures-free-credible-2027-elections/"
+    },
+    {
+     "id": "585faef85fd3",
+     "section": "local",
+     "source": "TVC News",
+     "title": "INEC To Release Final Voters’ Register Tuesday, Publishes Notice Of Poll December 29",
+     "summary": "The Independent National Electoral Commission (INEC) will on Tuesday, December 15, release the final register of voters for the 2027 general elections, as preparations for the polls gather momentum.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/inec-to-release-final-voters-register-tuesday-publishes-notice-of-poll-december-29/"
+    },
+    {
+     "id": "549d1b860b10",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Why South-West No Longer Needs ‘Iru Ekun’ – Security Expert",
+     "summary": "On December 8, 2026, President Bola Tinubu signed a constitutional amendment establishing the State Police Service.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/14/why-south-west-no-longer-needs-iru-ekun-security-expert/"
+    },
+    {
+     "id": "2762135db852",
+     "section": "local",
+     "source": "Punch",
+     "title": "2027: Barau predicts victory for Tinubu, Yusuf, other Kano APC candidates",
+     "summary": "Deputy Senate President Barau Jibrin predicts 2027 victory for Tinubu, Governor Yusuf and Kano APC candidates, citing turnout at campaign and empowerment e Read More: https://punchng.com/2027-barau-predicts-victory-for-tinubu-yusuf-other-kano-apc-candidates/",
+     "explain": null,
+     "link": "https://punchng.com/2027-barau-predicts-victory-for-tinubu-yusuf-other-kano-apc-candidates/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+     "id": "989ad13caa6e",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "2027 Polls: Makinde, Alli bicker over anti-Tinubu agenda in Oyo",
+     "summary": "Olaosebikan said the people of Oyo State had become more determined to support Tinubu’s second-term ambition in the January 16, 2027, presidential election",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/2027-polls-makinde-alli-bicker-over-anti-tinubu-agenda-in-oyo/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Monday, the fourteenth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027 elections: Court nullifies NDC primaries, orders fresh exercise.",
+    "Abia APC, LP Trade Words Over Alleged Destruction Of Campaign Billboards.",
+    "Tinubu invites ECOWAS, international observers, assures free, credible 2027 elections.",
+    "We begin with this.",
+    "A Federal High Court sitting in Abuja has nullified all primary elections purportedly conducted by the Nigeria Democratic Congress (NDC) in Enugu State for the ….",
+    "That's from Blueprint.",
+    "In other news.",
+    "The All Progressives Congress in Abia State has accused the Labour Party of repeatedly destroying its campaign billboards, a claim the LP has denied while urging the APC to stop what it described as “press release rascality.” In a statement on Monday by the state’s APC Publicity Secretary, Uche Aguoru, the party accused the LP ….",
+    "That's from TVC News.",
+    "Also today.",
+    "President Bola Ahmed Tinubu has assured the international community that Nigeria’s 2027 general elections would be conducted in a free and fair atmosphere.",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "The Independent National Electoral Commission (INEC) will on Tuesday, December 15, release the final register of voters for the 2027 general elections, as preparations for the polls gather momentum.",
+    "That's from TVC News.",
+    "Meanwhile.",
+    "On December 8, 2026, President Bola Tinubu signed a constitutional amendment establishing the State Police Service.",
+    "That's from Channels TV.",
+    "In another development.",
+    "Deputy Senate President Barau Jibrin predicts 2027 victory for Tinubu, Governor Yusuf and Kano APC candidates, citing turnout at campaign and empowerment e Read More: https://punchng.com/2027-barau-predicts-victory-for-tinubu-yusuf-other-kano-apc-candidates/.",
+    "That's from Punch.",
+    "And finally.",
+    "Olaosebikan said the people of Oyo State had become more determined to support Tinubu’s second-term ambition in the January 16, 2027, presidential election.",
+    "That's from Vanguard.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-14.mp3",
+    "seconds": 157.8,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-14",
    "kind": "business",
    "title": "Business & Economy",
@@ -1712,115 +1819,7 @@
     "seconds": 190.3,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-06",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-06",
-   "publishAt": "2026-12-06T17:45:00+01:00",
-   "createdAt": "2026-12-06T14:40:59+00:00",
-   "items": [
-    {
-     "id": "aa22c3072dd2",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Tinubu Signs Bill Increasing FCT High Court Judges To 100",
-     "summary": "President Bola Tinubu has signed into law a bill sponsored by the Deputy Speaker of the House of Representatives, Benjamin Kalu, to increase the number of judges in the High Court of the Federal Capital Territory (FCT), Abuja, from 75 to 100.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/tinubu-signs-bill-increasing-fct-high-court-judges-to-100/"
-    },
-    {
-     "id": "c75f95a85189",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "MOCK ELECTION: INEC’s readiness under scrutiny as CSOs, others flag gaps",
-     "summary": "Following the mock election conducted by the Independent National Electoral Commission (INEC) on November 28, 2026, Civil Society Organisations (CSOs) and election stakeholders have raised concerns over the Commission’s preparedness for the 2027 general elections, particularly regarding the functionality of its electoral technology, logistics and voter mobilisation.",
-     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-     "link": "https://www.vanguardngr.com/2026/12/mock-election-inecs-readiness-under-scrutiny-as-csos-others-flag-gaps/"
-    },
-    {
-     "id": "029c1a7015bf",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: Nasarawa APC governorship candidate Wadada promises to revive Obi oil exploration",
-     "summary": "The All Progressives Congress (APC) governorship candidate in Nasarawa state, Senator Ahmed Aliyu Wadada, has promised to revive the oil exploration activities in Obi Local …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-nasarawa-apc-governorship-candidate-wadada-promises-to-revive-obi-oil-exploration/"
-    },
-    {
-     "id": "c3844d6cfdc4",
-     "section": "local",
-     "source": "Leadership",
-     "title": "‘No Atiku, No Election’: ADC Chieftain Issues Strong Warning Ahead Of 2027",
-     "summary": "A chieftain of the African Democratic Congress (ADC) in Yobe State, Alhaji Adamu Maina Waziri, has declared that there will be no presidential election in Nigeria in 2027 if former Vice President Atiku Abubakar is prevented from contesting.",
-     "explain": null,
-     "link": "https://leadership.ng/no-atiku-no-election-adc-chieftain-issues-strong-warning-ahead-of-2027/"
-    },
-    {
-     "id": "cf6846aa517c",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027 Elections Face Credibility Crisis Over Insecurity, Low Trust In INEC – NDI",
-     "summary": "International election observers have warned that Nigeria’s January 16, 2027 general election risks a credibility crisis amid widespread insecurity, political violence, declining public confidence in electoral institutions and concerns over the country’s preparedness for the polls.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-elections-face-credibility-crisis-over-insecurity-low-trust-in-inec-ndi/"
-    },
-    {
-     "id": "447814c0ffa9",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "2027: Election won’t hold if Atiku is not On the Ballot – Waziri",
-     "summary": "The African Democratic Congress (ADC) leader in Yobe State, Alhaji Adamu Maina Waziri, has insisted that the party’s presidential candidate, Atiku Abubakar, must contest the 2027 presidential election, declaring that there would be no election if he is excluded.",
-     "explain": null,
-     "link": "https://dailytrust.com/2027-election-wont-hold-if-atiku-is-not-on-the-ballot-waziri/"
-    },
-    {
-     "id": "3c0154b71eb1",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 polls: Makinde promises to reset Nigeria, tackle insecurity, hunger",
-     "summary": "The presidential candidate of the Allied People’s Movement (APM), Engr. Oluseyi Abiodun Makinde, has promised to reset Nigeria’s economy, tackle insecurity and address the growing …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-polls-makinde-promises-to-reset-nigeria-tackle-insecurity-hunger/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Sunday, the sixth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "Tinubu Signs Bill Increasing FCT High Court Judges To 100.",
-    "MOCK ELECTION: INEC’s readiness under scrutiny as CSOs, others flag gaps.",
-    "2027 elections: Nasarawa APC governorship candidate Wadada promises to revive Obi oil exploration.",
-    "We begin with this.",
-    "President Bola Tinubu has signed into law a bill sponsored by the Deputy Speaker of the House of Representatives, Benjamin Kalu, to increase the number of judges in the High Court of the Federal Capital Territory (FCT), Abuja, from 75 to 100.",
-    "That's from TVC News.",
-    "In other news.",
-    "Following the mock election conducted by the Independent National Electoral Commission (INEC) on November 28, 2026, Civil Society Organisations (CSOs) and election stakeholders have raised concerns over the Commission’s preparedness for the 2027 general elections, particularly regarding the functionality of its electoral technology, logistics and voter mobilisation.",
-    "That's from Vanguard.",
-    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-    "Also today.",
-    "The All Progressives Congress (APC) governorship candidate in Nasarawa state, Senator Ahmed Aliyu Wadada, has promised to revive the oil exploration activities in Obi Local ….",
-    "That's from Blueprint.",
-    "Elsewhere.",
-    "A chieftain of the African Democratic Congress (ADC) in Yobe State, Alhaji Adamu Maina Waziri, has declared that there will be no presidential election in Nigeria in 2027 if former Vice President Atiku Abubakar is prevented from contesting.",
-    "That's from Leadership.",
-    "Meanwhile.",
-    "International election observers have warned that Nigeria’s January 16, 2027 general election risks a credibility crisis amid widespread insecurity, political violence, declining public confidence in electoral institutions and concerns over the country’s preparedness for the polls.",
-    "That's from Leadership.",
-    "In another development.",
-    "The African Democratic Congress (ADC) leader in Yobe State, Alhaji Adamu Maina Waziri, has insisted that the party’s presidential candidate, Atiku Abubakar, must contest the 2027 presidential election, declaring that there would be no election if he is excluded.",
-    "That's from Daily Trust.",
-    "And finally.",
-    "The presidential candidate of the Allied People’s Movement (APM), Engr. Oluseyi Abiodun Makinde, has promised to reset Nigeria’s economy, tackle insecurity and address the growing ….",
-    "That's from Blueprint.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-06.mp3",
-    "seconds": 184.8,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-14T08:42:54+00:00"
+ "updatedAt": "2026-12-14T14:42:20+00:00"
 }
