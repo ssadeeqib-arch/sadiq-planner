@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-15",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-15",
+   "publishAt": "2026-12-15T17:45:00+01:00",
+   "createdAt": "2026-12-15T14:41:06+00:00",
+   "items": [
+    {
+     "id": "31d155f13796",
+     "section": "local",
+     "source": "TVC News",
+     "title": "2027: Shettima Arrives Bayelsa To Represent Tinubu At APC Campaign Rally",
+     "summary": "Vice President Kashim Shettima has arrived in Yenagoa, the Bayelsa State capital, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally in the state.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/2027-shettima-arrives-bayelsa-to-represent-tinubu-at-apc-campaign-rally/"
+    },
+    {
+     "id": "6603f0e32cfa",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Shettima in Adamawa, campaigns for Tinubu in Fulfulde",
+     "summary": "Vice-President Kashim Shettima enlivened the ruling All Progressives Congress (APC) presidential campaign rally in Adamawa State on Monday by addressing attendees in the Fulfulde language, urging Nigerians to vote massively for the re-election of President Bola Ahmed Tinubu and all candidates contesting on the party’s platform.",
+     "explain": null,
+     "link": "https://dailytrust.com/shettima-in-adamawa-campaigns-for-tinubu-in-fulfulde/"
+    },
+    {
+     "id": "95542160f2bc",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Yobe: INEC trains security personnel ahead of 2027 general elections",
+     "summary": "The Independent National Electoral Commission (INEC) has commenced a three-day training programme for election security personnel in Yobe state as part of efforts to strengthen …",
+     "explain": null,
+     "link": "https://blueprint.ng/yobe-inec-trains-security-personnel-ahead-of-2027-general-elections/"
+    },
+    {
+     "id": "1f54ee1ab6c2",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Olawepo-Hashim to INEC: Altered voters’ register must be displayed at polling units",
+     "summary": "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/olawepo-hashim-to-inec-altered-voters-register-must-be-displayed-at-polling-units/"
+    },
+    {
+     "id": "34d75cbc4f5d",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Duke to Nigerians: Scrutinise presidential candidates’ records, plans, security credentials",
+     "summary": "Former Cross River state governor and presidential candidate of the Peoples Redemption Party (PRP), Donald Duke, has urged Nigerians to assess candidates in the 2027 …",
+     "explain": null,
+     "link": "https://blueprint.ng/duke-to-nigerians-scrutinise-presidential-candidates-records-plans-security-credentials/"
+    },
+    {
+     "id": "726903f8f42a",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "2027 Election: Atiku won’t be president, he can’t deal with me – Wike",
+     "summary": "By Omeiza Ajayi ABUJA: Minister of the Federal Capital Territory FCT, Nyesom Wike, has declared that the presidential candidate of the African Democratic Congress ADC, Atiku Abubakar will not be in a position to deal with him, because the former vice president will not become president in 2027.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/2027-atiku-wont-be-president-so-he-cant-deal-with-me-wike-declares/"
+    },
+    {
+     "id": "6424028d0637",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: NDC Challenges Tinubu To Live Presidential Debate With Obi",
+     "summary": "The Nigeria Democratic Congress (NDC) has challenged President Bola Tinubu to a live, one-on-one presidential debate with its candidate, Peter Obi, ahead of the January 16, 2027 general election.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-ndc-challenges-tinubu-to-live-presidential-debate-with-obi/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Tuesday, the fifteenth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027: Shettima Arrives Bayelsa To Represent Tinubu At APC Campaign Rally.",
+    "Shettima in Adamawa, campaigns for Tinubu in Fulfulde.",
+    "Yobe: INEC trains security personnel ahead of 2027 general elections.",
+    "We begin with this.",
+    "Vice President Kashim Shettima has arrived in Yenagoa, the Bayelsa State capital, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally in the state.",
+    "That's from TVC News.",
+    "In other news.",
+    "Vice-President Kashim Shettima enlivened the ruling All Progressives Congress (APC) presidential campaign rally in Adamawa State on Monday by addressing attendees in the Fulfulde language, urging Nigerians to vote massively for the re-election of President Bola Ahmed Tinubu and all candidates contesting on the party’s platform.",
+    "That's from Daily Trust.",
+    "Also today.",
+    "The Independent National Electoral Commission (INEC) has commenced a three-day training programme for election security personnel in Yobe state as part of efforts to strengthen ….",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
+    "That's from Vanguard.",
+    "Meanwhile.",
+    "Former Cross River state governor and presidential candidate of the Peoples Redemption Party (PRP), Donald Duke, has urged Nigerians to assess candidates in the 2027 ….",
+    "That's from Blueprint.",
+    "In another development.",
+    "By Omeiza Ajayi ABUJA: Minister of the Federal Capital Territory FCT, Nyesom Wike, has declared that the presidential candidate of the African Democratic Congress ADC, Atiku Abubakar will not be in a position to deal with him, because the former vice president will not become president in 2027.",
+    "That's from Vanguard.",
+    "And finally.",
+    "The Nigeria Democratic Congress (NDC) has challenged President Bola Tinubu to a live, one-on-one presidential debate with its candidate, Peter Obi, ahead of the January 16, 2027 general election.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-15.mp3",
+    "seconds": 165.3,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-15",
    "kind": "business",
    "title": "Business & Economy",
@@ -1707,115 +1814,7 @@
     "seconds": 176.0,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-07",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-07",
-   "publishAt": "2026-12-07T17:45:00+01:00",
-   "createdAt": "2026-12-07T14:41:52+00:00",
-   "items": [
-    {
-     "id": "71b0d48b1ec0",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: APC Seeks 2.3m Votes For Tinubu In Ogun",
-     "summary": "The Director-General of the All Progressives Congress (APC) Presidential Campaign Council, Senator Abdulaziz Yari, has challenged Ogun state residents to deliver at least 2.3 million votes for President Bola Tinubu in the 2027 presidential election.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-apc-seeks-2-3m-votes-for-tinubu-in-ogun/"
-    },
-    {
-     "id": "2d50d42a514a",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Kwara APC Chairman Tackles Wike Over Attack On Governor AbdulRazaq",
-     "summary": "The chairman of the All Progressives Congress(APC) in Kwara State, Prince Sunday Fagbemi, on Monday, criticised the minister of the Federal Capital Territory (FCT), Abuja, Nyesom Wike, for attacking the Kwara State governor, AbdulRahman AbdulRazaq, describing the minister as a man with bloated ego.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-kwara-apc-chairman-tackles-wike-over-attack-on-governor-abdulrazaq/"
-    },
-    {
-     "id": "3cc816d2a8f6",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections",
-     "summary": "The opposition party claimed it gathered that the INEC's resident electoral commissioners and administrative secretaries across several states have been instructed to “collaborate” with governors, ministers and government officials from the APC in their respective states ahead of next year's general elections",
-     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-     "link": "https://www.premiumtimesng.com/news/top-news/930536-ndc-accuses-apc-of-holding-secret-meetings-with-inec-ahead-of-2027-elections.html"
-    },
-    {
-     "id": "bc58804dae93",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Wike traces OBJ’s grudge with Tinubu to 1999, 2003 elections",
-     "summary": "*…Reveals how ex-President lobbied G-5 Govs against Tinubu By Omeiza Ajayi ABUJA: The Federal Capital Territory FCT minister, Nyesom Wike, has accused former President Olusegun Obasanjo of nursing a political grievance against President Bola Tinubu that goes back to the 1999 and 2003 general elections.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/wike-traces-objs-grudge-with-tinubu-to-1999-2003-elections/"
-    },
-    {
-     "id": "97c8a972ddef",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Natasha gets SDP, ADP endorsement for re-election",
-     "summary": "By John Alechenu ABUJA — Senator Natasha Akpoti-Uduaghan, the Peoples Democratic Party (PDP) senatorial candidate for Kogi Central, has received the endorsement of members and supporters of the Social Democratic Party (SDP) and Action Democratic Party (ADP) ahead of the January 16, 2027 senatorial election.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/natasha-gets-sdp-adp-endorsement-for-re-election/"
-    },
-    {
-     "id": "5798ee0c7b96",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2028 US elections: AI emerges as potential major talking point",
-     "summary": "Artificial intelligence (AI) is emerging as a potential defining issue in the 2028 United States presidential election, with politicians across party lines raising concerns about …",
-     "explain": null,
-     "link": "https://blueprint.ng/2028-us-elections-ai-emerges-as-potential-major-talking-point/"
-    },
-    {
-     "id": "ac01afaeae4b",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Why Tinubu Govt Still Borrows Despite Rising Revenue- Oyedele",
-     "summary": "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained why the Federal Government continues to borrow despite increased revenue collections, saying the Federal Government receives less than 40 per cent of funds distributed from the Federation Account.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/why-tinubu-govt-still-borrows-despite-rising-revenue-oyedele/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Monday, the seventh of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027: APC Seeks 2.3m Votes For Tinubu In Ogun.",
-    "2027: Kwara APC Chairman Tackles Wike Over Attack On Governor AbdulRazaq.",
-    "NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections.",
-    "We begin with this.",
-    "The Director-General of the All Progressives Congress (APC) Presidential Campaign Council, Senator Abdulaziz Yari, has challenged Ogun state residents to deliver at least 2.3 million votes for President Bola Tinubu in the 2027 presidential election.",
-    "That's from Leadership.",
-    "In other news.",
-    "The chairman of the All Progressives Congress(APC) in Kwara State, Prince Sunday Fagbemi, on Monday, criticised the minister of the Federal Capital Territory (FCT), Abuja, Nyesom Wike, for attacking the Kwara State governor, AbdulRahman AbdulRazaq, describing the minister as a man with bloated ego.",
-    "That's from Leadership.",
-    "Also today.",
-    "The opposition party claimed it gathered that the INEC's resident electoral commissioners and administrative secretaries across several states have been instructed to “collaborate” with governors, ministers and government officials from the APC in their respective states ahead of next year's general elections.",
-    "That's from Premium Times.",
-    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-    "Elsewhere.",
-    "*…Reveals how ex-President lobbied G-5 Govs against Tinubu By Omeiza Ajayi ABUJA: The Federal Capital Territory FCT minister, Nyesom Wike, has accused former President Olusegun Obasanjo of nursing a political grievance against President Bola Tinubu that goes back to the 1999 and 2003 general elections.",
-    "That's from Vanguard.",
-    "Meanwhile.",
-    "By John Alechenu ABUJA — Senator Natasha Akpoti-Uduaghan, the Peoples Democratic Party (PDP) senatorial candidate for Kogi Central, has received the endorsement of members and supporters of the Social Democratic Party (SDP) and Action Democratic Party (ADP) ahead of the January 16, 2027 senatorial election.",
-    "That's from Vanguard.",
-    "In another development.",
-    "Artificial intelligence (AI) is emerging as a potential defining issue in the 2028 United States presidential election, with politicians across party lines raising concerns about ….",
-    "That's from Blueprint.",
-    "And finally.",
-    "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained why the Federal Government continues to borrow despite increased revenue collections, saying the Federal Government receives less than 40 per cent of funds distributed from the Federation Account.",
-    "That's from TVC News.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-07.mp3",
-    "seconds": 197.3,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-15T08:42:48+00:00"
+ "updatedAt": "2026-12-15T14:42:21+00:00"
 }
