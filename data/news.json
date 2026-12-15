@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-15",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-15",
+   "publishAt": "2026-12-15T10:30:00+01:00",
+   "createdAt": "2026-12-15T08:41:04+00:00",
+   "items": [
+    {
+     "id": "5ebedd83ecce",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "MDU Capital projects Naira appreciation to N1,230/$ in 2027",
+     "summary": "Forecasts 33% gain for NGX investors Warns of election related uncertainties By Babajide Komolafe MDU Capital Limited has projected appreciation of the Naira to N1,230 per dollar by December 2027, while investors in the Nigerian stock market could earn total returns of about 33 per cent, including dividends, The investment and financial advisory firm made …",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/mdu-capital-projects-naira-appreciation-to-n1230-in-2027/"
+    },
+    {
+     "id": "2f2a7b6f4842",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Oil prices rise again after reports of Houthi attacks on Saudi Arabia",
+     "summary": "Crude oil prices reversed their decline from last week, recouping some of those losses following fresh reports of attacks by the Yemeni Houthis on Saudi …",
+     "explain": null,
+     "link": "https://blueprint.ng/oil-prices-rise-again-after-reports-of-houthi-attacks-on-saudi-arabia/"
+    },
+    {
+     "id": "6f48ec263665",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Naira edges up to N1,397.25/$ ahead of November inflation data",
+     "summary": "The naira appreciated marginally against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Monday, December 14, 2026, closing at N1,397.25/$ ahead of the release of Nigeria’s November inflation data.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/15/naira-edges-up-to-n1397-25-ahead-of-november-inflation-data/"
+    },
+    {
+     "id": "a53228709f5d",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Naira Faces Fresh Pressure As Dollar Trades At ₦1,375 On Official Market",
+     "summary": "The naira opened the third trading week of December under pressure across the official and parallel foreign exchange markets on Monday, December 14, 2026, amid rising demand for dollars ahead of the festive season.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/naira-faces-fresh-pressure-as-dollar-trades-at-%e2%82%a61375-on-official-market/"
+    },
+    {
+     "id": "591b7324fc4d",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Capital market records stronger investor confidence, global recognition",
+     "summary": "The Nigerian Exchange Group (NGX Group) has highlighted improving investor confidence, market reforms, digitalisation and the introduction of international settlement standards as key developments strengthening …",
+     "explain": null,
+     "link": "https://blueprint.ng/capital-market-records-stronger-investor-confidence-global-recognition/"
+    },
+    {
+     "id": "b40846b33780",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Treasury yields steady as traders brace for wholesale inflation data",
+     "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+    },
+    {
+     "id": "b6a21e79ea01",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+     "summary": "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+    },
+    {
+     "id": "793b44b7e4a9",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Gold prices climb with US inflation data in focus",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Tuesday, the fifteenth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "MDU Capital projects Naira appreciation to N1,230/$ in 2027.",
+    "Oil prices rise again after reports of Houthi attacks on Saudi Arabia.",
+    "Naira edges up to N1,397.25/$ ahead of November inflation data.",
+    "We begin at home.",
+    "Forecasts 33% gain for NGX investors Warns of election related uncertainties By Babajide Komolafe MDU Capital Limited has projected appreciation of the Naira to N1,230 per dollar by December 2027, while investors in the Nigerian stock market could earn total returns of about 33 per cent, including dividends, The investment and financial advisory firm made ….",
+    "That's from Vanguard.",
+    "Also at home.",
+    "Crude oil prices reversed their decline from last week, recouping some of those losses following fresh reports of attacks by the Yemeni Houthis on Saudi ….",
+    "That's from Blueprint.",
+    "Still in Nigeria.",
+    "The naira appreciated marginally against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Monday, December 14, 2026, closing at N1,397.25/$ ahead of the release of Nigeria’s November inflation data.",
+    "That's from Nairametrics.",
+    "In other business news.",
+    "The naira opened the third trading week of December under pressure across the official and parallel foreign exchange markets on Monday, December 14, 2026, amid rising demand for dollars ahead of the festive season.",
+    "That's from TVC News.",
+    "Elsewhere at home.",
+    "The Nigerian Exchange Group (NGX Group) has highlighted improving investor confidence, market reforms, digitalisation and the introduction of international settlement standards as key developments strengthening ….",
+    "That's from Blueprint.",
+    "Now, to the global economy.",
+    "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
+    "That's from CNBC.",
+    "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Gold prices climb with US inflation data in focus.",
+    "That's from Reuters.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-15.mp3",
+    "seconds": 173.2,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-14",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1697,129 +1815,7 @@
     "seconds": 197.3,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-07",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-07",
-   "publishAt": "2026-12-07T10:30:00+01:00",
-   "createdAt": "2026-12-07T08:41:37+00:00",
-   "items": [
-    {
-     "id": "c27e6396e6fa",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Dangote Refinery records N6.99 trillion post-tax profit in 9 months",
-     "summary": "Nigeria’s listed oil and gas companies recorded a combined profit after tax of N6.99 trillion in the first nine months of 2026, with Dangote Petroleum …",
-     "explain": "Profit after tax is what a company actually keeps after paying all its costs and taxes.",
-     "link": "https://blueprint.ng/dangote-refinery-records-n6-99-trillion-post-tax-profit-in-9-months/"
-    },
-    {
-     "id": "a975e350ca60",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "CBN approves Parthian Bank to operate as commercial lender",
-     "summary": "The Central Bank of Nigeria (CBN) has approved Parthian Bank Limited to operate as a commercial bank, with operations expected to begin in the first …",
-     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-     "link": "https://blueprint.ng/cbn-approves-parthian-bank-to-operate-as-commercial-lender/"
-    },
-    {
-     "id": "9767971ecb9a",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds",
-     "summary": "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden.",
-     "explain": "Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
-     "link": "https://nairametrics.com/2026/12/06/delayed-vat-refunds-weigh-more-heavily-on-small-businesses-imf-study-finds/"
-    },
-    {
-     "id": "1d1ef06796a5",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Selling pressure persists in stock market",
-     "summary": "…as market capitalisation rises to N74.9trn By Peter Egwuatu The Nigerian stock market sustained its downward trend last week despite the listing of Dangote Petroleum Refinery and Petrochemicals Plc on the Nigerian Exchange Limited, NGX.",
-     "explain": "Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-     "link": "https://www.vanguardngr.com/2026/12/selling-pressure-persists-in-stock-market/"
-    },
-    {
-     "id": "ad7152b295bf",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Why FG should review 15% minimum tax provision — Onafowokan",
-     "summary": "By Providence Ayanfeoluwa The Managing Director and Chief Executive Officer of Coleman Wires and Cables, George Onafowokan, has urged the Federal Government to review the 15 per cent minimum tax provision under the new tax reforms, warning that it could increase the financial burden on struggling businesses.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/why-fg-should-review-15-minimum-tax-provision-onafowokan-2/"
-    },
-    {
-     "id": "301bddd2c09d",
-     "section": "world",
-     "source": "Reuters",
-     "title": "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTm9YNDZNaU40OGotZGNIeG1pVUdCTVFvaDhyRzZuQ0JBRFRSYVR4bUpCQ09yX0NaUUxaSVViWS1oNGg1OVhuRjhKbnNoenZSTTIyS0dhbm90UXlHNUZxY0NUQnVmT2ZvTVlWVGE0dnpCQlROZ2pjNG9Tczd2OE5Vdk9xYVl6V0ZwaEZPazE5VXUwenFkbGF5UE1wYlVtTVZvTE9zWXZGNGtJclMzdGV4VDA3OWwxeTFwaGl1SHRxZ056SkNEUmgzZEdwVHRXQQ?oc=5"
-    },
-    {
-     "id": "01c581274e2e",
-     "section": "world",
-     "source": "BBC News",
-     "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-     "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "020326a8ab91",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-     "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Monday, the seventh of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Dangote Refinery records N6.99 trillion post-tax profit in 9 months.",
-    "CBN approves Parthian Bank to operate as commercial lender.",
-    "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds.",
-    "We begin at home.",
-    "Nigeria’s listed oil and gas companies recorded a combined profit after tax of N6.99 trillion in the first nine months of 2026, with Dangote Petroleum ….",
-    "That's from Blueprint.",
-    "In simple terms: Profit after tax is what a company actually keeps after paying all its costs and taxes.",
-    "Also at home.",
-    "The Central Bank of Nigeria (CBN) has approved Parthian Bank Limited to operate as a commercial bank, with operations expected to begin in the first ….",
-    "That's from Blueprint.",
-    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-    "Still in Nigeria.",
-    "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden.",
-    "That's from Nairametrics.",
-    "In simple terms: Value Added Tax is the tax added to the price of most goods and services, paid by the final buyer.",
-    "In other business news.",
-    "…as market capitalisation rises to N74.9trn By Peter Egwuatu The Nigerian stock market sustained its downward trend last week despite the listing of Dangote Petroleum Refinery and Petrochemicals Plc on the Nigerian Exchange Limited, NGX.",
-    "That's from Vanguard.",
-    "In simple terms: Market capitalisation is the total value of all shares listed on the exchange. When it rises, investors' holdings are worth more.",
-    "Elsewhere at home.",
-    "By Providence Ayanfeoluwa The Managing Director and Chief Executive Officer of Coleman Wires and Cables, George Onafowokan, has urged the Federal Government to review the 15 per cent minimum tax provision under the new tax reforms, warning that it could increase the financial burden on struggling businesses.",
-    "That's from Vanguard.",
-    "Now, to the global economy.",
-    "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs.",
-    "That's from Reuters.",
-    "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-    "That's from BBC News.",
-    "And finally.",
-    "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
-    "That's from CNBC.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-07.mp3",
-    "seconds": 190.3,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-14T14:42:20+00:00"
+ "updatedAt": "2026-12-15T08:42:48+00:00"
 }
