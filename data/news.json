@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-16",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-16",
+   "publishAt": "2026-12-16T17:45:00+01:00",
+   "createdAt": "2026-12-16T14:41:03+00:00",
+   "items": [
+    {
+     "id": "6eff4379709b",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Tinubu has put Nigeria on global investment map, Yilwatda hails G20 engagement",
+     "summary": "The National Chairman of the All Progressives Congress (APC), Prof. Nentawe Goshwe Yilwatda, has commended President Bola Ahmed Tinubu for his participation at the 2026 …",
+     "explain": null,
+     "link": "https://blueprint.ng/tinubu-has-put-nigeria-on-global-investment-map-yilwatda-hails-g20-engagement/"
+    },
+    {
+     "id": "2027d7d2e8a2",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Military Airstrikes Neutralise Terrorists, Destroy Logistics Assets In Borno, Adamawa",
+     "summary": "The operations, carried out between December 13 and 15, 2026, targeted terrorist fighters, infrastructure and logistics assets across the North-East theatre.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/16/military-airstrikes-neutralise-terrorists-destroy-logistics-assets-in-borno-adamawa/"
+    },
+    {
+     "id": "b884cc844e80",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Ribadu Says 60–70% of Nigeria’s Security Challenges Addressed, Seeks Support For Tinubu In 2027",
+     "summary": "The National Security Adviser (NSA), Nuhu Ribadu, has said the Federal Government has addressed between 60 and 70 per cent of Nigeria’s security challenges, expressing confidence that the remaining problems would be tackled if President Bola Tinubu secures another term in 2027.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/ribadu-says-60-70-of-nigerias-security-challenges-addressed-seeks-support-for-tinubu-in-2027/"
+    },
+    {
+     "id": "1f54ee1ab6c2",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Olawepo-Hashim to INEC: Altered voters’ register must be displayed at polling units",
+     "summary": "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/olawepo-hashim-to-inec-altered-voters-register-must-be-displayed-at-polling-units/"
+    },
+    {
+     "id": "925658e10a7f",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Counterterrorism Centre Commends Gov Lawal’s Security Efforts In Zamfara",
+     "summary": "The National Counter Terrorism Centre has commended Governor Dauda Lawal’s kinetic and non-kinetic security efforts in Zamfara State.",
+     "explain": null,
+     "link": "https://dailytrust.com/counterterrorism-centre-commends-gov-lawals-security-efforts-in-zamfara/"
+    },
+    {
+     "id": "fa9377c2a0a8",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Signs ₦66.45tn Appropriation Amendment Bill Into Law",
+     "summary": "President Bola Tinubu has assented to the Appropriation (Repeal and Enactment) Bill, 2026, authorising a total expenditure of ₦66.45 tn for the fiscal year ending March 31, 2027.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-signs-%e2%82%a666-45tn-appropriation-amendment-bill-into-law/"
+    },
+    {
+     "id": "5dc4519e556c",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Sule seeks unity of Mada nation, preaches support for APC candidates in Nasarawa",
+     "summary": "Governor Abdullahi Sule of Nasarawa state has sought for sustained unity among the Mada ethnic people, to ensure victory of All Progressives Congress (APC) candidates …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-sule-seeks-unity-of-mada-nation-preaches-support-for-apc-candidates-in-nasarawa/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Wednesday, the sixteenth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Tinubu has put Nigeria on global investment map, Yilwatda hails G20 engagement.",
+    "Military Airstrikes Neutralise Terrorists, Destroy Logistics Assets In Borno, Adamawa.",
+    "Ribadu Says 60–70% of Nigeria’s Security Challenges Addressed, Seeks Support For Tinubu In 2027.",
+    "We begin with this.",
+    "The National Chairman of the All Progressives Congress (APC), Prof. Nentawe Goshwe Yilwatda, has commended President Bola Ahmed Tinubu for his participation at the 2026 ….",
+    "That's from Blueprint.",
+    "In other news.",
+    "The operations, carried out between December 13 and 15, 2026, targeted terrorist fighters, infrastructure and logistics assets across the North-East theatre.",
+    "That's from Channels TV.",
+    "Also today.",
+    "The National Security Adviser (NSA), Nuhu Ribadu, has said the Federal Government has addressed between 60 and 70 per cent of Nigeria’s security challenges, expressing confidence that the remaining problems would be tackled if President Bola Tinubu secures another term in 2027.",
+    "That's from TVC News.",
+    "Elsewhere.",
+    "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
+    "That's from Vanguard.",
+    "Meanwhile.",
+    "The National Counter Terrorism Centre has commended Governor Dauda Lawal’s kinetic and non-kinetic security efforts in Zamfara State.",
+    "That's from Daily Trust.",
+    "In another development.",
+    "President Bola Tinubu has assented to the Appropriation (Repeal and Enactment) Bill, 2026, authorising a total expenditure of ₦66.45 tn for the fiscal year ending March 31, 2027.",
+    "That's from TVC News.",
+    "And finally.",
+    "Governor Abdullahi Sule of Nasarawa state has sought for sustained unity among the Mada ethnic people, to ensure victory of All Progressives Congress (APC) candidates ….",
+    "That's from Blueprint.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-16.mp3",
+    "seconds": 156.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-16",
    "kind": "business",
    "title": "Business & Economy",
@@ -1705,115 +1812,7 @@
     "seconds": 202.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-08",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-08",
-   "publishAt": "2026-12-08T17:45:00+01:00",
-   "createdAt": "2026-12-08T14:41:05+00:00",
-   "items": [
-    {
-     "id": "6590a31cab7d",
-     "section": "local",
-     "source": "TVC News",
-     "title": "BREAKING: Tinubu Signs State Police Bill Into Law",
-     "summary": "President Bola Tinubu has signed the Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill, 2026, paving the way for state governments to establish their own police services alongside the Federal Police Service.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/breaking-tinubu-signs-state-police-bill-into-law/"
-    },
-    {
-     "id": "8952427c7d4a",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: Why Tinubu, APC candidates will win in Bayelsa – Diri",
-     "summary": "Governor of Bayelsa state, Senator Douye Diri, has said President Bola Tinubu and other candidates of the All Progressives Congress (APC) in the 2027 general …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-why-tinubu-apc-candidates-will-win-in-bayelsa-diri/"
-    },
-    {
-     "id": "1915be7188ee",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Kano Fulani Leaders Pledge Support For Tinubu, Yusuf’s Re-election",
-     "summary": "Over 3,500 Fulani traditional leaders, elders, women, and youth representatives from across the 44 Local Government Areas of Kano State have endorsed President Bola Tinubu and Governor Abba Yusuf for re-election ahead of the 2027 general elections.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-kano-fulani-leaders-pledge-support-for-tinubu-yusufs-re-election/"
-    },
-    {
-     "id": "b6dfbbdceb2f",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Again, Sowore loses in court as judge rejects bid to summon INEC chairman",
-     "summary": "Human rights activist and publisher, Omoyele Sowore, has suffered another setback in his ongoing trial over alleged cyberbullying of President Bola Tinubu, following the rejection …",
-     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-     "link": "https://blueprint.ng/again-sowore-loses-in-court-as-judge-rejects-bid-to-summon-inec-chairman/"
-    },
-    {
-     "id": "3377b60117fc",
-     "section": "local",
-     "source": "Punch",
-     "title": "Namadi presents N996.4bn 2027 budget to Jigawa Assembly",
-     "summary": "Governor Umar Namadi presents a N996.4bn Jigawa 2027 budget to the State Assembly, N34.6bn above the 2026 revised budget, focusing on infrastructure and jo Read More: https://punchng.com/namadi-presents-n996-4bn-2027-budget-to-jigawa-assembly/",
-     "explain": null,
-     "link": "https://punchng.com/namadi-presents-n996-4bn-2027-budget-to-jigawa-assembly/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-     "id": "4bd9eea5fdef",
-     "section": "local",
-     "source": "TVC News",
-     "title": "2027: NDC Candidate Demands INEC Explanation Over 2,363 PVCs Found In Lagos Residence",
-     "summary": "The Nigerian Democratic Congress (NDC) candidate for Ibeju-Lekki Constituency I in the 2027 Lagos State House of Assembly election, Augustine Adikwu, has called on the Independent National Electoral Commission (INEC) to explain how 2,363 Permanent Voter Cards (PVCs) were found concealed in the kitchen ceiling of a private residence in Bogije, Ibeju-Lekki.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/2027-ndc-candidate-demands-inec-explanation-over-2363-pvcs-found-in-lagos-residence/"
-    },
-    {
-     "id": "07bc81439db4",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Gombe-led ADC Warns Against Threats To Nigeria’s Peace, Says 2027 Election Will Hold",
-     "summary": "The African Democratic Congress (ADC) led by Nafiu Bala Gombe has condemned a statement attributed to Alhaji Adamu Maina Waziri that the 2027 general election would not hold if former Vice-President Atiku Abubakar was not on the ballot.",
-     "explain": null,
-     "link": "https://leadership.ng/gombe-led-adc-warns-against-threats-to-nigerias-peace-says-2027-election-will-hold/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Tuesday, the eighth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "BREAKING: Tinubu Signs State Police Bill Into Law.",
-    "2027 elections: Why Tinubu, APC candidates will win in Bayelsa – Diri.",
-    "2027: Kano Fulani Leaders Pledge Support For Tinubu, Yusuf’s Re-election.",
-    "We begin with this.",
-    "President Bola Tinubu has signed the Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill, 2026, paving the way for state governments to establish their own police services alongside the Federal Police Service.",
-    "That's from TVC News.",
-    "In other news.",
-    "Governor of Bayelsa state, Senator Douye Diri, has said President Bola Tinubu and other candidates of the All Progressives Congress (APC) in the 2027 general ….",
-    "That's from Blueprint.",
-    "Also today.",
-    "Over 3,500 Fulani traditional leaders, elders, women, and youth representatives from across the 44 Local Government Areas of Kano State have endorsed President Bola Tinubu and Governor Abba Yusuf for re-election ahead of the 2027 general elections.",
-    "That's from Leadership.",
-    "Elsewhere.",
-    "Human rights activist and publisher, Omoyele Sowore, has suffered another setback in his ongoing trial over alleged cyberbullying of President Bola Tinubu, following the rejection ….",
-    "That's from Blueprint.",
-    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-    "Meanwhile.",
-    "Governor Umar Namadi presents a N996.4bn Jigawa 2027 budget to the State Assembly, N34.6bn above the 2026 revised budget, focusing on infrastructure and jo Read More: https://punchng.com/namadi-presents-n996-4bn-2027-budget-to-jigawa-assembly/.",
-    "That's from Punch.",
-    "In another development.",
-    "The Nigerian Democratic Congress (NDC) candidate for Ibeju-Lekki Constituency I in the 2027 Lagos State House of Assembly election, Augustine Adikwu, has called on the Independent National Electoral Commission (INEC) to explain how 2,363 Permanent Voter Cards (PVCs) were found concealed in the kitchen ceiling of a private residence in Bogije, Ibeju-Lekki.",
-    "That's from TVC News.",
-    "And finally.",
-    "The African Democratic Congress (ADC) led by Nafiu Bala Gombe has condemned a statement attributed to Alhaji Adamu Maina Waziri that the 2027 general election would not hold if former Vice-President Atiku Abubakar was not on the ballot.",
-    "That's from Leadership.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-08.mp3",
-    "seconds": 188.8,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-16T08:43:31+00:00"
+ "updatedAt": "2026-12-16T14:41:59+00:00"
 }
