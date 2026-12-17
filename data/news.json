@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-17",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-17",
+   "publishAt": "2026-12-17T10:30:00+01:00",
+   "createdAt": "2026-12-17T08:41:21+00:00",
+   "items": [
+    {
+     "id": "6a53fc4058e1",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "IMF warns fiscal pressures could undermine monetary policy and inflation control in Africa",
+     "summary": "The International Monetary Fund (IMF) has warned that rising government financing needs and excessive reliance on central bank funding could weaken monetary policy effectiveness and complicate efforts to control inflation across Sub-Saharan Africa.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/17/imf-warns-fiscal-pressures-could-undermine-monetary-policy-and-inflation-control-in-africa/"
+    },
+    {
+     "id": "b4326b3f7bfb",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 17, 2026",
+     "summary": "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-17-2026/"
+    },
+    {
+     "id": "b31d80bdf062",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%",
+     "summary": "The African Export-Import Bank (Afreximbank), Dangote Refinery, and two investment firms have unveiled a new fuel financing facility designed to read more Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%",
+     "explain": null,
+     "link": "https://businessday.ng/companies/article/afreximbank-dangote-refinery-others-unveil-fuel-facility-to-cut-africas-fx-demand-by-75/"
+    },
+    {
+     "id": "f02a4b9e54ee",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Collect taxes without crippling manufacturers- Rewane charges FG",
+     "summary": "By Babajide Komolafe Chief Executive Officer, Financial Derivatives Company Ltd, Bismarck Rewane, has urged the Federal Government to collect the taxes it needs without weakening manufacturers, warning that excessive taxation could undermine investment and economic growth.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/collect-taxes-without-crippling-manufacturers-rewane-charges-fg/"
+    },
+    {
+     "id": "d06fbb2c2126",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "[VIDEO] NNPCL-Chinese Refinery Deal: We Shouldn’t Be Rent Collectors With National Assets — Agbon",
+     "summary": "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/16/video-nnpcl-chinese-refinery-deal-we-shouldnt-be-rent-collectors-with-national-assets-agbon/"
+    },
+    {
+     "id": "e4204aac6d9a",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Asian stocks rally as AI trades roar back, central banks loom",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+    },
+    {
+     "id": "ee3c01f30cd3",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+     "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+    },
+    {
+     "id": "cd62463176ce",
+     "section": "world",
+     "source": "BBC News",
+     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Thursday, the seventeenth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "IMF warns fiscal pressures could undermine monetary policy and inflation control in Africa.",
+    "Dollar to Naira exchange rate today, December 17, 2026.",
+    "Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%.",
+    "We begin at home.",
+    "The International Monetary Fund (IMF) has warned that rising government financing needs and excessive reliance on central bank funding could weaken monetary policy effectiveness and complicate efforts to control inflation across Sub-Saharan Africa.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "The African Export-Import Bank (Afreximbank), Dangote Refinery, and two investment firms have unveiled a new fuel financing facility designed to read more Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%.",
+    "That's from BusinessDay.",
+    "In other business news.",
+    "By Babajide Komolafe Chief Executive Officer, Financial Derivatives Company Ltd, Bismarck Rewane, has urged the Federal Government to collect the taxes it needs without weakening manufacturers, warning that excessive taxation could undermine investment and economic growth.",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
+    "That's from Channels TV.",
+    "Now, to the global economy.",
+    "Asian stocks rally as AI trades roar back, central banks loom.",
+    "That's from Reuters.",
+    "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+    "That's from CNBC.",
+    "And finally.",
+    "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-17.mp3",
+    "seconds": 178.8,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-16",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1691,128 +1809,7 @@
     "seconds": 175.0,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-09",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-09",
-   "publishAt": "2026-12-09T10:30:00+01:00",
-   "createdAt": "2026-12-09T07:52:37+00:00",
-   "items": [
-    {
-     "id": "58759a091388",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Naira weakens to N1,390/$ as interbank turnover hits $249 million",
-     "summary": "The naira weakened slightly against the US dollar on Tuesday, December 8, 2026, closing at N1,390/$ at the Nigerian Foreign Exchange Market (NFEM), compared with N1,389/$ in the previous trading session.",
-     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-     "link": "https://nairametrics.com/2026/12/09/naira-weakens-to-n1390-as-interbank-turnover-hits-249-million/"
-    },
-    {
-     "id": "94bf427eef9c",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Nigeria’s PMI rises to 54.3pts as 26 sectors grow – CBN",
-     "summary": "By Babajide Komolafe The Central Bank of Nigeria, CBN, yesterday said economic activities across the country sustained their expansion for the sixth consecutive month in November 2026, with 26 sectors recording growth while the Composite PMI rose to 54.3 points from 53.2 points in October.",
-     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-     "link": "https://www.vanguardngr.com/2026/12/nigerias-pmi-rises-to-54-3pts-as-26-sectors-grow-cbn/"
-    },
-    {
-     "id": "ab10a88c5c95",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Oando Seeks ₦203.8bn From Shareholders To Fund Oil, Gas Expansion",
-     "summary": "Oando Plc has launched a ₦203.8 billion rights issue in Nigeria and South Africa to raise funds for its upstream operations, strengthen its balance sheet and support further investments in oil and gas production.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/oando-seeks-%e2%82%a6203-8bn-from-shareholders-to-fund-oil-gas-expansion/"
-    },
-    {
-     "id": "f5cc2f494ff6",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Kefas presents 848.82bn 2027 budget to Taraba assembly",
-     "summary": "The Taraba state governor, Agbu Kefas, Tuesday proposed a total of ₦848.82 billion budget to the state House of Assembly for the 2027 fiscal year. …",
-     "explain": null,
-     "link": "https://blueprint.ng/kefas-presents-848-82bn-2027-budget-to-taraba-assembly/"
-    },
-    {
-     "id": "3ff15a1de5f6",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "WAPP: Nigeria targets 100% rise in electricity export",
-     "summary": "By Obas Esiedesa, Abuja Nigeria is targeting a 100 per cent increase in electricity exports to West African countries as the West African Power Pool (WAPP) prepares to launch Phase II of its Regional Electricity Market in early 2027.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/wapp-nigeria-targets-100-rise-in-electricity-export/"
-    },
-    {
-     "id": "62db41ac89fb",
-     "section": "world",
-     "source": "CNBC",
-     "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-     "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
-     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-     "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
-    },
-    {
-     "id": "060eede23e63",
-     "section": "world",
-     "source": "Reuters",
-     "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5"
-    },
-    {
-     "id": "6f96392c8220",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Mamdani unveils plan to tax the super rich",
-     "summary": "New York Mayor Zohran Mamdani campaigned on taxing the rich, and on Tuesday, he unveiled his plan to do just that.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Wednesday, the ninth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Naira weakens to N1,390/$ as interbank turnover hits $249 million.",
-    "Nigeria’s PMI rises to 54.3pts as 26 sectors grow – CBN.",
-    "Oando Seeks ₦203.8bn From Shareholders To Fund Oil, Gas Expansion.",
-    "We begin at home.",
-    "The naira weakened slightly against the US dollar on Tuesday, December 8, 2026, closing at N1,390/$ at the Nigerian Foreign Exchange Market (NFEM), compared with N1,389/$ in the previous trading session.",
-    "That's from Nairametrics.",
-    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-    "Also at home.",
-    "By Babajide Komolafe The Central Bank of Nigeria, CBN, yesterday said economic activities across the country sustained their expansion for the sixth consecutive month in November 2026, with 26 sectors recording growth while the Composite PMI rose to 54.3 points from 53.2 points in October.",
-    "That's from Vanguard.",
-    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-    "Still in Nigeria.",
-    "Oando Plc has launched a ₦203.8 billion rights issue in Nigeria and South Africa to raise funds for its upstream operations, strengthen its balance sheet and support further investments in oil and gas production.",
-    "That's from TVC News.",
-    "In other business news.",
-    "The Taraba state governor, Agbu Kefas, Tuesday proposed a total of ₦848.82 billion budget to the state House of Assembly for the 2027 fiscal year. ….",
-    "That's from Blueprint.",
-    "Elsewhere at home.",
-    "By Obas Esiedesa, Abuja Nigeria is targeting a 100 per cent increase in electricity exports to West African countries as the West African Power Pool (WAPP) prepares to launch Phase II of its Regional Electricity Market in early 2027.",
-    "That's from Vanguard.",
-    "Now, to the global economy.",
-    "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
-    "That's from CNBC.",
-    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-    "China's producer price inflation eases in November amid lower oil prices, soft demand.",
-    "That's from Reuters.",
-    "And finally.",
-    "New York Mayor Zohran Mamdani campaigned on taxing the rich, and on Tuesday, he unveiled his plan to do just that.",
-    "That's from Al Jazeera.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-09.mp3",
-    "seconds": 202.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-16T14:41:59+00:00"
+ "updatedAt": "2026-12-17T08:42:18+00:00"
 }
