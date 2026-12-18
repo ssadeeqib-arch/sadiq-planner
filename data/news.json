@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-18",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-18",
+   "publishAt": "2026-12-18T10:30:00+01:00",
+   "createdAt": "2026-12-18T08:41:08+00:00",
+   "items": [
+    {
+     "id": "1d391e092eea",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Again, Dangote reduces petrol price few days to Christmas",
+     "summary": "Dangote Petroleum Refinery has reduced its petrol gantry price by N28 per litre, bringing the cost of Premium Motor Spirit (PMS) down from N1,082 to …",
+     "explain": null,
+     "link": "https://blueprint.ng/again-dangote-reduces-petrol-price-few-days-to-christmas/"
+    },
+    {
+     "id": "806b8d222c94",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Nigerian stock market sheds N147.7 billion ending two-day rally",
+     "summary": "The Nigerian stock market reversed its two-day rally on Thursday, December 17, 2026, shedding N147.71 billion in market value amid losses across consumer goods, industrial goods, insurance, and oil and gas stocks.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/17/nigerian-stock-market-sheds-n147-7-billion-ending-two-day-rally/"
+    },
+    {
+     "id": "b4326b3f7bfb",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 17, 2026",
+     "summary": "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-17-2026/"
+    },
+    {
+     "id": "721747f6e363",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Federal Government Cuts Ship Lease Tax By 80% To Lower Shipowners’ Costs",
+     "summary": "The federal government has introduced new tax incentives for Nigeria’s maritime industry, exempting commercial ships, marine engines and spare parts from Value Added Tax (VAT), while reducing withholding tax on ship leases by 80 per cent.",
+     "explain": null,
+     "link": "https://leadership.ng/federal-government-cuts-ship-lease-tax-by-80-to-lower-shipowners-costs/"
+    },
+    {
+     "id": "8ffb445a313e",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "Naira recovers as daily forex turnover climbs to two-month high of $2.09bn",
+     "summary": "The naira recovered against the dollar at the official foreign exchange market after three months of losses, as trading activity read more Naira recovers as daily forex turnover climbs to two-month high of $2.09bn",
+     "explain": null,
+     "link": "https://businessday.ng/business-economy/article/naira-recovers-as-daily-forex-turnover-climbs-to-two-month-high-of-2-09bn/"
+    },
+    {
+     "id": "fc74c11848b9",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
+     "summary": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
+    },
+    {
+     "id": "4fa4737a4927",
+     "section": "world",
+     "source": "Reuters",
+     "title": "French economic recovery on hold as central bank downgrades outlook",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5"
+    },
+    {
+     "id": "b57d83f77c9c",
+     "section": "world",
+     "source": "BBC News",
+     "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+     "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Friday, the eighteenth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Again, Dangote reduces petrol price few days to Christmas.",
+    "Nigerian stock market sheds N147.7 billion ending two-day rally.",
+    "Dollar to Naira exchange rate today, December 17, 2026.",
+    "We begin at home.",
+    "Dangote Petroleum Refinery has reduced its petrol gantry price by N28 per litre, bringing the cost of Premium Motor Spirit (PMS) down from N1,082 to ….",
+    "That's from Blueprint.",
+    "Also at home.",
+    "The Nigerian stock market reversed its two-day rally on Thursday, December 17, 2026, shedding N147.71 billion in market value amid losses across consumer goods, industrial goods, insurance, and oil and gas stocks.",
+    "That's from Nairametrics.",
+    "Still in Nigeria.",
+    "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "The federal government has introduced new tax incentives for Nigeria’s maritime industry, exempting commercial ships, marine engines and spare parts from Value Added Tax (VAT), while reducing withholding tax on ship leases by 80 per cent.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "The naira recovered against the dollar at the official foreign exchange market after three months of losses, as trading activity read more Naira recovers as daily forex turnover climbs to two-month high of $2.09bn.",
+    "That's from BusinessDay.",
+    "Now, to the global economy.",
+    "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
+    "That's from CNBC.",
+    "French economic recovery on hold as central bank downgrades outlook.",
+    "That's from Reuters.",
+    "And finally.",
+    "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-18.mp3",
+    "seconds": 161.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-17",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1686,129 +1804,7 @@
     "seconds": 168.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-10",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-10",
-   "publishAt": "2026-12-10T10:30:00+01:00",
-   "createdAt": "2026-12-10T08:41:02+00:00",
-   "items": [
-    {
-     "id": "fa3f6f1f8d61",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Naira weakens to N1,393/$ as dollar firms after Fed rate decision",
-     "summary": "The naira weakened to N1,393 per dollar at the Nigerian Foreign Exchange Market (NFEM) on Wednesday, December 9, amid renewed strength in the US dollar following the Federal Reserve’s latest 25-basis-point interest rate hike.",
-     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-     "link": "https://nairametrics.com/2026/12/10/naira-weakens-to-n1393-as-dollar-firms-after-fed-rate-decision/"
-    },
-    {
-     "id": "0f93f7f7a6d2",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar gains as naira plunges to N1,515 at parallel market",
-     "summary": "The naira weakened further against the US dollar on Wednesday, exchanging at N1,515 per dollar at the parallel foreign exchange market.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-gains-as-naira-plunges-to-n1515-at-parallel-market/"
-    },
-    {
-     "id": "584b48b025f5",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Tax Ombud, NIPOST Partner To Extend Taxpayer Protection Services To 774 LGAs",
-     "summary": "The Office of the Tax Ombud has partnered with the Nigerian Postal Service (NIPOST) to extend taxpayer protection and complaint resolution services to communities across Nigeria’s 774 local government areas.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/tax-ombud-nipost-partner-to-extend-taxpayer-protection-services-to-774-lgas/"
-    },
-    {
-     "id": "954382b56937",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "CBN insists on January 1 deadline for data localization",
-     "summary": "Warns banks over offshore vendors By Juliet Umeh The Central Bank of Nigeria, CBN, has insisted that its January 1, 2027 deadline for payment data localisation remains unchanged, warning banks and other financial institutions that hosting primary databases locally does not automatically guarantee compliance if third-party vendors continue to process sensitive payment information offshore.",
-     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-     "link": "https://www.vanguardngr.com/2026/12/cbn-insists-on-january-1-deadline-for-data-localization/"
-    },
-    {
-     "id": "3acb981d2f77",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Gov Eno Presents N1.2trn 2027 Budget To Akwa Ibom Assembly",
-     "summary": "The budget, presented on Wednesday, December 9, 2026, is designed to consolidate projects under the ARISE Agenda and support the implementation of ARISE Agenda 2.0.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/10/gov-eno-presents-n1-2trn-2027-budget-to-akwa-ibom-assembly/"
-    },
-    {
-     "id": "f7d64c572810",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-     "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
-     "explain": "A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
-     "link": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
-    },
-    {
-     "id": "5820b44e7c5f",
-     "section": "world",
-     "source": "Reuters",
-     "title": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5"
-    },
-    {
-     "id": "7bd338e59244",
-     "section": "world",
-     "source": "BBC News",
-     "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-     "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-     "explain": "The Federal Reserve is America's central bank. Its interest-rate decisions move the dollar and affect money flowing into countries like Nigeria.",
-     "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Thursday, the tenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Naira weakens to N1,393/$ as dollar firms after Fed rate decision.",
-    "Dollar gains as naira plunges to N1,515 at parallel market.",
-    "Tax Ombud, NIPOST Partner To Extend Taxpayer Protection Services To 774 LGAs.",
-    "We begin at home.",
-    "The naira weakened to N1,393 per dollar at the Nigerian Foreign Exchange Market (NFEM) on Wednesday, December 9, amid renewed strength in the US dollar following the Federal Reserve’s latest 25-basis-point interest rate hike.",
-    "That's from Nairametrics.",
-    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-    "Also at home.",
-    "The naira weakened further against the US dollar on Wednesday, exchanging at N1,515 per dollar at the parallel foreign exchange market.",
-    "That's from Vanguard.",
-    "Still in Nigeria.",
-    "The Office of the Tax Ombud has partnered with the Nigerian Postal Service (NIPOST) to extend taxpayer protection and complaint resolution services to communities across Nigeria’s 774 local government areas.",
-    "That's from TVC News.",
-    "In other business news.",
-    "Warns banks over offshore vendors By Juliet Umeh The Central Bank of Nigeria, CBN, has insisted that its January 1, 2027 deadline for payment data localisation remains unchanged, warning banks and other financial institutions that hosting primary databases locally does not automatically guarantee compliance if third-party vendors continue to process sensitive payment information offshore.",
-    "That's from Vanguard.",
-    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-    "Elsewhere at home.",
-    "The budget, presented on Wednesday, December 9, 2026, is designed to consolidate projects under the ARISE Agenda and support the implementation of ARISE Agenda 2.0.",
-    "That's from Channels TV.",
-    "Now, to the global economy.",
-    "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
-    "That's from CNBC.",
-    "In simple terms: A yield is the return an investor earns on a bond. Higher yields mean the government or company pays more to borrow.",
-    "COMMENTARY: China's crude oil imports roar in November, but may whimper by January.",
-    "That's from Reuters.",
-    "And finally.",
-    "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans.",
-    "That's from BBC News.",
-    "In simple terms: The Federal Reserve is America's central bank. Its interest-rate decisions move the dollar and affect money flowing into countries like Nigeria.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-10.mp3",
-    "seconds": 205.7,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-17T14:42:29+00:00"
+ "updatedAt": "2026-12-18T08:41:53+00:00"
 }
