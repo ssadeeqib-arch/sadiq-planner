@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-19",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-19",
+   "publishAt": "2026-12-19T10:30:00+01:00",
+   "createdAt": "2026-12-19T08:41:07+00:00",
+   "items": [
+    {
+     "id": "fa349a24d0a0",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Banks attract buyers as eight stocks face selling pressure in NGX midday trading",
+     "summary": "Buying interest improved in selected banking stocks during midday trading on the Nigerian Exchange (NGX) on Friday, December 18, 2026, even as eight major companies continued to struggle to find buyers despite being offered at 10% below their opening prices.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/18/banks-attract-buyers-as-eight-stocks-face-selling-pressure-in-ngx-midday-trading/"
+    },
+    {
+     "id": "309e05862d0b",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Naira weakens to N1,510/$ in parallel market",
+     "summary": "By Elizabeth Adegbesan The naira depreciated to N1,510 per dollar in the parallel foreign exchange market on Friday, from N1,506 per dollar recorded on Thursday.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/naira-weakens-to-n1510-in-parallel-market/"
+    },
+    {
+     "id": "a0d807b10a2f",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027",
+     "summary": "Nigerians holding dollar-backed digital assets could gain another route to access their funds locally in 2027, as Onafriq, a pan-African read more Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027",
+     "explain": null,
+     "link": "https://businessday.ng/technology/article/nigerians-to-convert-usdc-into-naira-through-bank-accounts-mobile-wallets-in-2027/"
+    },
+    {
+     "id": "4e426e5befdc",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 18, 2026",
+     "summary": "The Nigerian naira opened trading on Friday, December 18, 2026, with a slight divergence between the official and informal foreign exchange windows as holiday season demand continues to shape market sentiment.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-18-2026/"
+    },
+    {
+     "id": "3438b434808b",
+     "section": "local",
+     "source": "TVC News",
+     "title": "NNPC Urges Investors, States To Leverage AKK Gas Pipeline For Industrial Growth",
+     "summary": "The Nigerian National Petroleum Company (NNPC) Limited has urged investors and state governments to develop commercially viable projects along the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline corridor to accelerate industrialisation, attract investments and create economic opportunities.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/nnpc-urges-investors-states-to-leverage-akk-gas-pipeline-for-industrial-growth/"
+    },
+    {
+     "id": "483335902d64",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Thai refiner Tipco seeks supply deal to import Venezuelan crude, sources say",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnlYLWFMOWctUXJQZzEtLXNSalUxNjF3TTBEY3lzbWZ3Ri1BQTU3akRCYkxkTko5dTNJbGJ3aUZyVVRTdjhkb0FLSzlUTkRieFctMV9YRnI1WXNYVExTUk9GN2F0dHNQR3RWclNpZzFyMTlOdHMxRld3NXJSUzk0ZlY1emMzMWctQnJlcTF1T29kTWpubjh3RkViTW1QRDR3cGlSY0s3bVR3ZUVtODF5WVpHbjctOFR1OHkwdkdFdmxXQQ?oc=5"
+    },
+    {
+     "id": "df1a9db8892c",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+     "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss"
+    },
+    {
+     "id": "dcd6a6f306e6",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+     "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Saturday, the nineteenth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Banks attract buyers as eight stocks face selling pressure in NGX midday trading.",
+    "Naira weakens to N1,510/$ in parallel market.",
+    "Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027.",
+    "We begin at home.",
+    "Buying interest improved in selected banking stocks during midday trading on the Nigerian Exchange (NGX) on Friday, December 18, 2026, even as eight major companies continued to struggle to find buyers despite being offered at 10% below their opening prices.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "By Elizabeth Adegbesan The naira depreciated to N1,510 per dollar in the parallel foreign exchange market on Friday, from N1,506 per dollar recorded on Thursday.",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "Nigerians holding dollar-backed digital assets could gain another route to access their funds locally in 2027, as Onafriq, a pan-African read more Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027.",
+    "That's from BusinessDay.",
+    "In other business news.",
+    "The Nigerian naira opened trading on Friday, December 18, 2026, with a slight divergence between the official and informal foreign exchange windows as holiday season demand continues to shape market sentiment.",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "The Nigerian National Petroleum Company (NNPC) Limited has urged investors and state governments to develop commercially viable projects along the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline corridor to accelerate industrialisation, attract investments and create economic opportunities.",
+    "That's from TVC News.",
+    "Now, to the global economy.",
+    "Thai refiner Tipco seeks supply deal to import Venezuelan crude, sources say.",
+    "That's from Reuters.",
+    "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+    "That's from CNBC.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-19.mp3",
+    "seconds": 170.7,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-18",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1682,129 +1800,7 @@
     "seconds": 183.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-11",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-11",
-   "publishAt": "2026-12-11T10:30:00+01:00",
-   "createdAt": "2026-12-11T08:41:10+00:00",
-   "items": [
-    {
-     "id": "c8c845651975",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Naira FX gap widens to N95.50 as parallel-market dollar rate climbs to N1,491",
-     "summary": "The gap between Nigeria’s official and parallel foreign exchange rates widened to N95.50 per dollar on Thursday, December 10, 2026, as the naira depreciated across both markets.",
-     "explain": "When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-     "link": "https://nairametrics.com/2026/12/11/naira-fx-gap-widens-to-n95-50-as-parallel-market-dollar-rate-climbs-to-n1491/"
-    },
-    {
-     "id": "42c1900b6383",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Tax Ombud, NIPOST sign MoU to extend services to 774 LGAs",
-     "summary": "The Office of the Tax Ombud has signed a Memorandum of Understanding (MoU) with the Nigerian Postal Service (NIPOST) to leverage its nationwide network of postal facilities across Nigeria’s 774 Local Government Areas (LGAs) to extend taxpayer protection and administrative justice services to rural communities and underserved populations.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/tax-ombud-nipost-sign-mou-to-extend-services-to-774-lgas/"
-    },
-    {
-     "id": "1665ad3502e4",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Nigeria’s economic outlook for 2027 positive – CBN",
-     "summary": "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence.",
-     "explain": "The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-     "link": "https://www.vanguardngr.com/2026/12/nigerias-economic-outlook-for-2027-positive-cbn/"
-    },
-    {
-     "id": "5b5c5e7d9feb",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Anger, Anxiety As ECOWAS MPs Reject 25% Budget Cut",
-     "summary": "Members of ECOWAS Parliament have expressed anger coupled with anxiety and vehemently rejected a proposed 25% reduction in the budget of the regional assembly, warning that this will undermine the legislative oversight and threaten democracy in the region.",
-     "explain": null,
-     "link": "https://leadership.ng/anger-anxiety-as-ecowas-mps-reject-25-budget-cut/"
-    },
-    {
-     "id": "be74cda7c178",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Sanwo-Olu Woos Danish Investors To Explore Opportunities In Lagos",
-     "summary": "Lagos State Governor, Babajide Sanwo-Olu, has invited Danish investors to explore business and investment opportunities in the state, highlighting its growing financial market and ongoing projects in infrastructure, technology, agriculture and manufacturing.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/sanwo-olu-woos-danish-investors-to-explore-opportunities-in-lagos/"
-    },
-    {
-     "id": "0316f304a7bf",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-     "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
-     "explain": "Interest rates are the price of borrowing money. Higher rates make loans dearer but savings more rewarding.",
-     "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
-    },
-    {
-     "id": "4d17f9232c68",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-     "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
-    },
-    {
-     "id": "928277f3a9d0",
-     "section": "world",
-     "source": "BBC News",
-     "title": "US inflation steady at 3.7% - here's what is happening with prices",
-     "summary": "US inflation eased slightly in November due to lower petrol prices.",
-     "explain": "Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-     "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Friday, the eleventh of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Naira FX gap widens to N95.50 as parallel-market dollar rate climbs to N1,491.",
-    "Tax Ombud, NIPOST sign MoU to extend services to 774 LGAs.",
-    "Nigeria’s economic outlook for 2027 positive – CBN.",
-    "We begin at home.",
-    "The gap between Nigeria’s official and parallel foreign exchange rates widened to N95.50 per dollar on Thursday, December 10, 2026, as the naira depreciated across both markets.",
-    "That's from Nairametrics.",
-    "In simple terms: When the naira depreciates, each dollar costs more naira, so imported goods and anything priced in dollars become more expensive.",
-    "Also at home.",
-    "The Office of the Tax Ombud has signed a Memorandum of Understanding (MoU) with the Nigerian Postal Service (NIPOST) to leverage its nationwide network of postal facilities across Nigeria’s 774 Local Government Areas (LGAs) to extend taxpayer protection and administrative justice services to rural communities and underserved populations.",
-    "That's from Vanguard.",
-    "Still in Nigeria.",
-    "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence.",
-    "That's from Vanguard.",
-    "In simple terms: The Central Bank of Nigeria manages the naira, sets interest rates and supervises the banks.",
-    "In other business news.",
-    "Members of ECOWAS Parliament have expressed anger coupled with anxiety and vehemently rejected a proposed 25% reduction in the budget of the regional assembly, warning that this will undermine the legislative oversight and threaten democracy in the region.",
-    "That's from Leadership.",
-    "Elsewhere at home.",
-    "Lagos State Governor, Babajide Sanwo-Olu, has invited Danish investors to explore business and investment opportunities in the state, highlighting its growing financial market and ongoing projects in infrastructure, technology, agriculture and manufacturing.",
-    "That's from TVC News.",
-    "Now, to the global economy.",
-    "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
-    "That's from Al Jazeera.",
-    "In simple terms: Interest rates are the price of borrowing money. Higher rates make loans dearer but savings more rewarding.",
-    "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-    "That's from CNBC.",
-    "And finally.",
-    "US inflation eased slightly in November due to lower petrol prices.",
-    "That's from BBC News.",
-    "In simple terms: Inflation is how fast prices are rising. When inflation is high, the same amount of naira buys less than before.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-11.mp3",
-    "seconds": 207.4,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-18T14:42:49+00:00"
+ "updatedAt": "2026-12-19T08:42:55+00:00"
 }
