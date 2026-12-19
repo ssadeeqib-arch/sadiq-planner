@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-19",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-19",
+   "publishAt": "2026-12-19T17:45:00+01:00",
+   "createdAt": "2026-12-19T14:41:01+00:00",
+   "items": [
+    {
+     "id": "b0f8153c11c4",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "28 days to elections: Candidates’ futures hang in court",
+     "summary": "With only 28 days to the Presidential and National Assembly elections, several political parties and candidates contesting various elective positions are still not certain of their participation in the polls due to lingering court cases.",
+     "explain": null,
+     "link": "https://dailytrust.com/28-days-to-elections-candidates-futures-hang-in-court/"
+    },
+    {
+     "id": "e7546871b2ad",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "‘Govs opposing Rainbow Coalition pretending to be working for Tinubu’",
+     "summary": "The national secretary of the Peoples Democratic Party (PDP) and national coordinator of the Rainbow Coalition in the South-East, Samuel Anyanwu, has said that any All Progressives Congress (APC) governor opposing the Wike-backed Rainbow Coalition is merely pretending to be working for President Bola Tinubu.",
+     "explain": null,
+     "link": "https://dailytrust.com/govs-opposing-rainbow-coalition-pretending-to-be-working-for-tinubu/"
+    },
+    {
+     "id": "57e818705917",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Bayelsa Govt Rejects PDP’s Request To Use Samson Siasia Stadium For Tinubu Campaign Flag-Off",
+     "summary": "The Bayelsa State Government has rejected a request by the Peoples Democratic Party (PDP) to use the Samson Siasia Stadium in Yenagoa for the official launch of the Bayelsa State chapter of the National Rainbow Coalition (NRC) campaign for President Bola Tinubu.",
+     "explain": null,
+     "link": "https://leadership.ng/bayelsa-govt-rejects-pdps-request-to-use-samson-siasia-stadium-for-tinubu-campaign-flag-off/"
+    },
+    {
+     "id": "8ddddc77f4d1",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Why Tinubu Skipped Kano Campaign, ADC Alleges",
+     "summary": "The African Democratic Congress (ADC) Presidential Campaign Council has dismissed the Presidency’s explanation for President Bola Tinubu’s failure to attend the All Progressives Congress (APC) campaign rally in Kano, describing the weather-related excuse as “laughable” and alleging that the President may have avoided the event because of growing public dissatisfaction with his administration.",
+     "explain": null,
+     "link": "https://leadership.ng/why-tinubu-skipped-kano-campaign-adc-alleges/"
+    },
+    {
+     "id": "3a83bb08ed4c",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Saraki Celebrates 64th Birthday With PDP Leaders, Kwara Governorship Candidate",
+     "summary": "Former Senate President, Bukola Saraki, on Saturday welcomed the Peoples Democratic Party (PDP) governorship candidate in Kwara State, Sulaiman Kawu, and other party leaders to a prayer session held in celebration of his 64th birthday.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/saraki-celebrates-64th-birthday-with-pdp-leaders-kwara-governorship-candidate/"
+    },
+    {
+     "id": "cba6e3cd28e6",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Tinubu, Atiku and Obi: Where 2027 presidential candidates stand on key issues",
+     "summary": "Nigeria’s 2027 presidential election is expected to be shaped by public debate over the economy, security, education, healthcare, electricity, job creation and governance.",
+     "explain": null,
+     "link": "https://blueprint.ng/tinubu-atiku-and-obi-where-2027-presidential-candidates-stand-on-key-issues/"
+    },
+    {
+     "id": "134ab6766200",
+     "section": "local",
+     "source": "Premium Times",
+     "title": "Appeal court upholds judgement barring Ondo governor from seeking second term",
+     "summary": "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit.",
+     "explain": null,
+     "link": "https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Saturday, the nineteenth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "28 days to elections: Candidates’ futures hang in court.",
+    "‘Govs opposing Rainbow Coalition pretending to be working for Tinubu’.",
+    "Bayelsa Govt Rejects PDP’s Request To Use Samson Siasia Stadium For Tinubu Campaign Flag-Off.",
+    "We begin with this.",
+    "With only 28 days to the Presidential and National Assembly elections, several political parties and candidates contesting various elective positions are still not certain of their participation in the polls due to lingering court cases.",
+    "That's from Daily Trust.",
+    "In other news.",
+    "The national secretary of the Peoples Democratic Party (PDP) and national coordinator of the Rainbow Coalition in the South-East, Samuel Anyanwu, has said that any All Progressives Congress (APC) governor opposing the Wike-backed Rainbow Coalition is merely pretending to be working for President Bola Tinubu.",
+    "That's from Daily Trust.",
+    "Also today.",
+    "The Bayelsa State Government has rejected a request by the Peoples Democratic Party (PDP) to use the Samson Siasia Stadium in Yenagoa for the official launch of the Bayelsa State chapter of the National Rainbow Coalition (NRC) campaign for President Bola Tinubu.",
+    "That's from Leadership.",
+    "Elsewhere.",
+    "The African Democratic Congress (ADC) Presidential Campaign Council has dismissed the Presidency’s explanation for President Bola Tinubu’s failure to attend the All Progressives Congress (APC) campaign rally in Kano, describing the weather-related excuse as “laughable” and alleging that the President may have avoided the event because of growing public dissatisfaction with his administration.",
+    "That's from Leadership.",
+    "Meanwhile.",
+    "Former Senate President, Bukola Saraki, on Saturday welcomed the Peoples Democratic Party (PDP) governorship candidate in Kwara State, Sulaiman Kawu, and other party leaders to a prayer session held in celebration of his 64th birthday.",
+    "That's from TVC News.",
+    "In another development.",
+    "Nigeria’s 2027 presidential election is expected to be shaped by public debate over the economy, security, education, healthcare, electricity, job creation and governance.",
+    "That's from Blueprint.",
+    "And finally.",
+    "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit.",
+    "That's from Premium Times.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-19.mp3",
+    "seconds": 168.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-19",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,115 +1799,7 @@
     "seconds": 154.2,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-11",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-11",
-   "publishAt": "2026-12-11T17:45:00+01:00",
-   "createdAt": "2026-12-11T14:41:08+00:00",
-   "items": [
-    {
-     "id": "9cee7fcaaca9",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "2027: ADC asks court to disqualify 7 APC governors, 6 deputies from seeking reelection",
-     "summary": "The African Democratic Congress (ADC) has asked the Federal High Court in Abuja to remove the names of seven All Progressives Congress (APC) governors and six deputy governors from the records of the Independent National Electoral Commission (INEC) for the 2027 general elections.",
-     "explain": "INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-     "link": "https://dailytrust.com/2027-adc-asks-court-to-disqualify-7-apc-governors-6-deputies-from-seeking-reelection/"
-    },
-    {
-     "id": "959aa660f7cc",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Tinubu Deploys Homeland Security Adviser To Plateau After Recent Attacks",
-     "summary": "President Bola Tinubu has deployed his Special Adviser on Homeland Security, Major General Adeyinka Famadewa (rtd), to Plateau State following renewed attacks that left several people dead and residents displaced.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/tinubu-deploys-homeland-security-adviser-to-plateau-after-recent-attacks/"
-    },
-    {
-     "id": "bc12d562e7bd",
-     "section": "local",
-     "source": "Punch",
-     "title": "2027: Law students seek partnership with INEC, security agencies",
-     "summary": "LAWSAN president Abdulrahman Etudaye urges INEC and security agencies to engage law students in promoting peaceful 2027 elections and curbing electoral vio Read More: https://punchng.com/2027-law-students-seek-partnership-with-inec-security-agencies/",
-     "explain": null,
-     "link": "https://punchng.com/2027-law-students-seek-partnership-with-inec-security-agencies/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-     "id": "92435d7453a1",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Tinubu deploying police, court to hound opposition — SDP",
-     "summary": "​The Social Democratic Party (SDP) has accused President Bola Ahmed Tinubu’s administration of weaponising state institutions, specifically the police and the judiciary, to intimidate political opponents and stifle opposition. ​Speaking during a media briefing at the party’s national secretariat in Abuja, the SDP National Chairman, Professor Sadiq Abubakar Gombe, alleged that the federal government was …",
-     "explain": null,
-     "link": "https://dailytrust.com/tinubu-deploying-police-court-to-hound-opposition-sdp/"
-    },
-    {
-     "id": "04423411b9f8",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Court strikes out Nnamdi Kanu’s N1 billion suit against lawyer",
-     "summary": "The Abia State High Court sitting in Umuahia has struck out a N1 billion defamation suit filed by the detained leader of the Indigenous People …",
-     "explain": null,
-     "link": "https://blueprint.ng/court-strikes-out-nnamdi-kanus-n1-billion-suit-against-lawyer/"
-    },
-    {
-     "id": "74b88ccd8609",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "Makinde, Sunday Igboho clash as Oyo governor demands dismantling of Iru Ekun security outfit",
-     "summary": "The Oyo governor described the outfit as a militia and urged the federal government and police to rein in its activities, but Sunday Igboho insisted on the legitimacy of the group and dared the governor to take any action against it.",
-     "explain": null,
-     "link": "https://www.premiumtimesng.com/regional/ssouth-west/931704-makinde-sunday-igboho-clash-as-oyo-governor-demands-dismantling-of-iru-ekun-security-outfit.html"
-    },
-    {
-     "id": "43f26e052274",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "13 parties to unveil consensus presidential candidate Jan 4",
-     "summary": "Coalition of Political Party Leaders, comprising 13 political parties, has fixed January 4, 2027, to unveil its presidential candidate for the 2027 election",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/13-parties-to-unveil-consensus-presidential-candidate-jan-4/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Friday, the eleventh of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027: ADC asks court to disqualify 7 APC governors, 6 deputies from seeking reelection.",
-    "Tinubu Deploys Homeland Security Adviser To Plateau After Recent Attacks.",
-    "2027: Law students seek partnership with INEC, security agencies.",
-    "We begin with this.",
-    "The African Democratic Congress (ADC) has asked the Federal High Court in Abuja to remove the names of seven All Progressives Congress (APC) governors and six deputy governors from the records of the Independent National Electoral Commission (INEC) for the 2027 general elections.",
-    "That's from Daily Trust.",
-    "In simple terms: INEC is the Independent National Electoral Commission, the body that organises elections in Nigeria.",
-    "In other news.",
-    "President Bola Tinubu has deployed his Special Adviser on Homeland Security, Major General Adeyinka Famadewa (rtd), to Plateau State following renewed attacks that left several people dead and residents displaced.",
-    "That's from TVC News.",
-    "Also today.",
-    "LAWSAN president Abdulrahman Etudaye urges INEC and security agencies to engage law students in promoting peaceful 2027 elections and curbing electoral vio Read More: https://punchng.com/2027-law-students-seek-partnership-with-inec-security-agencies/.",
-    "That's from Punch.",
-    "Elsewhere.",
-    "​The Social Democratic Party (SDP) has accused President Bola Ahmed Tinubu’s administration of weaponising state institutions, specifically the police and the judiciary, to intimidate political opponents and stifle opposition. ​Speaking during a media briefing at the party’s national secretariat in Abuja, the SDP National Chairman, Professor Sadiq Abubakar Gombe, alleged that the federal government was ….",
-    "That's from Daily Trust.",
-    "Meanwhile.",
-    "The Abia State High Court sitting in Umuahia has struck out a N1 billion defamation suit filed by the detained leader of the Indigenous People ….",
-    "That's from Blueprint.",
-    "In another development.",
-    "The Oyo governor described the outfit as a militia and urged the federal government and police to rein in its activities, but Sunday Igboho insisted on the legitimacy of the group and dared the governor to take any action against it.",
-    "That's from Premium Times.",
-    "And finally.",
-    "Coalition of Political Party Leaders, comprising 13 political parties, has fixed January 4, 2027, to unveil its presidential candidate for the 2027 election.",
-    "That's from Vanguard.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-11.mp3",
-    "seconds": 183.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-19T08:42:55+00:00"
+ "updatedAt": "2026-12-19T14:42:07+00:00"
 }
