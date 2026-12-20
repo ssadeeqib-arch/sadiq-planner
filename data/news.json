@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-20",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-20",
+   "publishAt": "2026-12-20T10:30:00+01:00",
+   "createdAt": "2026-12-20T08:39:47+00:00",
+   "items": [
+    {
+     "id": "3fc5918aa741",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Nigeria’s crude oil export earnings hit $27.93 billion in 9M 2026",
+     "summary": "Nigeria generated $27.93 billion from crude oil exports in the first nine months of 2026, representing approximately 88.55% of the $31.54 billion earned throughout 2025.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/19/nigerias-crude-oil-export-earnings-hit-27-93-billion-in-9m-2026/"
+    },
+    {
+     "id": "e8369ca10b0c",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "NNPC, NMDPRA partner to establish strategic petroleum reserves",
+     "summary": "The Nigerian National Petroleum Company (NNPC) Limited and the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) have signed a Memorandum of Understanding (MoU) to …",
+     "explain": null,
+     "link": "https://blueprint.ng/nnpc-nmdpra-partner-to-establish-strategic-petroleum-reserves/"
+    },
+    {
+     "id": "c715ef817df1",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Newcastle Beat Brentford To Extend Impressive EPL Run",
+     "summary": "Newcastle moved up to sixth place in the Premier League, level on points with fifth-placed Brentford, who lost for the first time in six matches.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/19/newcastle-beat-brentford-to-extend-impressive-epl-run/"
+    },
+    {
+     "id": "39d70bdc6d99",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Transactions on NGX down 46.9% week-on-week",
+     "summary": "Investors traded 1.897 billion shares worth N131.052 billion in 187,637 deals on the floor of the Nigerian Exchange Ltd. (NGX) this week..",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/transactions-on-ngx-down-46-9-week-on-week/"
+    },
+    {
+     "id": "b72ebb7b9e94",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Bayero University Kano: TETFund commissions N10 billion Northwest research laboratory",
+     "summary": "The Tertiary Education Trust Fund (TETFund) has commissioned a N10bn multipurpose regional research laboratory at Bayero University, Kano (BUK), as part of efforts to strengthen …",
+     "explain": null,
+     "link": "https://blueprint.ng/bayero-university-kano-tetfund-commissions-n10-billion-northwest-research-laboratory/"
+    },
+    {
+     "id": "613dcb4dbab1",
+     "section": "world",
+     "source": "Reuters",
+     "title": "DelphX Capital Markets Inc (DELX.V) | Stock Price & Latest News",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNVgybE43NGczWU9tYjdhYV9CTTdET1ZtWFhJMkpGbEJLRkZ6WjVtSlJQTUxoNG1WcU5oNnlFUEN5eXhHVUljeFRaNmZDSUZTRHJEelJReDBiUVdmcXBTaVNrQ2xQOEFNMW92bzZn?oc=5"
+    },
+    {
+     "id": "c93ace895523",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Why has Nigeria’s national power grid crashed again?",
+     "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
+    },
+    {
+     "id": "ce257c7cc9d3",
+     "section": "world",
+     "source": "BBC News",
+     "title": "The food banks relieving Christmas anxiety",
+     "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Sunday, the twentieth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Nigeria’s crude oil export earnings hit $27.93 billion in 9M 2026.",
+    "NNPC, NMDPRA partner to establish strategic petroleum reserves.",
+    "Newcastle Beat Brentford To Extend Impressive EPL Run.",
+    "We begin at home.",
+    "Nigeria generated $27.93 billion from crude oil exports in the first nine months of 2026, representing approximately 88.55% of the $31.54 billion earned throughout 2025.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "The Nigerian National Petroleum Company (NNPC) Limited and the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) have signed a Memorandum of Understanding (MoU) to ….",
+    "That's from Blueprint.",
+    "Still in Nigeria.",
+    "Newcastle moved up to sixth place in the Premier League, level on points with fifth-placed Brentford, who lost for the first time in six matches.",
+    "That's from Channels TV.",
+    "In other business news.",
+    "Investors traded 1.897 billion shares worth N131.052 billion in 187,637 deals on the floor of the Nigerian Exchange Ltd. (NGX) this week..",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "The Tertiary Education Trust Fund (TETFund) has commissioned a N10bn multipurpose regional research laboratory at Bayero University, Kano (BUK), as part of efforts to strengthen ….",
+    "That's from Blueprint.",
+    "Now, to the global economy.",
+    "DelphX Capital Markets Inc (DELX.V) | Stock Price & Latest News.",
+    "That's from Reuters.",
+    "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-20.mp3",
+    "seconds": 143.7,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-19",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 146.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-12",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-12",
-   "publishAt": "2026-12-12T10:30:00+01:00",
-   "createdAt": "2026-12-12T08:41:02+00:00",
-   "items": [
-    {
-     "id": "58d7d2e7d501",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Nigerian banking stocks lose N5.53 trillion, but brokers remain bullish",
-     "summary": "Nigerian banking stocks have lost N5.53 trillion in market value since September 2026, despite several lenders reporting strong earnings, while stockbrokers are still maintaining a bullish outlook on the sector.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/11/nigerian-banking-stocks-lose-n5-53-trillion-but-brokers-remain-bullish/"
-    },
-    {
-     "id": "da27b32c530d",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Egypt raises petrol, diesel prices in second 2026 hike",
-     "summary": "Egypt has increased the prices of petrol and diesel by between nine and 10 per cent, marking its second fuel price adjustment in 2026 as …",
-     "explain": null,
-     "link": "https://blueprint.ng/egypt-raises-petrol-diesel-prices-in-second-2026-hike/"
-    },
-    {
-     "id": "03c1eedaa61d",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Tax breaks/Highway Extortion: CPPE warns against sabotage",
-     "summary": "ABUJA — THE Centre for the Promotion of Private Enterprise (CPPE) has warned that Federal Government’s latest tax concessions and crackdown on illegal highway collections could provide significant relief to struggling businesses and millions of Nigerians, but failure to enforce the measures or pass the benefits to consumers could undermine their impact.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/tax-breaks-highway-extortion-cppe-warns-against-sabotage/"
-    },
-    {
-     "id": "9e645a9a735a",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Federal Govt Targets Gas Delivery From AKK Pipeline Before Year-end, Eyes $30bn Investments",
-     "summary": "The federal government has said initial gas delivery through the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline will begin before the end of 2026, as it seeks about $30 billion in fresh investments to expand Nigeria’s gas sector.",
-     "explain": null,
-     "link": "https://leadership.ng/federal-govt-targets-gas-delivery-from-akk-pipeline-before-year-end-eyes-30bn-investments/"
-    },
-    {
-     "id": "56b0b26586c3",
-     "section": "local",
-     "source": "Reuters",
-     "title": "Ukraine cannot issue new debt without risking IMF sustainability rules, sources say",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1NqdVVmQ3pSY3dfVF9OWEx4clJybHJaNkNPeXc5VGdXdTZLWXk5UHA1LUQ4cU9KeHdseF9lYW5JX0RYM0QxcGFmZWZENFdIaHpFRDlwbnpoTFNqSE1nZlVhMUwxMXhjcUkxVjFiQ1hZTlhNeXcyLVRqbHRhZ2VkTXQxUjBka2pCRFFrNkJ1cExqS2JFbGM3ay1COUUwM095MDJrSHRRYTdXZFJURWd1enJiTm1YLVBlaHFwUg?oc=5"
-    },
-    {
-     "id": "81bc0723e7e4",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-     "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
-    },
-    {
-     "id": "df5d400d4962",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Fed's Cook says central bank has more rate hikes ahead of it",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5"
-    },
-    {
-     "id": "51211daafa3d",
-     "section": "world",
-     "source": "BBC News",
-     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-     "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Saturday, the twelfth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Nigerian banking stocks lose N5.53 trillion, but brokers remain bullish.",
-    "Egypt raises petrol, diesel prices in second 2026 hike.",
-    "Tax breaks/Highway Extortion: CPPE warns against sabotage.",
-    "We begin at home.",
-    "Nigerian banking stocks have lost N5.53 trillion in market value since September 2026, despite several lenders reporting strong earnings, while stockbrokers are still maintaining a bullish outlook on the sector.",
-    "That's from Nairametrics.",
-    "Also at home.",
-    "Egypt has increased the prices of petrol and diesel by between nine and 10 per cent, marking its second fuel price adjustment in 2026 as ….",
-    "That's from Blueprint.",
-    "Still in Nigeria.",
-    "ABUJA — THE Centre for the Promotion of Private Enterprise (CPPE) has warned that Federal Government’s latest tax concessions and crackdown on illegal highway collections could provide significant relief to struggling businesses and millions of Nigerians, but failure to enforce the measures or pass the benefits to consumers could undermine their impact.",
-    "That's from Vanguard.",
-    "In other business news.",
-    "The federal government has said initial gas delivery through the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline will begin before the end of 2026, as it seeks about $30 billion in fresh investments to expand Nigeria’s gas sector.",
-    "That's from Leadership.",
-    "Elsewhere at home.",
-    "Ukraine cannot issue new debt without risking IMF sustainability rules, sources say.",
-    "That's from Reuters.",
-    "Now, to the global economy.",
-    "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
-    "That's from CNBC.",
-    "Fed's Cook says central bank has more rate hikes ahead of it.",
-    "That's from Reuters.",
-    "And finally.",
-    "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-    "That's from BBC News.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-12.mp3",
-    "seconds": 154.2,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-19T14:42:07+00:00"
+ "updatedAt": "2026-12-20T08:41:22+00:00"
 }
