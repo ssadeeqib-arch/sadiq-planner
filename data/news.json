@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-20",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-20",
+   "publishAt": "2026-12-20T17:45:00+01:00",
+   "createdAt": "2026-12-20T14:40:59+00:00",
+   "items": [
+    {
+     "id": "a57ae6eb30d7",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "INEC: Ugochinyere hails referral of 54 officials to Police, says move ‘ll strengthen electoral integrity",
+     "summary": "The member representing Ideato North and South Federal Constituency in the House of Representatives, Hon.",
+     "explain": null,
+     "link": "https://blueprint.ng/inec-ugochinyere-hails-referral-of-54-officials-to-police-says-move-ll-strengthen-electoral-integrity/"
+    },
+    {
+     "id": "5508c4b855dd",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Accord party to formally endorse Tinubu today",
+     "summary": "The Accord Party is set to formally endorse President Bola Ahmed Tinubu and Vice President Kashim Shettima as the presidential and vice-presidential candidates of the …",
+     "explain": null,
+     "link": "https://blueprint.ng/accord-party-to-formally-endorse-tinubu-today/"
+    },
+    {
+     "id": "2d3be1478246",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "2027: Edo PDP Declares Support For Tinubu, Inaugurates Rainbow Coalition",
+     "summary": "Ahead of the 2027 general elections, the Edo State chapter of the Peoples Democratic Party (PDP) has inaugurated the steering committee of the Edo State Rainbow Coalition and urged members to support the re-election of President Bola Tinubu.",
+     "explain": null,
+     "link": "https://dailytrust.com/2027-edo-pdp-declares-support-for-tinubu-inaugurates-rainbow-coalition/"
+    },
+    {
+     "id": "02de645345d4",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "2027 Presidential Election: Four manifestos, four visions, one battle to rescue Nigeria",
+     "summary": "As January 16, 2027 presidential election looms, Tinubu (APC), Atiku (ADC), Peter Obi (NDC) and Makinde (APM) are offering Nigerians prescriptions",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/2027-presidential-election-four-manifestos-four-visions-one-battle-to-rescue-nigeria/"
+    },
+    {
+     "id": "216eec88c414",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "ADC kicks over police advice to postpone Kaduna rally because of Remi Tinubu",
+     "summary": "The African Democratic Congress (ADC) Presidential Campaign Council has faulted the Kaduna State Police Command for advising the party to postpone its political activities scheduled for Monday, December 21, 2026, to accommodate an engagement by Nigeria’s First Lady, Oluremi Tinubu.",
+     "explain": null,
+     "link": "https://dailytrust.com/adc-kicks-over-police-advice-to-postpone-kaduna-rally-because-of-remi-tinubu/"
+    },
+    {
+     "id": "9fa4fd9a53b5",
+     "section": "local",
+     "source": "Punch",
+     "title": "2027: APC woos labour unions, seeks support for Tinubu’s re-election",
+     "summary": "The APC Presidential Campaign Council will hold a town hall with NLC, TUC and other unions in Abuja to seek support for Tinubu’s 2027 re-election bid.",
+     "explain": null,
+     "link": "https://punchng.com/2027-apc-woos-labour-unions-seeks-support-for-tinubus-re-election/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+     "id": "578405aae3d2",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu’s G20 Trip Signals Shift From Aid-Seeking To Economic Partnership – Presidency",
+     "summary": "The Presidency says President Bola Tinubu’s participation in the 21st G20 Leaders’ Summit in Miami, United States, marked a significant shift in Nigeria’s foreign policy approach, with the country positioning itself as an economic partner rather than an aid seeker.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubus-g20-trip-signals-shift-from-aid-seeking-to-economic-partnership-presidency/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Sunday, the twentieth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "INEC: Ugochinyere hails referral of 54 officials to Police, says move ‘ll strengthen electoral integrity.",
+    "Accord party to formally endorse Tinubu today.",
+    "2027: Edo PDP Declares Support For Tinubu, Inaugurates Rainbow Coalition.",
+    "We begin with this.",
+    "The member representing Ideato North and South Federal Constituency in the House of Representatives, Hon.",
+    "That's from Blueprint.",
+    "In other news.",
+    "The Accord Party is set to formally endorse President Bola Ahmed Tinubu and Vice President Kashim Shettima as the presidential and vice-presidential candidates of the ….",
+    "That's from Blueprint.",
+    "Also today.",
+    "Ahead of the 2027 general elections, the Edo State chapter of the Peoples Democratic Party (PDP) has inaugurated the steering committee of the Edo State Rainbow Coalition and urged members to support the re-election of President Bola Tinubu.",
+    "That's from Daily Trust.",
+    "Elsewhere.",
+    "As January 16, 2027 presidential election looms, Tinubu (APC), Atiku (ADC), Peter Obi (NDC) and Makinde (APM) are offering Nigerians prescriptions.",
+    "That's from Vanguard.",
+    "Meanwhile.",
+    "The African Democratic Congress (ADC) Presidential Campaign Council has faulted the Kaduna State Police Command for advising the party to postpone its political activities scheduled for Monday, December 21, 2026, to accommodate an engagement by Nigeria’s First Lady, Oluremi Tinubu.",
+    "That's from Daily Trust.",
+    "In another development.",
+    "The APC Presidential Campaign Council will hold a town hall with NLC, TUC and other unions in Abuja to seek support for Tinubu’s 2027 re-election bid.",
+    "That's from Punch.",
+    "And finally.",
+    "The Presidency says President Bola Tinubu’s participation in the 21st G20 Leaders’ Summit in Miami, United States, marked a significant shift in Nigeria’s foreign policy approach, with the country positioning itself as an economic partner rather than an aid seeker.",
+    "That's from TVC News.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-20.mp3",
+    "seconds": 151.3,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-20",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 173.6,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-12",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-12",
-   "publishAt": "2026-12-12T17:45:00+01:00",
-   "createdAt": "2026-12-12T14:41:09+00:00",
-   "items": [
-    {
-     "id": "1f9f063e4cfe",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "2027: Hot spots in race for Senate",
-     "summary": "Elections into the Red Chamber of the National Assembly will be conducted on January 16, 2027, the same day with the presidential and House of Representatives elections.",
-     "explain": null,
-     "link": "https://dailytrust.com/2027-hot-spots-in-race-for-senate/"
-    },
-    {
-     "id": "1885361296ab",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: We Uploaded 75% Of Our Agents On INEC’s Portal – Labour Party",
-     "summary": "The Labour Party (LP), said it has hit 75 per cent in the upload of its polling unit agents to the Independent National Electoral Commission (INEC) portal ahead of the 2027 general elections.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-we-uploaded-75-of-our-agents-on-inecs-portal-labour-party/"
-    },
-    {
-     "id": "9eda33bfd217",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Miami Ad Truck: APC accuses Atiku of ‘attacking Nigeria’; ‘Tinubu is not Nigeria,’ ADC fires back",
-     "summary": "“Atiku’s vile smear campaign doesn’t just target President Tinubu. It targets and scandalises every single Nigerian\"",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/miami-ad-truck-apc-accuses-atiku-of-attacking-nigeria-adc-fires-back-says-tinubu-is-not-nigeria/"
-    },
-    {
-     "id": "ab499bad7524",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "APC accuses Atiku of attacking Nigeria’s image over anti-Tinubu campaign in US",
-     "summary": "APC says Atiku is undermining Nigeria’s international reputation through an advertising campaign targeting President Bola Tinubu around the venue of the forthcoming G20 summit in Miami.",
-     "explain": null,
-     "link": "https://www.premiumtimesng.com/news/top-news/931892-apc-accuses-atiku-of-attacking-nigerias-image-over-anti-tinubu-campaign-in-us.html"
-    },
-    {
-     "id": "69c4c7e29391",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Kwara Has No Reason Not To Vote APC, Shettima Tells Voters",
-     "summary": "Vice President Kashim Shettima has declared that Kwara State has no reason not to vote for the All Progressives Congress (APC) in the 2027 general elections, citing the benefits the state has received under President Bola Tinubu’s administration.",
-     "explain": null,
-     "link": "https://leadership.ng/kwara-has-no-reason-not-to-vote-apc-shettima-tells-voters/"
-    },
-    {
-     "id": "379c17d2af64",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Atiku, Amaechi’ll win 2027 election overwhelmingly, Rivers monarch predicts",
-     "summary": "… Presents ADC presidential candidate with symbolic staff of office, eagle feather A traditional ruler in Rivers State, His Royal Majesty Eze Victor Nnanna, Worluchem …",
-     "explain": null,
-     "link": "https://blueprint.ng/atiku-amaechill-win-2027-election-overwhelmingly-rivers-monarch-predicts/"
-    },
-    {
-     "id": "9991cba4bf57",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Plateau APC resumes campaign after security concerns",
-     "summary": "The All Progressives Congress (APC) in Plateau State has announced plans to resume its governorship campaign through town hall meetings across the state's 17 local government areas ahead of the 2027 general elections.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/plateau-apc-resumes-campaign-after-security-concerns/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Saturday, the twelfth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027: Hot spots in race for Senate.",
-    "2027: We Uploaded 75% Of Our Agents On INEC’s Portal – Labour Party.",
-    "Miami Ad Truck: APC accuses Atiku of ‘attacking Nigeria’; ‘Tinubu is not Nigeria,’ ADC fires back.",
-    "We begin with this.",
-    "Elections into the Red Chamber of the National Assembly will be conducted on January 16, 2027, the same day with the presidential and House of Representatives elections.",
-    "That's from Daily Trust.",
-    "In other news.",
-    "The Labour Party (LP), said it has hit 75 per cent in the upload of its polling unit agents to the Independent National Electoral Commission (INEC) portal ahead of the 2027 general elections.",
-    "That's from Leadership.",
-    "Also today.",
-    "“Atiku’s vile smear campaign doesn’t just target President Tinubu. It targets and scandalises every single Nigerian\".",
-    "That's from Vanguard.",
-    "Elsewhere.",
-    "APC says Atiku is undermining Nigeria’s international reputation through an advertising campaign targeting President Bola Tinubu around the venue of the forthcoming G20 summit in Miami.",
-    "That's from Premium Times.",
-    "Meanwhile.",
-    "Vice President Kashim Shettima has declared that Kwara State has no reason not to vote for the All Progressives Congress (APC) in the 2027 general elections, citing the benefits the state has received under President Bola Tinubu’s administration.",
-    "That's from Leadership.",
-    "In another development.",
-    "… Presents ADC presidential candidate with symbolic staff of office, eagle feather A traditional ruler in Rivers State, His Royal Majesty Eze Victor Nnanna, Worluchem ….",
-    "That's from Blueprint.",
-    "And finally.",
-    "The All Progressives Congress (APC) in Plateau State has announced plans to resume its governorship campaign through town hall meetings across the state's 17 local government areas ahead of the 2027 general elections.",
-    "That's from Vanguard.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-12.mp3",
-    "seconds": 146.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-20T08:41:22+00:00"
+ "updatedAt": "2026-12-20T14:42:40+00:00"
 }
