@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-21",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-21",
+   "publishAt": "2026-12-21T10:30:00+01:00",
+   "createdAt": "2026-12-21T08:40:09+00:00",
+   "items": [
+    {
+     "id": "c124e1961f98",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "IMF urges stronger customs oversight of oil, gas and mining sectors to curb revenue losses",
+     "summary": "The International Monetary Fund (IMF) has urged resource-rich developing countries to strengthen customs oversight of their extractive industries, warning that weak controls over imports, exports and tax exemptions could expose governments to significant revenue losses.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/21/imf-urges-stronger-customs-oversight-of-oil-gas-and-mining-sectors-to-curb-revenue-losses/"
+    },
+    {
+     "id": "62978ab7a00c",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 21, 2026",
+     "summary": "The Nigerian naira opened the week trading at ₦1,399 per US dollar in the official Nigerian Foreign Exchange Market (NFEM), carrying over its closing position from Friday, December 18, 2026, according to data from the Central Bank of Nigeria (CBN).",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-21-2026/"
+    },
+    {
+     "id": "7f2a298aec04",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Amid Unclear Ownership, Refining Record, Oil Workers, Marketers, Refiners Back NNPC-Sanjiang Deal",
+     "summary": "Oil workers, petroleum marketers and refiners have backed the proposed deal proposed partnership between the Nigerian National Petroleum Company (NNPC) Limited and the Sanjiang–New Future Consortium to revive the Warri and Port Harcourt Refineries, under which a Chinese-led consortium would take 51 per cent of both assets.",
+     "explain": null,
+     "link": "https://leadership.ng/refiners-back-nnpc-sanjiang-deal/"
+    },
+    {
+     "id": "e2c1ff076e02",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "NMDPRA launches $30bn investment for gas distribution",
+     "summary": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled a comprehensive last-mile agenda to take gas beyond trunk pipelines and export terminals into homes, factories, vehicles, universities and power plants across the country, while opening a $30 billion investment frontier to private capital by 2030.",
+     "explain": null,
+     "link": "https://dailytrust.com/nmdpra-launches-30bn-investment-for-gas-distribution/"
+    },
+    {
+     "id": "933662142eac",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Yuletide: Investors cash out as stock market sheds N684bn",
+     "summary": "Nigerian Exchange, NGX market capitalisation declined by N684bn to close last week at N219.394trn from N220.078 trillion the previous week",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/yuletide-investors-cash-out-as-stock-market-sheds-n684bn/"
+    },
+    {
+     "id": "145a528349c3",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Gold holds steady as markets await inflation data for Fed rate clues",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+    },
+    {
+     "id": "b83302299fa5",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Investors are betting on a bond bounce in 2027. Here's why",
+     "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
+    },
+    {
+     "id": "af28424ac4a6",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "US Senate passes chip export controls amid Nvidia scandal",
+     "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Monday, the twenty-first of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "IMF urges stronger customs oversight of oil, gas and mining sectors to curb revenue losses.",
+    "Dollar to Naira exchange rate today, December 21, 2026.",
+    "Amid Unclear Ownership, Refining Record, Oil Workers, Marketers, Refiners Back NNPC-Sanjiang Deal.",
+    "We begin at home.",
+    "The International Monetary Fund (IMF) has urged resource-rich developing countries to strengthen customs oversight of their extractive industries, warning that weak controls over imports, exports and tax exemptions could expose governments to significant revenue losses.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "The Nigerian naira opened the week trading at ₦1,399 per US dollar in the official Nigerian Foreign Exchange Market (NFEM), carrying over its closing position from Friday, December 18, 2026, according to data from the Central Bank of Nigeria (CBN).",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "Oil workers, petroleum marketers and refiners have backed the proposed deal proposed partnership between the Nigerian National Petroleum Company (NNPC) Limited and the Sanjiang–New Future Consortium to revive the Warri and Port Harcourt Refineries, under which a Chinese-led consortium would take 51 per cent of both assets.",
+    "That's from Leadership.",
+    "In other business news.",
+    "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled a comprehensive last-mile agenda to take gas beyond trunk pipelines and export terminals into homes, factories, vehicles, universities and power plants across the country, while opening a $30 billion investment frontier to private capital by 2030.",
+    "That's from Daily Trust.",
+    "Elsewhere at home.",
+    "Nigerian Exchange, NGX market capitalisation declined by N684bn to close last week at N219.394trn from N220.078 trillion the previous week.",
+    "That's from Vanguard.",
+    "Now, to the global economy.",
+    "Gold holds steady as markets await inflation data for Fed rate clues.",
+    "That's from Reuters.",
+    "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+    "That's from CNBC.",
+    "And finally.",
+    "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+    "That's from Al Jazeera.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-21.mp3",
+    "seconds": 184.1,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-20",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 189.2,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-13",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-13",
-   "publishAt": "2026-12-13T10:30:00+01:00",
-   "createdAt": "2026-12-13T08:40:54+00:00",
-   "items": [
-    {
-     "id": "a13a00a5a532",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Fidelity Bank reports pre-tax profit of N266.01 billion in 9M 2026 amid rising funding costs",
-     "summary": "Fidelity Bank Plc reported a group pre-tax profit of N266.01 billion for the nine months ended September 30, 2026, down 0.82% from N268.20 billion in the corresponding period of 2025.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/12/fidelity-bank-reports-pre-tax-profit-of-n266-01-billion-in-9m-2026-amid-rising-funding-costs/"
-    },
-    {
-     "id": "1ea765b81ade",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Belgium PM De Wever Resigns Over Budget Deadlock",
-     "summary": "Belgian Prime Minister Bart De Wever has resigned after months of unsuccessful negotiations among members of his five-party coalition government over a proposed national budget and austerity measures.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/belgium-pm-de-wever-resigns-over-budget-deadlock/"
-    },
-    {
-     "id": "645a3b41db9b",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027: We’ll work with pastoralists, stakeholders in livestock sector to return Tinubu – Minister",
-     "summary": "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-well-work-with-pastoralists-stakeholders-in-livestock-sector-to-return-tinubu-minister/"
-    },
-    {
-     "id": "9f440cd74881",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Stock market records N13.84trn weekly loss",
-     "summary": "The market capitalisation, which opened the week at N233.921 trillion, declined by N13.843 trillion or 5.92 per cent to close at N220.078 trillion.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/stock-market-records-n13-84trn-weekly-loss/"
-    },
-    {
-     "id": "3223302fd6c4",
-     "section": "local",
-     "source": "BusinessDay",
-     "title": "Heirs Insurance Group advances financial inclusion for 100 women traders in Nigeria through sustainability initiative",
-     "summary": "“I did not know anything about insurance before today, but now I want to insure my children, my shop and read more Heirs Insurance Group advances financial inclusion for 100 women traders in Nigeria through sustainability initiative",
-     "explain": null,
-     "link": "https://businessday.ng/life/article/heirs-insurance-group-advances-financial-inclusion-for-100-women-traders-in-nigeria-through-sustainability-initiative/"
-    },
-    {
-     "id": "041909445fc5",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Galp warns Portugal's windfall tax gives Spanish refiners an edge",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlRVbDJzY1YtN21uZFlzWkVCUjRVRWFTSG1rVXV2dmVqR3p2V2hPM1RKc3I4eFZieXJlSzNmSjdYdmo0NkE2OXRwei1mc0hVbGdtdHpWT3g4NENnWXpNRFN6SmxjQ1l4bnl3TkFrdFV0alNvZDFFUkI0SFYtaDhSaTlUbDA2SUFkT3Z6eHlJQlNaNlVhZjJLc2JUNUFFSHBfb0RoLWtfVVpKZGhpeGdyT0EwV3cxVGM?oc=5"
-    },
-    {
-     "id": "5a7263c0ba2a",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
-     "summary": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
-     "explain": null,
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss"
-    },
-    {
-     "id": "7352ed17aa28",
-     "section": "world",
-     "source": "CNBC",
-     "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-     "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Sunday, the thirteenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Fidelity Bank reports pre-tax profit of N266.01 billion in 9M 2026 amid rising funding costs.",
-    "Belgium PM De Wever Resigns Over Budget Deadlock.",
-    "2027: We’ll work with pastoralists, stakeholders in livestock sector to return Tinubu – Minister.",
-    "We begin at home.",
-    "Fidelity Bank Plc reported a group pre-tax profit of N266.01 billion for the nine months ended September 30, 2026, down 0.82% from N268.20 billion in the corresponding period of 2025.",
-    "That's from Nairametrics.",
-    "Also at home.",
-    "Belgian Prime Minister Bart De Wever has resigned after months of unsuccessful negotiations among members of his five-party coalition government over a proposed national budget and austerity measures.",
-    "That's from TVC News.",
-    "Still in Nigeria.",
-    "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
-    "That's from Blueprint.",
-    "In other business news.",
-    "The market capitalisation, which opened the week at N233.921 trillion, declined by N13.843 trillion or 5.92 per cent to close at N220.078 trillion.",
-    "That's from Vanguard.",
-    "Elsewhere at home.",
-    "“I did not know anything about insurance before today, but now I want to insure my children, my shop and read more Heirs Insurance Group advances financial inclusion for 100 women traders in Nigeria through sustainability initiative.",
-    "That's from BusinessDay.",
-    "Now, to the global economy.",
-    "Galp warns Portugal's windfall tax gives Spanish refiners an edge.",
-    "That's from Reuters.",
-    "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank.",
-    "That's from Al Jazeera.",
-    "And finally.",
-    "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
-    "That's from CNBC.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-13.mp3",
-    "seconds": 173.6,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-20T14:42:40+00:00"
+ "updatedAt": "2026-12-21T08:42:00+00:00"
 }
