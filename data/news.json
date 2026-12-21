@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-21",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-21",
+   "publishAt": "2026-12-21T17:45:00+01:00",
+   "createdAt": "2026-12-21T14:41:11+00:00",
+   "items": [
+    {
+     "id": "9af937ec9a93",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "54 INEC staff: Youth leaders commend Amupitan, demand prosecution of culpable officials",
+     "summary": "The Nigeria Youth Leaders Council has commended the Chairman of the Independent National Electoral Commission (INEC), Prof.",
+     "explain": null,
+     "link": "https://blueprint.ng/54-inec-staff-youth-leaders-commend-amupitan-demand-prosecution-of-culpable-officials/"
+    },
+    {
+     "id": "ab3f0453667f",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Breaking: Opposition Coalition postpones Kano unity rally over security concerns",
+     "summary": "The Coalition for Democracy has announced the postponement of its Kano Unity Rally earlier scheduled for Tuesday, December 22, 2026, citing security concerns and the …",
+     "explain": null,
+     "link": "https://blueprint.ng/breaking-opposition-coalition-postpones-kano-unity-rally-over-security-concern/"
+    },
+    {
+     "id": "d37cd05e617b",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "2027: Why we endorsed Tinubu – Adeleke, Accord",
+     "summary": "Osun State Governor, Senator Ademola Adeleke and his party, Accord have formally endorsed the re-election of President Bola Tinubu in 2027, saying the manifestos of the party and the All Progressives Congress APC are similar and that the South deserves a second term.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/2027-why-we-endorsed-tinubu-adeleke-accord/"
+    },
+    {
+     "id": "9c4aa049ffa6",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Ex-Kogi Governorship Aspirant Ugonoh Declares Support For APC Ahead Of 2027 Elections",
+     "summary": "A former Kogi State governorship aspirant and U.S.-based businessman, Saidu Ugonoh, has declared support for the All Progressives Congress (APC) ahead of the 2027 general elections, pledging allegiance to the party’s candidates across all levels of government.",
+     "explain": null,
+     "link": "https://leadership.ng/ex-kogi-governorship-aspirant-ugonoh-declares-support-for-apc-ahead-of-2027-elections/"
+    },
+    {
+     "id": "4401fb9b63de",
+     "section": "local",
+     "source": "TVC News",
+     "title": "APC Chieftain Omole Calls On Peter Obi To Quit Presidential Race Over Bank Account Allegations",
+     "summary": "Prince Ade Omole, a chieftain of the All Progressives Congress (APC), Renewed Hope Global advocate and diaspora mobiliser, has called on the presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, to withdraw from the 2027 presidential race over allegations surrounding a Fidelity Bank account reportedly listed in his asset declarations.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/apc-chieftain-omole-calls-on-peter-obi-to-quit-presidential-race-over-bank-account-allegations/"
+    },
+    {
+     "id": "0416f871971b",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Okorocha: South-East Support For Tinubu Is Strategic Move Towards Igbo Presidency",
+     "summary": "Former Imo State Governor, Rochas Okorocha, has said the South-East’s support for President Bola Tinubu in the 2027 general election is a strategic political move towards securing an Igbo presidency in the future.",
+     "explain": null,
+     "link": "https://leadership.ng/okorocha-south-east-support-for-tinubu-is-strategic-move-towards-igbo-presidency/"
+    },
+    {
+     "id": "415b414a9658",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "NDC Drags Tinubu Over 5-Day Miami Visit",
+     "summary": "The party said while President Tinubu spent five full days enjoying the bright lights of Miami on an extended holiday, Nigeria’s national electricity grid suffered successive collapses, plunging the country into darkness.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/21/ndc-drags-tinubu-over-5-day-miami-holiday-amid-plateau-killings-power-outages/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Monday, the twenty-first of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "54 INEC staff: Youth leaders commend Amupitan, demand prosecution of culpable officials.",
+    "Breaking: Opposition Coalition postpones Kano unity rally over security concerns.",
+    "2027: Why we endorsed Tinubu – Adeleke, Accord.",
+    "We begin with this.",
+    "The Nigeria Youth Leaders Council has commended the Chairman of the Independent National Electoral Commission (INEC), Prof.",
+    "That's from Blueprint.",
+    "In other news.",
+    "The Coalition for Democracy has announced the postponement of its Kano Unity Rally earlier scheduled for Tuesday, December 22, 2026, citing security concerns and the ….",
+    "That's from Blueprint.",
+    "Also today.",
+    "Osun State Governor, Senator Ademola Adeleke and his party, Accord have formally endorsed the re-election of President Bola Tinubu in 2027, saying the manifestos of the party and the All Progressives Congress APC are similar and that the South deserves a second term.",
+    "That's from Vanguard.",
+    "Elsewhere.",
+    "A former Kogi State governorship aspirant and U.S.-based businessman, Saidu Ugonoh, has declared support for the All Progressives Congress (APC) ahead of the 2027 general elections, pledging allegiance to the party’s candidates across all levels of government.",
+    "That's from Leadership.",
+    "Meanwhile.",
+    "Prince Ade Omole, a chieftain of the All Progressives Congress (APC), Renewed Hope Global advocate and diaspora mobiliser, has called on the presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, to withdraw from the 2027 presidential race over allegations surrounding a Fidelity Bank account reportedly listed in his asset declarations.",
+    "That's from TVC News.",
+    "In another development.",
+    "Former Imo State Governor, Rochas Okorocha, has said the South-East’s support for President Bola Tinubu in the 2027 general election is a strategic political move towards securing an Igbo presidency in the future.",
+    "That's from Leadership.",
+    "And finally.",
+    "The party said while President Tinubu spent five full days enjoying the bright lights of Miami on an extended holiday, Nigeria’s national electricity grid suffered successive collapses, plunging the country into darkness.",
+    "That's from Channels TV.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-21.mp3",
+    "seconds": 165.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-21",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 157.4,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-13",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-13",
-   "publishAt": "2026-12-13T17:45:00+01:00",
-   "createdAt": "2026-12-13T14:40:52+00:00",
-   "items": [
-    {
-     "id": "ada41c37e95d",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Tinubu Commends Wike’s Support For APC, Rainbow Coalition",
-     "summary": "President Bola Tinubu has commended the Minister of the Federal Capital Territory (FCT), Nyesom Wike, for his support and political partnership with the All Progressives Congress (APC) administration through the Rainbow Coalition ahead of the 2027 general elections.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-tinubu-commends-wikes-support-for-apc-rainbow-coalition/"
-    },
-    {
-     "id": "7d7db0c3fc63",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Okpebholo Urges Edo Voters To Support Tinubu, APC Candidates In 2027 Elections",
-     "summary": "Okpebholo also reminded party supporters of the APC's pledge to deliver 2.5 million votes for President Tinubu in the forthcoming elections.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/13/okpebholo-urges-edo-voters-to-support-tinubu-apc-candidates-in-2027-elections/"
-    },
-    {
-     "id": "261afad56c89",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Tinubu, Atiku, Obi Intensify Campaigns As 13 Parties Name Consensus Presidential Candidate January 4",
-     "summary": "President Bola Tinubu, the All Progressives Congress (APC) presidential candidate; former Vice-President Atiku Abubakar of the African Democratic Congress (ADC); and the Nigeria Democratic Congress (NDC) presidential candidate, Peter Obi, intensified their campaigns for the 2027 general election.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-tinubu-atiku-obi-intensify-campaigns-as-13-parties-name-consensus-presidential-candidate-january-4/"
-    },
-    {
-     "id": "4aff78d9bef4",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Makinde to Osun Voters: Reject Tinubu same way you rejected APC guber candidate in August",
-     "summary": "Presidential Candidate of the Allied People’s Movement (APM) and Governor of Oyo State, Seyi Makinde, on Saturday stormed Osogbo, Osun State Capital, where he charged residents to reject President Bola Ahmed Tinubu and the All Progressives Congress (APC) at next year’s election.",
-     "explain": null,
-     "link": "https://dailytrust.com/makinde-to-osun-voters-reject-tinubu-same-way-you-rejected-apc-guber-candidate-in-august/"
-    },
-    {
-     "id": "645a3b41db9b",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027: We’ll work with pastoralists, stakeholders in livestock sector to return Tinubu – Minister",
-     "summary": "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-well-work-with-pastoralists-stakeholders-in-livestock-sector-to-return-tinubu-minister/"
-    },
-    {
-     "id": "342a85568a9a",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "2027: ‎Opposition Coalition Raises Fresh Concerns Over Elections",
-     "summary": "The Coalition for Democracy, comprising seven opposition political parties, has raised fresh concerns over the preparedness of the Independent National Electoral Commission (INEC) for the 2027 general elections, demanding urgent action to address alleged irregularities in the voter register, unresolved court cases, weaknesses in electoral technology and political violence. ‎ ‎The coalition warned that failure …",
-     "explain": null,
-     "link": "https://dailytrust.com/2027-opposition-coalition-raises-fresh-concerns-over-elections/"
-    },
-    {
-     "id": "833016423710",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Tinubu Celebrates Uzodimma At 68, Praises Role In APC, Renewed Hope Agenda",
-     "summary": "President Bola Tinubu has congratulated Imo State Governor Hope Uzodimma on his 68th birthday, describing him as a dependable political ally and friend whose contributions to the All Progressives Congress (APC) and the Renewed Hope Agenda deserve recognition.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/tinubu-celebrates-uzodimma-at-68-praises-role-in-apc-renewed-hope-agenda/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Sunday, the thirteenth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027: Tinubu Commends Wike’s Support For APC, Rainbow Coalition.",
-    "Okpebholo Urges Edo Voters To Support Tinubu, APC Candidates In 2027 Elections.",
-    "2027: Tinubu, Atiku, Obi Intensify Campaigns As 13 Parties Name Consensus Presidential Candidate January 4.",
-    "We begin with this.",
-    "President Bola Tinubu has commended the Minister of the Federal Capital Territory (FCT), Nyesom Wike, for his support and political partnership with the All Progressives Congress (APC) administration through the Rainbow Coalition ahead of the 2027 general elections.",
-    "That's from Leadership.",
-    "In other news.",
-    "Okpebholo also reminded party supporters of the APC's pledge to deliver 2.5 million votes for President Tinubu in the forthcoming elections.",
-    "That's from Channels TV.",
-    "Also today.",
-    "President Bola Tinubu, the All Progressives Congress (APC) presidential candidate; former Vice-President Atiku Abubakar of the African Democratic Congress (ADC); and the Nigeria Democratic Congress (NDC) presidential candidate, Peter Obi, intensified their campaigns for the 2027 general election.",
-    "That's from Leadership.",
-    "Elsewhere.",
-    "Presidential Candidate of the Allied People’s Movement (APM) and Governor of Oyo State, Seyi Makinde, on Saturday stormed Osogbo, Osun State Capital, where he charged residents to reject President Bola Ahmed Tinubu and the All Progressives Congress (APC) at next year’s election.",
-    "That's from Daily Trust.",
-    "Meanwhile.",
-    "The Minister of Livestock Development, Alh.Muktar Idi Maiha, has assured President Bola Ahmed Tinubu, of his commitments to work closely with all pastoralists, livestock farmers, groups and other stakeholders in the livestock sector to deliver him in next year general election.",
-    "That's from Blueprint.",
-    "In another development.",
-    "The Coalition for Democracy, comprising seven opposition political parties, has raised fresh concerns over the preparedness of the Independent National Electoral Commission (INEC) for the 2027 general elections, demanding urgent action to address alleged irregularities in the voter register, unresolved court cases, weaknesses in electoral technology and political violence. ‎ ‎The coalition warned that failure ….",
-    "That's from Daily Trust.",
-    "And finally.",
-    "President Bola Tinubu has congratulated Imo State Governor Hope Uzodimma on his 68th birthday, describing him as a dependable political ally and friend whose contributions to the All Progressives Congress (APC) and the Renewed Hope Agenda deserve recognition.",
-    "That's from TVC News.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-13.mp3",
-    "seconds": 189.2,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-21T08:42:00+00:00"
+ "updatedAt": "2026-12-21T14:41:55+00:00"
 }
