@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-22",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-22",
+   "publishAt": "2026-12-22T17:45:00+01:00",
+   "createdAt": "2026-12-22T14:41:18+00:00",
+   "items": [
+    {
+     "id": "6efba75df503",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Shettima Arrives Gombe For APC’s Presidential Campaign Rally",
+     "summary": "Vice President Kashim Shettima has arrived in Gombe State to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 16, 2027 election.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/shettima-arrives-gombe-for-apcs-presidential-campaign-rally/"
+    },
+    {
+     "id": "b58d38ad4d55",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Political defections in Nigeria: How top politicians switched parties before 2027 elections",
+     "summary": "Nigeria’s political landscape is witnessing renewed movement of politicians across party lines as preparations for the 2027 general elections gather momentum.",
+     "explain": null,
+     "link": "https://blueprint.ng/political-defections-in-nigeria-how-top-politicians-switched-parties-before-2027-elections/"
+    },
+    {
+     "id": "d11d3dcc2959",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Court orders INEC to delist 3 governorship candidates, deputies in Niger",
+     "summary": "A Federal High Court sitting in Minna has ordered the Independent National Electoral Commission (INEC) to delist the names of three governorship candidates from contesting …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-court-orders-inec-to-delist-3-governorship-candidates-deputies-in-niger/"
+    },
+    {
+     "id": "945523f03460",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "‘Atiku Did Not Privatise ADC’, Media Adviser Replies Tinubu",
+     "summary": "Speaking at the APC presidential campaign rally in Abuja on 21 December, Tinubu was reported as saying: “Atiku was in charge.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/22/atiku-did-not-privatise-adc-media-adviser-replies-tinubu/"
+    },
+    {
+     "id": "58d32f26d6ee",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "I’ll win 2027 election, Tinubu declares at Abuja rally",
+     "summary": "President Bola Tinubu has declared that he will win the January 16, 2027, presidential election, assuring residents of the Federal Capital Territory FCT that talk of moving the capital to Lagos was a lie.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/ill-win-2027-election-tinubu-declares-at-abuja-rally/"
+    },
+    {
+     "id": "9830d94e0cce",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Court bars NDC from contesting 2027 Kano governorship election",
+     "summary": "The judge further ruled that INEC had the discretion to exclude a political party from its final list of candidates if it failed to comply with Section 77(4) of the Electoral Act",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/breaking-court-rules-ndc-ineligible-to-contest-2027-kano-governorship-election/"
+    },
+    {
+     "id": "c9507a425224",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Kwankwasiyya To Appeal Court Ruling Barring NDC From Kano Governorship Race",
+     "summary": "The Kwankwasiyya Movement has vowed to appeal the Federal High Court judgment barring the Nigeria Democratic Congress (NDC) from fielding a candidate in the 2027 Kano State governorship election.",
+     "explain": null,
+     "link": "https://leadership.ng/kwankwasiyya-to-appeal-court-ruling-barring-ndc-from-kano-governorship-race/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Tuesday, the twenty-second of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Shettima Arrives Gombe For APC’s Presidential Campaign Rally.",
+    "Political defections in Nigeria: How top politicians switched parties before 2027 elections.",
+    "2027 elections: Court orders INEC to delist 3 governorship candidates, deputies in Niger.",
+    "We begin with this.",
+    "Vice President Kashim Shettima has arrived in Gombe State to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 16, 2027 election.",
+    "That's from TVC News.",
+    "In other news.",
+    "Nigeria’s political landscape is witnessing renewed movement of politicians across party lines as preparations for the 2027 general elections gather momentum.",
+    "That's from Blueprint.",
+    "Also today.",
+    "A Federal High Court sitting in Minna has ordered the Independent National Electoral Commission (INEC) to delist the names of three governorship candidates from contesting ….",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "Speaking at the APC presidential campaign rally in Abuja on 21 December, Tinubu was reported as saying: “Atiku was in charge.",
+    "That's from Channels TV.",
+    "Meanwhile.",
+    "President Bola Tinubu has declared that he will win the January 16, 2027, presidential election, assuring residents of the Federal Capital Territory FCT that talk of moving the capital to Lagos was a lie.",
+    "That's from Vanguard.",
+    "In another development.",
+    "The judge further ruled that INEC had the discretion to exclude a political party from its final list of candidates if it failed to comply with Section 77(4) of the Electoral Act.",
+    "That's from Vanguard.",
+    "And finally.",
+    "The Kwankwasiyya Movement has vowed to appeal the Federal High Court judgment barring the Nigeria Democratic Congress (NDC) from fielding a candidate in the 2027 Kano State governorship election.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-22.mp3",
+    "seconds": 146.0,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-22",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 173.2,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-14",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-14",
-   "publishAt": "2026-12-14T17:45:00+01:00",
-   "createdAt": "2026-12-14T14:41:07+00:00",
-   "items": [
-    {
-     "id": "5bc2a976c57f",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: Court nullifies NDC primaries, orders fresh exercise",
-     "summary": "A Federal High Court sitting in Abuja has nullified all primary elections purportedly conducted by the Nigeria Democratic Congress (NDC) in Enugu State for the …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-court-nullifies-ndc-primaries-orders-fresh-exercise/"
-    },
-    {
-     "id": "032df0eddefe",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Abia APC, LP Trade Words Over Alleged Destruction Of Campaign Billboards",
-     "summary": "The All Progressives Congress in Abia State has accused the Labour Party of repeatedly destroying its campaign billboards, a claim the LP has denied while urging the APC to stop what it described as “press release rascality.” In a statement on Monday by the state’s APC Publicity Secretary, Uche Aguoru, the party accused the LP …",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/abia-apc-lp-trade-words-over-alleged-destruction-of-campaign-billboards/"
-    },
-    {
-     "id": "6d473fc25719",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Tinubu invites ECOWAS, international observers, assures free, credible 2027 elections",
-     "summary": "President Bola Ahmed Tinubu has assured the international community that Nigeria’s 2027 general elections would be conducted in a free and fair atmosphere.",
-     "explain": null,
-     "link": "https://blueprint.ng/tinubu-invites-ecowas-international-observers-assures-free-credible-2027-elections/"
-    },
-    {
-     "id": "585faef85fd3",
-     "section": "local",
-     "source": "TVC News",
-     "title": "INEC To Release Final Voters’ Register Tuesday, Publishes Notice Of Poll December 29",
-     "summary": "The Independent National Electoral Commission (INEC) will on Tuesday, December 15, release the final register of voters for the 2027 general elections, as preparations for the polls gather momentum.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/inec-to-release-final-voters-register-tuesday-publishes-notice-of-poll-december-29/"
-    },
-    {
-     "id": "549d1b860b10",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Why South-West No Longer Needs ‘Iru Ekun’ – Security Expert",
-     "summary": "On December 8, 2026, President Bola Tinubu signed a constitutional amendment establishing the State Police Service.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/14/why-south-west-no-longer-needs-iru-ekun-security-expert/"
-    },
-    {
-     "id": "2762135db852",
-     "section": "local",
-     "source": "Punch",
-     "title": "2027: Barau predicts victory for Tinubu, Yusuf, other Kano APC candidates",
-     "summary": "Deputy Senate President Barau Jibrin predicts 2027 victory for Tinubu, Governor Yusuf and Kano APC candidates, citing turnout at campaign and empowerment e Read More: https://punchng.com/2027-barau-predicts-victory-for-tinubu-yusuf-other-kano-apc-candidates/",
-     "explain": null,
-     "link": "https://punchng.com/2027-barau-predicts-victory-for-tinubu-yusuf-other-kano-apc-candidates/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-     "id": "989ad13caa6e",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "2027 Polls: Makinde, Alli bicker over anti-Tinubu agenda in Oyo",
-     "summary": "Olaosebikan said the people of Oyo State had become more determined to support Tinubu’s second-term ambition in the January 16, 2027, presidential election",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/2027-polls-makinde-alli-bicker-over-anti-tinubu-agenda-in-oyo/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Monday, the fourteenth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027 elections: Court nullifies NDC primaries, orders fresh exercise.",
-    "Abia APC, LP Trade Words Over Alleged Destruction Of Campaign Billboards.",
-    "Tinubu invites ECOWAS, international observers, assures free, credible 2027 elections.",
-    "We begin with this.",
-    "A Federal High Court sitting in Abuja has nullified all primary elections purportedly conducted by the Nigeria Democratic Congress (NDC) in Enugu State for the ….",
-    "That's from Blueprint.",
-    "In other news.",
-    "The All Progressives Congress in Abia State has accused the Labour Party of repeatedly destroying its campaign billboards, a claim the LP has denied while urging the APC to stop what it described as “press release rascality.” In a statement on Monday by the state’s APC Publicity Secretary, Uche Aguoru, the party accused the LP ….",
-    "That's from TVC News.",
-    "Also today.",
-    "President Bola Ahmed Tinubu has assured the international community that Nigeria’s 2027 general elections would be conducted in a free and fair atmosphere.",
-    "That's from Blueprint.",
-    "Elsewhere.",
-    "The Independent National Electoral Commission (INEC) will on Tuesday, December 15, release the final register of voters for the 2027 general elections, as preparations for the polls gather momentum.",
-    "That's from TVC News.",
-    "Meanwhile.",
-    "On December 8, 2026, President Bola Tinubu signed a constitutional amendment establishing the State Police Service.",
-    "That's from Channels TV.",
-    "In another development.",
-    "Deputy Senate President Barau Jibrin predicts 2027 victory for Tinubu, Governor Yusuf and Kano APC candidates, citing turnout at campaign and empowerment e Read More: https://punchng.com/2027-barau-predicts-victory-for-tinubu-yusuf-other-kano-apc-candidates/.",
-    "That's from Punch.",
-    "And finally.",
-    "Olaosebikan said the people of Oyo State had become more determined to support Tinubu’s second-term ambition in the January 16, 2027, presidential election.",
-    "That's from Vanguard.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-14.mp3",
-    "seconds": 157.8,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-22T07:54:11+00:00"
+ "updatedAt": "2026-12-22T14:42:05+00:00"
 }
