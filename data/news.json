@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-22",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-22",
+   "publishAt": "2026-12-22T10:30:00+01:00",
+   "createdAt": "2026-12-22T07:52:23+00:00",
+   "items": [
+    {
+     "id": "205a5ca81d69",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Nigerian stock market opens week with N470.76 billion gain",
+     "summary": "The Nigerian stock market opened the week on a positive note on Monday, December 21, 2026, gaining N470.76 billion as buying interest in selected banking, consumer goods and agricultural stocks lifted market valuation.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/21/nigerian-stock-market-opens-week-with-n470-76-billion-gain/"
+    },
+    {
+     "id": "8f29fb1737e3",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "SEC vows tougher sanctions for capital market violators in 2027",
+     "summary": "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/"
+    },
+    {
+     "id": "4e19285865bb",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Sanwo-Olu bags CIS fellowship, pledges to deepen capital market",
+     "summary": "By Peter Egwuatu Lagos State Governor, Babajide Sanwo-Olu, has been invested as a Fellow of the Chartered Institute of Stockbrokers (CIS), pledging to strengthen collaboration with the professional body and support initiatives aimed at deepening Nigeria’s capital market.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/sanwo-olu-bags-cis-fellowship-pledges-to-deepen-capital-market/"
+    },
+    {
+     "id": "c460a896216a",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Anambra Assembly passes 2027 budget, approves Soludo ‘s request to borrow ₦200 billion",
+     "summary": "Anambra State House of Assembly, Monday, approved governor Chukwuma Soludo’s requests to borrow a sum of ₦200 billion to finance capital projects in the 2027 …",
+     "explain": null,
+     "link": "https://blueprint.ng/anambra-assembly-passes-2027-budget-approves-soludo-s-request-to-borrow-%e2%82%a6200-billion/"
+    },
+    {
+     "id": "7d5438623836",
+     "section": "local",
+     "source": "TVC News",
+     "title": "NMDPRA Unveils $30bn Investment Plan To Expand Gas Access",
+     "summary": "By Boluwatife Kehinde-Idowu The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled plans to attract $30 billion in private investment into Nigeria’s gas infrastructure by 2030, as part of efforts to expand domestic gas distribution to homes, businesses, industries and power plants.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/nmdpra-unveils-30bn-investment-plan-to-expand-gas-access/"
+    },
+    {
+     "id": "380365b9c9dd",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+    },
+    {
+     "id": "b83302299fa5",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+     "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
+    },
+    {
+     "id": "424ce04dec09",
+     "section": "world",
+     "source": "BBC News",
+     "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+     "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Tuesday, the twenty-second of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Nigerian stock market opens week with N470.76 billion gain.",
+    "SEC vows tougher sanctions for capital market violators in 2027.",
+    "Sanwo-Olu bags CIS fellowship, pledges to deepen capital market.",
+    "We begin at home.",
+    "The Nigerian stock market opened the week on a positive note on Monday, December 21, 2026, gaining N470.76 billion as buying interest in selected banking, consumer goods and agricultural stocks lifted market valuation.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "By Peter Egwuatu Lagos State Governor, Babajide Sanwo-Olu, has been invested as a Fellow of the Chartered Institute of Stockbrokers (CIS), pledging to strengthen collaboration with the professional body and support initiatives aimed at deepening Nigeria’s capital market.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "Anambra State House of Assembly, Monday, approved governor Chukwuma Soludo’s requests to borrow a sum of ₦200 billion to finance capital projects in the 2027 ….",
+    "That's from Blueprint.",
+    "Elsewhere at home.",
+    "By Boluwatife Kehinde-Idowu The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled plans to attract $30 billion in private investment into Nigeria’s gas infrastructure by 2030, as part of efforts to expand domestic gas distribution to homes, businesses, industries and power plants.",
+    "That's from TVC News.",
+    "Now, to the global economy.",
+    "Wall Street and oil gain as investors eye AI, inflation risks.",
+    "That's from Reuters.",
+    "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+    "That's from CNBC.",
+    "And finally.",
+    "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-22.mp3",
+    "seconds": 174.1,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-21",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 157.8,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-14",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-14",
-   "publishAt": "2026-12-14T10:30:00+01:00",
-   "createdAt": "2026-12-14T08:40:59+00:00",
-   "items": [
-    {
-     "id": "83f847924f34",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "World Bank Group mobilises $5.79 billion private capital for Nigeria in 2026",
-     "summary": "The World Bank Group mobilised $5.79bn in private capital for Nigeria in the 2026 financial year, up from $334m in 2022, as it steps up …",
-     "explain": null,
-     "link": "https://blueprint.ng/world-bank-group-mobilises-5-79-billion-private-capital-for-nigeria-in-2026/"
-    },
-    {
-     "id": "09b271f4f865",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "SEC warns regulatory uncertainty could deter foreign portfolio investment in Nigeria",
-     "summary": "The Securities and Exchange Commission (SEC) has identified regulatory uncertainty as a major concern for international investors, stressing",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/13/sec-warns-regulatory-uncertainty-could-deter-foreign-portfolio-investment-in-nigeria/"
-    },
-    {
-     "id": "180a22f6d5ec",
-     "section": "local",
-     "source": "TVC News",
-     "title": "SEC Grants Full Registration To Three Cryptocurrency Exchanges In Nigeria",
-     "summary": "The Securities and Exchange Commission (SEC) has granted full registration to three digital asset exchanges operating in Nigeria, bringing them under its regulatory supervision as the Federal Government moves to strengthen oversight of the cryptocurrency market and protect investors.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/sec-grants-full-registration-to-three-cryptocurrency-exchanges-in-nigeria/"
-    },
-    {
-     "id": "113876fe1a0a",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "CBN governor Cardoso inaugurates Nigeria virtual asset office",
-     "summary": "The Governor of the Central Bank of Nigeria (CBN), Mr. Olayemi Cardoso, on Friday, officially inaugurated the designated premises of the Nigeria Virtual Asset Office …",
-     "explain": null,
-     "link": "https://blueprint.ng/cbn-governor-cardoso-inaugurates-nigeria-virtual-asset-office/"
-    },
-    {
-     "id": "e5c2d3fdcf84",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Oil output: How Nigeria can achieve higher OPEC quota — Experts",
-     "summary": "Nigeria’s sustained efforts to increase crude oil production, strengthen pipeline security and attract fresh investments are expected to improve its chances of securing a higher production quota from the Organisation of the Petroleum Exporting Countries (OPEC), industry experts and stakeholders have said.",
-     "explain": null,
-     "link": "https://dailytrust.com/oil-output-how-nigeria-can-achieve-higher-opec-quota-experts/"
-    },
-    {
-     "id": "4362471c7e8e",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
-    },
-    {
-     "id": "cd08ad084844",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-     "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html"
-    },
-    {
-     "id": "e304cb1f7321",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
-     "summary": "Surf lifesavers have paused at Sydney’s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Monday, the fourteenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "World Bank Group mobilises $5.79 billion private capital for Nigeria in 2026.",
-    "SEC warns regulatory uncertainty could deter foreign portfolio investment in Nigeria.",
-    "SEC Grants Full Registration To Three Cryptocurrency Exchanges In Nigeria.",
-    "We begin at home.",
-    "The World Bank Group mobilised $5.79bn in private capital for Nigeria in the 2026 financial year, up from $334m in 2022, as it steps up ….",
-    "That's from Blueprint.",
-    "Also at home.",
-    "The Securities and Exchange Commission (SEC) has identified regulatory uncertainty as a major concern for international investors, stressing.",
-    "That's from Nairametrics.",
-    "Still in Nigeria.",
-    "The Securities and Exchange Commission (SEC) has granted full registration to three digital asset exchanges operating in Nigeria, bringing them under its regulatory supervision as the Federal Government moves to strengthen oversight of the cryptocurrency market and protect investors.",
-    "That's from TVC News.",
-    "In other business news.",
-    "The Governor of the Central Bank of Nigeria (CBN), Mr. Olayemi Cardoso, on Friday, officially inaugurated the designated premises of the Nigeria Virtual Asset Office ….",
-    "That's from Blueprint.",
-    "Elsewhere at home.",
-    "Nigeria’s sustained efforts to increase crude oil production, strengthen pipeline security and attract fresh investments are expected to improve its chances of securing a higher production quota from the Organisation of the Petroleum Exporting Countries (OPEC), industry experts and stakeholders have said.",
-    "That's from Daily Trust.",
-    "Now, to the global economy.",
-    "Gold slips on Fed rate-hike fears; inflation data in focus.",
-    "That's from Reuters.",
-    "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-    "That's from CNBC.",
-    "And finally.",
-    "Surf lifesavers have paused at Sydney’s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
-    "That's from Al Jazeera.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-14.mp3",
-    "seconds": 157.4,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-21T14:41:55+00:00"
+ "updatedAt": "2026-12-22T07:54:11+00:00"
 }
