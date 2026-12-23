@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-23",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-23",
+   "publishAt": "2026-12-23T17:45:00+01:00",
+   "createdAt": "2026-12-23T14:41:14+00:00",
+   "items": [
+    {
+     "id": "8d830919be90",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Presidential Campaign Rally: When Gombe Stood Still For Tinubu, APC",
+     "summary": "Gombe State witnessed an extraordinary display of political solidarity and popular enthusiasm as thousands of APC supporters and residents thronged the Township Stadium and adjoining streets to welcome the presidential campaign delegation led by Vice-President Kashim Shettima, who represented President Bola Ahmed Tinubu.",
+     "explain": null,
+     "link": "https://leadership.ng/presidential-campaign-rally-when-gombe-stood-still-for-tinubu-apc/"
+    },
+    {
+     "id": "523aa840e739",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Uganda’s Ruling Party Endorses Museveni’s Son For 2031 Presidential Election",
+     "summary": "Uganda’s ruling party has endorsed the country’s military chief, Muhoozi Kainerugaba, son of President Yoweri Museveni, as its candidate for the 2031 presidential election, according to Reuters.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/ugandas-ruling-party-endorses-musevenis-son-for-2031-presidential-election/"
+    },
+    {
+     "id": "959854de96cb",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Muhamid Arabs’ influx: Police minister urges vigilance in Yobe border communities",
+     "summary": "The Minister of Police Affairs, Senator Ibrahim Gaidam, has called on residents of Geidam and other border communities to remain highly vigilant and promptly report any suspicious movements to security agencies.",
+     "explain": null,
+     "link": "https://dailytrust.com/muhamid-arabs-influx-police-minister-urges-vigilance-in-yobe-border-communities/"
+    },
+    {
+     "id": "aa49a6d1baf8",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Judge Tinubu By His Achievements, Not Promises, Shettima Tells Nigerians",
+     "summary": "Vice President Kashim Shettima stated that President Bola Ahmed Tinubu’s 2027 re-election bid is anchored by his administration’s development record rather than mere promises, citing key milestones reached in infrastructure projects and economic reforms.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-judge-tinubu-by-his-achievements-not-promises-shettima-tells-nigerians/"
+    },
+    {
+     "id": "9ffe9b59826b",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Jonathan Threatens To Sue Donald Duke Over Claims Of US Pressure During 2015 Election",
+     "summary": "Former President Goodluck Jonathan has threatened legal action against former Cross River State Governor and Peoples Redemption Party (PRP) presidential candidate, Donald Duke, over allegations that the United States government pressured him to concede the 2015 presidential election.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/jonathan-threatens-to-sue-donald-duke-over-claims-of-us-pressure-during-2015-election/"
+    },
+    {
+     "id": "b9335d485237",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Niger: 6 political thugs die in 2027 governorship campaign rally attack",
+     "summary": "Six people have reportedly been killed in a violent clash between political thugs and local vigilantes during Governor Mohammed Umaru Bago’s governorship campaign rally in …",
+     "explain": null,
+     "link": "https://blueprint.ng/niger-6-political-thugs-die-in-2027-governorship-campaign-rally-attack/"
+    },
+    {
+     "id": "c5d2153690c4",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Kwakwasiya vows to appeal judgement against Kano governorship candidate",
+     "summary": "The Federal High Court sitting in Kano, Kano state, has barred the candidate of the Nigeria Democratic Congress (NDC), Abdussalam Aminu Gwarzo, from contesting in …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-kwakwasiya-vows-to-appeal-judgement-against-kano-governorship-candidate/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Wednesday, the twenty-third of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Presidential Campaign Rally: When Gombe Stood Still For Tinubu, APC.",
+    "Uganda’s Ruling Party Endorses Museveni’s Son For 2031 Presidential Election.",
+    "Muhamid Arabs’ influx: Police minister urges vigilance in Yobe border communities.",
+    "We begin with this.",
+    "Gombe State witnessed an extraordinary display of political solidarity and popular enthusiasm as thousands of APC supporters and residents thronged the Township Stadium and adjoining streets to welcome the presidential campaign delegation led by Vice-President Kashim Shettima, who represented President Bola Ahmed Tinubu.",
+    "That's from Leadership.",
+    "In other news.",
+    "Uganda’s ruling party has endorsed the country’s military chief, Muhoozi Kainerugaba, son of President Yoweri Museveni, as its candidate for the 2031 presidential election, according to Reuters.",
+    "That's from TVC News.",
+    "Also today.",
+    "The Minister of Police Affairs, Senator Ibrahim Gaidam, has called on residents of Geidam and other border communities to remain highly vigilant and promptly report any suspicious movements to security agencies.",
+    "That's from Daily Trust.",
+    "Elsewhere.",
+    "Vice President Kashim Shettima stated that President Bola Ahmed Tinubu’s 2027 re-election bid is anchored by his administration’s development record rather than mere promises, citing key milestones reached in infrastructure projects and economic reforms.",
+    "That's from Leadership.",
+    "Meanwhile.",
+    "Former President Goodluck Jonathan has threatened legal action against former Cross River State Governor and Peoples Redemption Party (PRP) presidential candidate, Donald Duke, over allegations that the United States government pressured him to concede the 2015 presidential election.",
+    "That's from TVC News.",
+    "In another development.",
+    "Six people have reportedly been killed in a violent clash between political thugs and local vigilantes during Governor Mohammed Umaru Bago’s governorship campaign rally in ….",
+    "That's from Blueprint.",
+    "And finally.",
+    "The Federal High Court sitting in Kano, Kano state, has barred the candidate of the Nigeria Democratic Congress (NDC), Abdussalam Aminu Gwarzo, from contesting in ….",
+    "That's from Blueprint.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-23.mp3",
+    "seconds": 163.6,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-23",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 174.0,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-15",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-15",
-   "publishAt": "2026-12-15T17:45:00+01:00",
-   "createdAt": "2026-12-15T14:41:06+00:00",
-   "items": [
-    {
-     "id": "31d155f13796",
-     "section": "local",
-     "source": "TVC News",
-     "title": "2027: Shettima Arrives Bayelsa To Represent Tinubu At APC Campaign Rally",
-     "summary": "Vice President Kashim Shettima has arrived in Yenagoa, the Bayelsa State capital, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally in the state.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/2027-shettima-arrives-bayelsa-to-represent-tinubu-at-apc-campaign-rally/"
-    },
-    {
-     "id": "6603f0e32cfa",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Shettima in Adamawa, campaigns for Tinubu in Fulfulde",
-     "summary": "Vice-President Kashim Shettima enlivened the ruling All Progressives Congress (APC) presidential campaign rally in Adamawa State on Monday by addressing attendees in the Fulfulde language, urging Nigerians to vote massively for the re-election of President Bola Ahmed Tinubu and all candidates contesting on the party’s platform.",
-     "explain": null,
-     "link": "https://dailytrust.com/shettima-in-adamawa-campaigns-for-tinubu-in-fulfulde/"
-    },
-    {
-     "id": "95542160f2bc",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Yobe: INEC trains security personnel ahead of 2027 general elections",
-     "summary": "The Independent National Electoral Commission (INEC) has commenced a three-day training programme for election security personnel in Yobe state as part of efforts to strengthen …",
-     "explain": null,
-     "link": "https://blueprint.ng/yobe-inec-trains-security-personnel-ahead-of-2027-general-elections/"
-    },
-    {
-     "id": "1f54ee1ab6c2",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Olawepo-Hashim to INEC: Altered voters’ register must be displayed at polling units",
-     "summary": "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/olawepo-hashim-to-inec-altered-voters-register-must-be-displayed-at-polling-units/"
-    },
-    {
-     "id": "34d75cbc4f5d",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Duke to Nigerians: Scrutinise presidential candidates’ records, plans, security credentials",
-     "summary": "Former Cross River state governor and presidential candidate of the Peoples Redemption Party (PRP), Donald Duke, has urged Nigerians to assess candidates in the 2027 …",
-     "explain": null,
-     "link": "https://blueprint.ng/duke-to-nigerians-scrutinise-presidential-candidates-records-plans-security-credentials/"
-    },
-    {
-     "id": "726903f8f42a",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "2027 Election: Atiku won’t be president, he can’t deal with me – Wike",
-     "summary": "By Omeiza Ajayi ABUJA: Minister of the Federal Capital Territory FCT, Nyesom Wike, has declared that the presidential candidate of the African Democratic Congress ADC, Atiku Abubakar will not be in a position to deal with him, because the former vice president will not become president in 2027.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/2027-atiku-wont-be-president-so-he-cant-deal-with-me-wike-declares/"
-    },
-    {
-     "id": "6424028d0637",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: NDC Challenges Tinubu To Live Presidential Debate With Obi",
-     "summary": "The Nigeria Democratic Congress (NDC) has challenged President Bola Tinubu to a live, one-on-one presidential debate with its candidate, Peter Obi, ahead of the January 16, 2027 general election.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-ndc-challenges-tinubu-to-live-presidential-debate-with-obi/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Tuesday, the fifteenth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027: Shettima Arrives Bayelsa To Represent Tinubu At APC Campaign Rally.",
-    "Shettima in Adamawa, campaigns for Tinubu in Fulfulde.",
-    "Yobe: INEC trains security personnel ahead of 2027 general elections.",
-    "We begin with this.",
-    "Vice President Kashim Shettima has arrived in Yenagoa, the Bayelsa State capital, to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally in the state.",
-    "That's from TVC News.",
-    "In other news.",
-    "Vice-President Kashim Shettima enlivened the ruling All Progressives Congress (APC) presidential campaign rally in Adamawa State on Monday by addressing attendees in the Fulfulde language, urging Nigerians to vote massively for the re-election of President Bola Ahmed Tinubu and all candidates contesting on the party’s platform.",
-    "That's from Daily Trust.",
-    "Also today.",
-    "The Independent National Electoral Commission (INEC) has commenced a three-day training programme for election security personnel in Yobe state as part of efforts to strengthen ….",
-    "That's from Blueprint.",
-    "Elsewhere.",
-    "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
-    "That's from Vanguard.",
-    "Meanwhile.",
-    "Former Cross River state governor and presidential candidate of the Peoples Redemption Party (PRP), Donald Duke, has urged Nigerians to assess candidates in the 2027 ….",
-    "That's from Blueprint.",
-    "In another development.",
-    "By Omeiza Ajayi ABUJA: Minister of the Federal Capital Territory FCT, Nyesom Wike, has declared that the presidential candidate of the African Democratic Congress ADC, Atiku Abubakar will not be in a position to deal with him, because the former vice president will not become president in 2027.",
-    "That's from Vanguard.",
-    "And finally.",
-    "The Nigeria Democratic Congress (NDC) has challenged President Bola Tinubu to a live, one-on-one presidential debate with its candidate, Peter Obi, ahead of the January 16, 2027 general election.",
-    "That's from Leadership.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-15.mp3",
-    "seconds": 165.3,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-23T08:36:34+00:00"
+ "updatedAt": "2026-12-23T14:42:26+00:00"
 }

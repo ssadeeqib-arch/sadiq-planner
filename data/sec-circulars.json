@@ -1,7 +1,17 @@
 {
  "source": "https://sec.gov.ng/feeds/circulars.rss",
- "updatedAt": "2026-12-11T17:40:51+00:00",
+ "updatedAt": "2026-12-23T14:41:04+00:00",
  "items": [
+  {
+   "id": "notice-to-all-capital-market-operators-cmos-on-2027-renewal-of-registration",
+   "title": "Notice To All Capital Market Operators (CMOs) On 2027 Renewal Of Registration.",
+   "link": "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-capital-market-operators-cmos-on-2027-renewal-of-registration/",
+   "date": "2026-12-23",
+   "summary": "This is to inform all Capital Market Operators (CMOs) and the general public that the annual renewal of Registration of CMOs for the year 2027 will commence from January 01, 2027. All CMOs applying for renewal of registration are required to upload their…",
+   "audio": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/sec-6069af2746a3.mp3",
+   "seconds": 39.4,
+   "meaning": "What this means for you: there is a filing or deadline involved. Note the date and assign the return so it is not missed."
+  },
   {
    "id": "sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers",
    "title": "SEC NIGERIA Grants Approvals To Digital Asset Exchanges And Other Virtual Asset Service Providers",
