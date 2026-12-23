@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-23",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-23",
+   "publishAt": "2026-12-23T10:30:00+01:00",
+   "createdAt": "2026-12-23T08:35:01+00:00",
+   "items": [
+    {
+     "id": "2c239cc5dd70",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Nigerian stocks gain N231.83 billion as market cap reclaims N220 trillion",
+     "summary": "The Nigerian stock market extended its gains on Tuesday, December 22, 2026, adding N231.83 billion in market value as gains in selected hospitality, industrial goods and banking stocks outweighed losses elsewhere.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/22/nigerian-stocks-gain-n231-83-billion-as-market-cap-reclaims-n220-trillion/"
+    },
+    {
+     "id": "98740336ae21",
+     "section": "local",
+     "source": "Leadership",
+     "title": "NMDPRA Plans Reconciliation Of Crude Delivered to Warri, Port Harcourt Refineries",
+     "summary": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has said it will meet with the Nigerian National Petroleum Company Limited and the Nigerian Upstream Petroleum Regulatory Authority to reconcile conflicting records on crude oil supplied to two state-owned refineries.",
+     "explain": null,
+     "link": "https://leadership.ng/nmdpra-plans-reconciliation-of-crude-delivered-to-warri-port-harcourt-refineries/"
+    },
+    {
+     "id": "8f29fb1737e3",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "SEC vows tougher sanctions for capital market violators in 2027",
+     "summary": "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/"
+    },
+    {
+     "id": "aa6b0838839d",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Budget Of Consolidation, Legacy And Sustainable Prosperity (II)",
+     "summary": "Agriculture and Livestock Development Agriculture remains central to Jigawa State’s economic diversification and job creation.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-budget-of-consolidation-legacy-and-sustainable-prosperity-ii/"
+    },
+    {
+     "id": "896ab0eb13ad",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Economic activity sustains expansion as PMI hits 54.6pts — CBN",
+     "summary": "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/economic-activity-sustains-expansion-as-pmi-hits-54-6pts-cbn/"
+    },
+    {
+     "id": "8fb30b9eaf38",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+     "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss"
+    },
+    {
+     "id": "6ece87378fe6",
+     "section": "world",
+     "source": "CNBC",
+     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+     "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+    },
+    {
+     "id": "b53651b3ae9e",
+     "section": "world",
+     "source": "Reuters",
+     "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Wednesday, the twenty-third of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Nigerian stocks gain N231.83 billion as market cap reclaims N220 trillion.",
+    "NMDPRA Plans Reconciliation Of Crude Delivered to Warri, Port Harcourt Refineries.",
+    "SEC vows tougher sanctions for capital market violators in 2027.",
+    "We begin at home.",
+    "The Nigerian stock market extended its gains on Tuesday, December 22, 2026, adding N231.83 billion in market value as gains in selected hospitality, industrial goods and banking stocks outweighed losses elsewhere.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has said it will meet with the Nigerian National Petroleum Company Limited and the Nigerian Upstream Petroleum Regulatory Authority to reconcile conflicting records on crude oil supplied to two state-owned refineries.",
+    "That's from Leadership.",
+    "Still in Nigeria.",
+    "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "Agriculture and Livestock Development Agriculture remains central to Jigawa State’s economic diversification and job creation.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
+    "That's from Vanguard.",
+    "Now, to the global economy.",
+    "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+    "That's from Al Jazeera.",
+    "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+    "That's from CNBC.",
+    "And finally.",
+    "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on.",
+    "That's from Reuters.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-23.mp3",
+    "seconds": 174.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-22",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 165.3,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-15",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-15",
-   "publishAt": "2026-12-15T10:30:00+01:00",
-   "createdAt": "2026-12-15T08:41:04+00:00",
-   "items": [
-    {
-     "id": "5ebedd83ecce",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "MDU Capital projects Naira appreciation to N1,230/$ in 2027",
-     "summary": "Forecasts 33% gain for NGX investors Warns of election related uncertainties By Babajide Komolafe MDU Capital Limited has projected appreciation of the Naira to N1,230 per dollar by December 2027, while investors in the Nigerian stock market could earn total returns of about 33 per cent, including dividends, The investment and financial advisory firm made …",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/mdu-capital-projects-naira-appreciation-to-n1230-in-2027/"
-    },
-    {
-     "id": "2f2a7b6f4842",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Oil prices rise again after reports of Houthi attacks on Saudi Arabia",
-     "summary": "Crude oil prices reversed their decline from last week, recouping some of those losses following fresh reports of attacks by the Yemeni Houthis on Saudi …",
-     "explain": null,
-     "link": "https://blueprint.ng/oil-prices-rise-again-after-reports-of-houthi-attacks-on-saudi-arabia/"
-    },
-    {
-     "id": "6f48ec263665",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Naira edges up to N1,397.25/$ ahead of November inflation data",
-     "summary": "The naira appreciated marginally against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Monday, December 14, 2026, closing at N1,397.25/$ ahead of the release of Nigeria’s November inflation data.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/15/naira-edges-up-to-n1397-25-ahead-of-november-inflation-data/"
-    },
-    {
-     "id": "a53228709f5d",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Naira Faces Fresh Pressure As Dollar Trades At ₦1,375 On Official Market",
-     "summary": "The naira opened the third trading week of December under pressure across the official and parallel foreign exchange markets on Monday, December 14, 2026, amid rising demand for dollars ahead of the festive season.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/naira-faces-fresh-pressure-as-dollar-trades-at-%e2%82%a61375-on-official-market/"
-    },
-    {
-     "id": "591b7324fc4d",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Capital market records stronger investor confidence, global recognition",
-     "summary": "The Nigerian Exchange Group (NGX Group) has highlighted improving investor confidence, market reforms, digitalisation and the introduction of international settlement standards as key developments strengthening …",
-     "explain": null,
-     "link": "https://blueprint.ng/capital-market-records-stronger-investor-confidence-global-recognition/"
-    },
-    {
-     "id": "b40846b33780",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Treasury yields steady as traders brace for wholesale inflation data",
-     "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
-    },
-    {
-     "id": "b6a21e79ea01",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-     "summary": "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
-    },
-    {
-     "id": "793b44b7e4a9",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Gold prices climb with US inflation data in focus",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Tuesday, the fifteenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "MDU Capital projects Naira appreciation to N1,230/$ in 2027.",
-    "Oil prices rise again after reports of Houthi attacks on Saudi Arabia.",
-    "Naira edges up to N1,397.25/$ ahead of November inflation data.",
-    "We begin at home.",
-    "Forecasts 33% gain for NGX investors Warns of election related uncertainties By Babajide Komolafe MDU Capital Limited has projected appreciation of the Naira to N1,230 per dollar by December 2027, while investors in the Nigerian stock market could earn total returns of about 33 per cent, including dividends, The investment and financial advisory firm made ….",
-    "That's from Vanguard.",
-    "Also at home.",
-    "Crude oil prices reversed their decline from last week, recouping some of those losses following fresh reports of attacks by the Yemeni Houthis on Saudi ….",
-    "That's from Blueprint.",
-    "Still in Nigeria.",
-    "The naira appreciated marginally against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Monday, December 14, 2026, closing at N1,397.25/$ ahead of the release of Nigeria’s November inflation data.",
-    "That's from Nairametrics.",
-    "In other business news.",
-    "The naira opened the third trading week of December under pressure across the official and parallel foreign exchange markets on Monday, December 14, 2026, amid rising demand for dollars ahead of the festive season.",
-    "That's from TVC News.",
-    "Elsewhere at home.",
-    "The Nigerian Exchange Group (NGX Group) has highlighted improving investor confidence, market reforms, digitalisation and the introduction of international settlement standards as key developments strengthening ….",
-    "That's from Blueprint.",
-    "Now, to the global economy.",
-    "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-    "That's from CNBC.",
-    "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
-    "That's from Al Jazeera.",
-    "And finally.",
-    "Gold prices climb with US inflation data in focus.",
-    "That's from Reuters.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-15.mp3",
-    "seconds": 173.2,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-22T14:42:05+00:00"
+ "updatedAt": "2026-12-23T08:36:34+00:00"
 }
