@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-24",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-24",
+   "publishAt": "2026-12-24T17:45:00+01:00",
+   "createdAt": "2026-12-24T14:41:19+00:00",
+   "items": [
+    {
+     "id": "b8f07987019c",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: ADC heads to Supreme Court, insists Atiku remains presidential candidate",
+     "summary": "The African Democratic Congress (ADC) has resolved to challenge the judgment of the Court of Appeal affirming the nullification of the Senator David Mark-led leadership …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-adc-heads-to-supreme-court-insists-atiku-remains-presidential-candidate/"
+    },
+    {
+     "id": "d7d6ce00fb0e",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027: Southeast business leaders, stakeholders back Gbajabiamila for Tinubu’s re-election",
+     "summary": "South-East business leaders, industrialists and political stakeholders have expressed support for President Bola Tinubu’s 2027 re-election bid following an engagement with the President’s Chief of …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-southeast-business-leaders-stakeholders-back-gbajabiamila-for-tinubus-re-election/"
+    },
+    {
+     "id": "6f5d85a05438",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Tinubu appoints five new permanent secretaries",
+     "summary": "Tinubu appoints five new permanent secretaries By Jide Olusola President Bola Tinubu has approved the appointment of five new permanent secretaries in the Federal Civil Service to fill vacancies across four states and the North-Central geopolitical zone.",
+     "explain": null,
+     "link": "https://dailytrust.com/tinubu-appoints-five-new-permanent-secretaries/"
+    },
+    {
+     "id": "635be343b724",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Fuel Subsidy Removal: Finance Minister Defends Tinubu’s Decision, Explains Economic Rationale",
+     "summary": "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/fuel-subsidy-removal-finance-minister-defends-tinubus-decision-explains-economic-rationale/"
+    },
+    {
+     "id": "d6f557d6dcda",
+     "section": "local",
+     "source": "Premium Times",
+     "title": "Inside the power struggle shaping Nasarawa’s 2027 governorship race",
+     "summary": "Developments in recent months suggest the rivalry is becoming increasingly hostile, with confrontations between supporters raising questions about the safety of political activities as the election approaches.",
+     "explain": null,
+     "link": "https://www.premiumtimesng.com/news/headlines/934501-inside-the-power-struggle-shaping-nasarawas-2027-governorship-race.html"
+    },
+    {
+     "id": "d5a6e78081e6",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "2027 Election: Atiku will defeat Tinubu outright — Kenneth Okonkwo",
+     "summary": "Comparing fuel and food prices before and during Tinubu’s administration, Okonkwo said the President’s economic policies had made life increasingly difficult for Nigerians.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/2027-election-atiku-will-defeat-tinubu-outright-kenneth-okonkwo/"
+    },
+    {
+     "id": "38ae1691e8ea",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Opposition parties and the burden of pre-election litigations",
+     "summary": "Disputes over party membership, primary elections and candidate eligibility threaten to weaken opposition parties ahead of Nigeria’s 2027 governorship elections.",
+     "explain": null,
+     "link": "https://dailytrust.com/opposition-parties-and-the-burden-of-pre-election-litigations/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Thursday, the twenty-fourth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027 elections: ADC heads to Supreme Court, insists Atiku remains presidential candidate.",
+    "2027: Southeast business leaders, stakeholders back Gbajabiamila for Tinubu’s re-election.",
+    "Tinubu appoints five new permanent secretaries.",
+    "We begin with this.",
+    "The African Democratic Congress (ADC) has resolved to challenge the judgment of the Court of Appeal affirming the nullification of the Senator David Mark-led leadership ….",
+    "That's from Blueprint.",
+    "In other news.",
+    "South-East business leaders, industrialists and political stakeholders have expressed support for President Bola Tinubu’s 2027 re-election bid following an engagement with the President’s Chief of ….",
+    "That's from Blueprint.",
+    "Also today.",
+    "Tinubu appoints five new permanent secretaries By Jide Olusola President Bola Tinubu has approved the appointment of five new permanent secretaries in the Federal Civil Service to fill vacancies across four states and the North-Central geopolitical zone.",
+    "That's from Daily Trust.",
+    "Elsewhere.",
+    "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
+    "That's from TVC News.",
+    "Meanwhile.",
+    "Developments in recent months suggest the rivalry is becoming increasingly hostile, with confrontations between supporters raising questions about the safety of political activities as the election approaches.",
+    "That's from Premium Times.",
+    "In another development.",
+    "Comparing fuel and food prices before and during Tinubu’s administration, Okonkwo said the President’s economic policies had made life increasingly difficult for Nigerians.",
+    "That's from Vanguard.",
+    "And finally.",
+    "Disputes over party membership, primary elections and candidate eligibility threaten to weaken opposition parties ahead of Nigeria’s 2027 governorship elections.",
+    "That's from Daily Trust.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-24.mp3",
+    "seconds": 156.6,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-24",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 178.8,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-16",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-16",
-   "publishAt": "2026-12-16T17:45:00+01:00",
-   "createdAt": "2026-12-16T14:41:03+00:00",
-   "items": [
-    {
-     "id": "6eff4379709b",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Tinubu has put Nigeria on global investment map, Yilwatda hails G20 engagement",
-     "summary": "The National Chairman of the All Progressives Congress (APC), Prof. Nentawe Goshwe Yilwatda, has commended President Bola Ahmed Tinubu for his participation at the 2026 …",
-     "explain": null,
-     "link": "https://blueprint.ng/tinubu-has-put-nigeria-on-global-investment-map-yilwatda-hails-g20-engagement/"
-    },
-    {
-     "id": "2027d7d2e8a2",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Military Airstrikes Neutralise Terrorists, Destroy Logistics Assets In Borno, Adamawa",
-     "summary": "The operations, carried out between December 13 and 15, 2026, targeted terrorist fighters, infrastructure and logistics assets across the North-East theatre.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/16/military-airstrikes-neutralise-terrorists-destroy-logistics-assets-in-borno-adamawa/"
-    },
-    {
-     "id": "b884cc844e80",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Ribadu Says 60–70% of Nigeria’s Security Challenges Addressed, Seeks Support For Tinubu In 2027",
-     "summary": "The National Security Adviser (NSA), Nuhu Ribadu, has said the Federal Government has addressed between 60 and 70 per cent of Nigeria’s security challenges, expressing confidence that the remaining problems would be tackled if President Bola Tinubu secures another term in 2027.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/ribadu-says-60-70-of-nigerias-security-challenges-addressed-seeks-support-for-tinubu-in-2027/"
-    },
-    {
-     "id": "1f54ee1ab6c2",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Olawepo-Hashim to INEC: Altered voters’ register must be displayed at polling units",
-     "summary": "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/olawepo-hashim-to-inec-altered-voters-register-must-be-displayed-at-polling-units/"
-    },
-    {
-     "id": "925658e10a7f",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Counterterrorism Centre Commends Gov Lawal’s Security Efforts In Zamfara",
-     "summary": "The National Counter Terrorism Centre has commended Governor Dauda Lawal’s kinetic and non-kinetic security efforts in Zamfara State.",
-     "explain": null,
-     "link": "https://dailytrust.com/counterterrorism-centre-commends-gov-lawals-security-efforts-in-zamfara/"
-    },
-    {
-     "id": "fa9377c2a0a8",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Tinubu Signs ₦66.45tn Appropriation Amendment Bill Into Law",
-     "summary": "President Bola Tinubu has assented to the Appropriation (Repeal and Enactment) Bill, 2026, authorising a total expenditure of ₦66.45 tn for the fiscal year ending March 31, 2027.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/tinubu-signs-%e2%82%a666-45tn-appropriation-amendment-bill-into-law/"
-    },
-    {
-     "id": "5dc4519e556c",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: Sule seeks unity of Mada nation, preaches support for APC candidates in Nasarawa",
-     "summary": "Governor Abdullahi Sule of Nasarawa state has sought for sustained unity among the Mada ethnic people, to ensure victory of All Progressives Congress (APC) candidates …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-sule-seeks-unity-of-mada-nation-preaches-support-for-apc-candidates-in-nasarawa/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Wednesday, the sixteenth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "Tinubu has put Nigeria on global investment map, Yilwatda hails G20 engagement.",
-    "Military Airstrikes Neutralise Terrorists, Destroy Logistics Assets In Borno, Adamawa.",
-    "Ribadu Says 60–70% of Nigeria’s Security Challenges Addressed, Seeks Support For Tinubu In 2027.",
-    "We begin with this.",
-    "The National Chairman of the All Progressives Congress (APC), Prof. Nentawe Goshwe Yilwatda, has commended President Bola Ahmed Tinubu for his participation at the 2026 ….",
-    "That's from Blueprint.",
-    "In other news.",
-    "The operations, carried out between December 13 and 15, 2026, targeted terrorist fighters, infrastructure and logistics assets across the North-East theatre.",
-    "That's from Channels TV.",
-    "Also today.",
-    "The National Security Adviser (NSA), Nuhu Ribadu, has said the Federal Government has addressed between 60 and 70 per cent of Nigeria’s security challenges, expressing confidence that the remaining problems would be tackled if President Bola Tinubu secures another term in 2027.",
-    "That's from TVC News.",
-    "Elsewhere.",
-    "Dr Gbenga Olawepo-Hashim, presidential candidate of the Accord Party, has urged the Independent National Electoral Commission (INEC) to display the altered voters’ register at polling units to enable eligible voters verify their details and raise objections where necessary.",
-    "That's from Vanguard.",
-    "Meanwhile.",
-    "The National Counter Terrorism Centre has commended Governor Dauda Lawal’s kinetic and non-kinetic security efforts in Zamfara State.",
-    "That's from Daily Trust.",
-    "In another development.",
-    "President Bola Tinubu has assented to the Appropriation (Repeal and Enactment) Bill, 2026, authorising a total expenditure of ₦66.45 tn for the fiscal year ending March 31, 2027.",
-    "That's from TVC News.",
-    "And finally.",
-    "Governor Abdullahi Sule of Nasarawa state has sought for sustained unity among the Mada ethnic people, to ensure victory of All Progressives Congress (APC) candidates ….",
-    "That's from Blueprint.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-16.mp3",
-    "seconds": 156.9,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-24T08:35:18+00:00"
+ "updatedAt": "2026-12-24T14:42:18+00:00"
 }
