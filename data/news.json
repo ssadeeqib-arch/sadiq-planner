@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-24",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-24",
+   "publishAt": "2026-12-24T10:30:00+01:00",
+   "createdAt": "2026-12-24T08:34:15+00:00",
+   "items": [
+    {
+     "id": "2365cbcf56ea",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 24, 2026",
+     "summary": "The Nigerian naira traded at ₦1,398.50 per dollar in early official market data on Thursday, December 24, 2026, showing slight movement as the foreign exchange market navigates heightened year-end festive demand.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-24-2026/"
+    },
+    {
+     "id": "d5345b216e8c",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Nigerian equities gain N219.28 billion as insurance and healthcare stocks lift market",
+     "summary": "Trading on the Nigerian Exchange Limited (NGX) ended on a positive note on Wednesday, December 23, 2026, as sustained investor demand lifted equity market capitalisation by N219.28 billion to close at N220.32 trillion.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/23/nigerian-equities-gain-n219-28-billion-as-insurance-and-healthcare-stocks-lift-market/"
+    },
+    {
+     "id": "e51daac67084",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "NASS set for hectic session as Tinubu presents 2027 budget",
+     "summary": "Both chambers of the National Assembly are set for a hectic session on Tuesday next week as President Bola Ahmed Tinubu presents 2027 budget proposals …",
+     "explain": null,
+     "link": "https://blueprint.ng/nass-set-for-hectic-session-as-tinubu-presents-2027-budget/"
+    },
+    {
+     "id": "896ab0eb13ad",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Economic activity sustains expansion as PMI hits 54.6pts — CBN",
+     "summary": "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/economic-activity-sustains-expansion-as-pmi-hits-54-6pts-cbn/"
+    },
+    {
+     "id": "eb00864d2e35",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Makinde Signs ₦1.115tn 2027 Budget Of Sustained Progress Into Law",
+     "summary": "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/23/makinde-signs-%e2%82%a61-115tn-2027-budget-of-sustained-progress-into-law/"
+    },
+    {
+     "id": "cc8edfd9924e",
+     "section": "world",
+     "source": "CNBC",
+     "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+     "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    },
+    {
+     "id": "4fcc0b4fcbc6",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Can India challenge China’s manufacturing dominance?",
+     "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss"
+    },
+    {
+     "id": "eed2883a2ff2",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Wall Street gains, oil dips after US inflation report",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Thursday, the twenty-fourth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Dollar to Naira exchange rate today, December 24, 2026.",
+    "Nigerian equities gain N219.28 billion as insurance and healthcare stocks lift market.",
+    "NASS set for hectic session as Tinubu presents 2027 budget.",
+    "We begin at home.",
+    "The Nigerian naira traded at ₦1,398.50 per dollar in early official market data on Thursday, December 24, 2026, showing slight movement as the foreign exchange market navigates heightened year-end festive demand.",
+    "That's from Vanguard.",
+    "Also at home.",
+    "Trading on the Nigerian Exchange Limited (NGX) ended on a positive note on Wednesday, December 23, 2026, as sustained investor demand lifted equity market capitalisation by N219.28 billion to close at N220.32 trillion.",
+    "That's from Nairametrics.",
+    "Still in Nigeria.",
+    "Both chambers of the National Assembly are set for a hectic session on Tuesday next week as President Bola Ahmed Tinubu presents 2027 budget proposals ….",
+    "That's from Blueprint.",
+    "In other business news.",
+    "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
+    "That's from Channels TV.",
+    "Now, to the global economy.",
+    "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+    "That's from CNBC.",
+    "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Wall Street gains, oil dips after US inflation report.",
+    "That's from Reuters.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-24.mp3",
+    "seconds": 169.0,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-23",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 156.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-16",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-16",
-   "publishAt": "2026-12-16T10:30:00+01:00",
-   "createdAt": "2026-12-16T08:41:17+00:00",
-   "items": [
-    {
-     "id": "f02a4b9e54ee",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Collect taxes without crippling manufacturers — Rewane charges FG",
-     "summary": "Chief Executive Officer, Financial Derivatives Company Ltd, Bismarck Rewane, has urged the Federal Government to collect the taxes it needs without weakening manufacturers, warning that excessive taxation could undermine investment and economic growth.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/collect-taxes-without-crippling-manufacturers-rewane-charges-fg/"
-    },
-    {
-     "id": "1d06b0108335",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Tax manufacturers without stifling growth, Rewane tasks FG",
-     "summary": "Leading economist and financial analyst, Bismarck Rewane, has urged the Federal Government to streamline tax collection and avoid imposing additional burdens on manufacturers, warning that excessive taxation could undermine industrial growth and investment.",
-     "explain": null,
-     "link": "https://dailytrust.com/tax-manufacturers-without-stifling-growth-rewane-tasks-fg/"
-    },
-    {
-     "id": "e823d7e23990",
-     "section": "local",
-     "source": "TVC News",
-     "title": "NUPRC Denies Allocating Crude Oil To Non-Operational Port Harcourt Refinery",
-     "summary": "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) has denied allocating crude oil to the Port Harcourt Refinery after its shutdown in May 2025, dismissing reports suggesting that the facility received 4.58 million barrels despite being non-operational.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/nuprc-denies-allocating-crude-oil-to-non-operational-port-harcourt-refinery/"
-    },
-    {
-     "id": "e39114dcb03e",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Naira tumbles to N1,405/$, lowest level in nine months",
-     "summary": "The naira depreciated against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Tuesday, December 15, 2026, closing at N1,405/$, its weakest closing level since March 9, 2026.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/16/naira-tumbles-to-n1405-lowest-level-in-nine-months/"
-    },
-    {
-     "id": "d93b3bc4a91f",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar to Naira exchange rate today, December 16, 2026",
-     "summary": "The Nigerian naira opened trading on Wednesday, December 16, 2026, under sustained seasonal pressure across both the official Nigerian Foreign Exchange Market (NFEM) and the parallel market as year-end foreign currency demand continues to build.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-16-2026/"
-    },
-    {
-     "id": "549d9d3b3cd4",
-     "section": "world",
-     "source": "CNBC",
-     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-     "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
-    },
-    {
-     "id": "cd62463176ce",
-     "section": "world",
-     "source": "BBC News",
-     "title": "UK inflation rate remains at 3.6%",
-     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "46e1a2e34523",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-     "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Wednesday, the sixteenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Collect taxes without crippling manufacturers — Rewane charges FG.",
-    "Tax manufacturers without stifling growth, Rewane tasks FG.",
-    "NUPRC Denies Allocating Crude Oil To Non-Operational Port Harcourt Refinery.",
-    "We begin at home.",
-    "Chief Executive Officer, Financial Derivatives Company Ltd, Bismarck Rewane, has urged the Federal Government to collect the taxes it needs without weakening manufacturers, warning that excessive taxation could undermine investment and economic growth.",
-    "That's from Vanguard.",
-    "Also at home.",
-    "Leading economist and financial analyst, Bismarck Rewane, has urged the Federal Government to streamline tax collection and avoid imposing additional burdens on manufacturers, warning that excessive taxation could undermine industrial growth and investment.",
-    "That's from Daily Trust.",
-    "Still in Nigeria.",
-    "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) has denied allocating crude oil to the Port Harcourt Refinery after its shutdown in May 2025, dismissing reports suggesting that the facility received 4.58 million barrels despite being non-operational.",
-    "That's from TVC News.",
-    "In other business news.",
-    "The naira depreciated against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Tuesday, December 15, 2026, closing at N1,405/$, its weakest closing level since March 9, 2026.",
-    "That's from Nairametrics.",
-    "Elsewhere at home.",
-    "The Nigerian naira opened trading on Wednesday, December 16, 2026, under sustained seasonal pressure across both the official Nigerian Foreign Exchange Market (NFEM) and the parallel market as year-end foreign currency demand continues to build.",
-    "That's from Vanguard.",
-    "Now, to the global economy.",
-    "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-    "That's from CNBC.",
-    "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "That's from BBC News.",
-    "And finally.",
-    "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
-    "That's from Al Jazeera.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-16.mp3",
-    "seconds": 174.0,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-23T14:42:26+00:00"
+ "updatedAt": "2026-12-24T08:35:18+00:00"
 }
