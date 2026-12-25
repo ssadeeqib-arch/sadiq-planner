@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-25",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-25",
+   "publishAt": "2026-12-25T17:45:00+01:00",
+   "createdAt": "2026-12-25T14:41:13+00:00",
+   "items": [
+    {
+     "id": "8b1261337441",
+     "section": "local",
+     "source": "TVC News",
+     "title": "ADC Crisis: Keyamo Says Party May Be Unable To Upload Polling Agents, Sign Election Results",
+     "summary": "Minister of Aviation and Aerospace Development, Festus Keyamo, has warned that the African Democratic Congress (ADC) faces serious legal and organisational challenges ahead of the 2027 general elections, following a Court of Appeal judgment on its leadership dispute.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/adc-crisis-keyamo-says-party-may-be-unable-to-upload-polling-agents-sign-election-results/"
+    },
+    {
+     "id": "d12ab6af61ca",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Opposition threatens mass protests",
+     "summary": "Different reactions have continued to trail Wednesday’s judgement on the leadership of the African Democratic Congress (ADC), and the recent scrutiny focused on the presidential candidate of the Nigeria Democratic Congress (ADC), Peter Obi, with the coalition of opposition parties threatening to mobilise Nigerians for a peaceful nationwide protest if they are not given the …",
+     "explain": null,
+     "link": "https://dailytrust.com/opposition-threatens-mass-protests/"
+    },
+    {
+     "id": "1d9f6513fd09",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Tinubu, governors’ Christmas message",
+     "summary": "President Bola Ahmed Tinubu and several governors have extended their felicitations to Christians on the occasion of Christmas.",
+     "explain": null,
+     "link": "https://dailytrust.com/tinubu-governors-christmas-message/"
+    },
+    {
+     "id": "ecefe738d264",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: APC Reschedules North East Town Hall, Mobilisation Rally for Tinubu to Dec 30",
+     "summary": "The Parliamentary Mobilisation Directorate (North East Zone) of the All Progressives Congress (APC) Presidential Campaign Council has rescheduled its North East Zonal Town Hall Meeting and Mobilisation Rally for the re-election of President Bola Ahmed Tinubu to Tuesday, December 30, 2026.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-apc-reschedules-north-east-town-hall-mobilisation-rally-for-tinubu-to-dec-30/"
+    },
+    {
+     "id": "6850164b27bc",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Christmas: Adamawa Bishop Urges FG To Strengthen Border Security After Attacks",
+     "summary": "The Bishop of Yola Diocese, Most Reverend Stephen Mamza, has urged the Federal Government to strengthen security along Nigeria’s borders, particularly around vulnerable communities in Gombi, Hong and Madagali Local Government Areas of Adamawa State, following recent attacks.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/christmas-adamawa-bishop-urges-fg-to-strengthen-border-security-after-attacks/"
+    },
+    {
+     "id": "a7a7a4803f62",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Aliyu knocks opposition, says Tinubu not anti-North",
+     "summary": "Sokoto State Governor, Dr Ahmed Aliyu, has dismissed opposition claims that President Bola Ahmed Tinubu is anti-North, describing the allegation as false, misleading and an …",
+     "explain": null,
+     "link": "https://blueprint.ng/aliyu-knocks-opposition-says-tinubu-not-anti-north/"
+    },
+    {
+     "id": "ffd49829205c",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Sowore Calls Peter Obi ‘Packaged Fraud’, Compares Him To Tinubu, Atiku",
+     "summary": "The presidential candidate of the African Action Congress (AAC), Omoyele Sowore, has described his counterpart from the Nigeria Democratic Congress (NDC), Peter Obi, as a “packaged fraud.” Sowore accused Obi of failing to adequately respond to allegations questioning his integrity, insisting that the former Anambra State governor was no different from President Bola Tinubu …",
+     "explain": null,
+     "link": "https://leadership.ng/sowore-calls-peter-obi-packaged-fraud-compares-him-to-tinubu-atiku/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Friday, the twenty-fifth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "ADC Crisis: Keyamo Says Party May Be Unable To Upload Polling Agents, Sign Election Results.",
+    "Opposition threatens mass protests.",
+    "Tinubu, governors’ Christmas message.",
+    "We begin with this.",
+    "Minister of Aviation and Aerospace Development, Festus Keyamo, has warned that the African Democratic Congress (ADC) faces serious legal and organisational challenges ahead of the 2027 general elections, following a Court of Appeal judgment on its leadership dispute.",
+    "That's from TVC News.",
+    "In other news.",
+    "Different reactions have continued to trail Wednesday’s judgement on the leadership of the African Democratic Congress (ADC), and the recent scrutiny focused on the presidential candidate of the Nigeria Democratic Congress (ADC), Peter Obi, with the coalition of opposition parties threatening to mobilise Nigerians for a peaceful nationwide protest if they are not given the ….",
+    "That's from Daily Trust.",
+    "Also today.",
+    "President Bola Ahmed Tinubu and several governors have extended their felicitations to Christians on the occasion of Christmas.",
+    "That's from Daily Trust.",
+    "Elsewhere.",
+    "The Parliamentary Mobilisation Directorate (North East Zone) of the All Progressives Congress (APC) Presidential Campaign Council has rescheduled its North East Zonal Town Hall Meeting and Mobilisation Rally for the re-election of President Bola Ahmed Tinubu to Tuesday, December 30, 2026.",
+    "That's from Leadership.",
+    "Meanwhile.",
+    "The Bishop of Yola Diocese, Most Reverend Stephen Mamza, has urged the Federal Government to strengthen security along Nigeria’s borders, particularly around vulnerable communities in Gombi, Hong and Madagali Local Government Areas of Adamawa State, following recent attacks.",
+    "That's from TVC News.",
+    "In another development.",
+    "Sokoto State Governor, Dr Ahmed Aliyu, has dismissed opposition claims that President Bola Ahmed Tinubu is anti-North, describing the allegation as false, misleading and an ….",
+    "That's from Blueprint.",
+    "And finally.",
+    "The presidential candidate of the African Action Congress (AAC), Omoyele Sowore, has described his counterpart from the Nigeria Democratic Congress (NDC), Peter Obi, as a “packaged fraud.” Sowore accused Obi of failing to adequately respond to allegations questioning his integrity, insisting that the former Anambra State governor was no different from President Bola Tinubu ….",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-25.mp3",
+    "seconds": 174.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-25",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 161.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-17",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-17",
-   "publishAt": "2026-12-17T17:45:00+01:00",
-   "createdAt": "2026-12-17T14:41:14+00:00",
-   "items": [
-    {
-     "id": "3e6e8fcdd1db",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Olawepo-Hashim Unveils Presidential Manifesto, Targets 50,000MW In 3 Years",
-     "summary": "The presidential candidate of the Accord Party, Dr Gbenga Olawepo-Hashim, has unveiled an ambitious presidential manifesto promising to increase Nigeria’s electricity generation capacity to 50,000 megawatts within three years if elected president in the January 16, 2027 presidential election.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-presidential-manifesto/"
-    },
-    {
-     "id": "861a81205978",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Court Vacates Order Restraining INEC From Recognising Gwarzo As Kano NDC Governorship Candidate",
-     "summary": "The dispute followed the omission of Gwarzo’s name from INEC’s final list of candidates for the 2027 governorship election in Kano.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/17/court-vacates-order-restraining-inec-from-recognising-gwarzo-as-kano-ndc-governorship-candidate/"
-    },
-    {
-     "id": "17943189801a",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Tinubu felicitates Senator Araraume at 68, salutes contributions to Imo, Nigeria",
-     "summary": "President Bola Ahmed Tinubu has congratulated Senator Ifeanyi Godwin Araraume on his 68th birthday.",
-     "explain": null,
-     "link": "https://blueprint.ng/tinubu-felicitates-senator-araraume-at-68-salutes-contributions-to-imo-nigeria/"
-    },
-    {
-     "id": "83f13995c833",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Court dismisses suit seeking to remove ADP presidential candidate",
-     "summary": "The Federal High Court in Abuja has dismissed a suit seeking to remove Ambassador Aliyu Bin Abbas as the presidential candidate of the Action Democratic Party (ADP) for the 2027 general elections.",
-     "explain": null,
-     "link": "https://dailytrust.com/court-dismisses-suit-seeking-to-remove-adp-presidential-candidate/"
-    },
-    {
-     "id": "4d8fe58e034f",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Shettima announces Babangida Aliyu’s defection to APC",
-     "summary": "Vice-President Kashim Shettima has announced the defection of former Niger state Governor, Dr Mu’azu Babangida Aliyu, to the All Progressives Congress (APC) at the party’s presidential campaign rally in Minna.",
-     "explain": null,
-     "link": "https://dailytrust.com/shettima-announces-babangida-aliyus-defection-to-apc/"
-    },
-    {
-     "id": "b77337df40b8",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Adamawa Records 2.43 Million Registered Voters Ahead Of 2027 Elections, Says INEC",
-     "summary": "The Independent National Electoral Commission (INEC) says Adamawa State has recorded 2,431,146 registered voters as of October 2026, as preparations intensify for the 2027 General Elections.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/adamawa-records-2-43-million-registered-voters-ahead-of-2027-elections-says-inec/"
-    },
-    {
-     "id": "d7a61b2e8ae1",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Bago, Oshiomhole Say Niger Is APC Stronghold",
-     "summary": "The Deputy Director-General (Operations) of the All Progressives Congress (APC) Presidential Campaign Council, Senator Adams Oshiomhole, has said the people of Niger state are united in their support for President Bola Tinubu’s re-election bid and the return of Governor Mohammed Umaru Bago for another term.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-bago-oshiomhole-say-niger-is-apc-stronghold/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Thursday, the seventeenth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027: Olawepo-Hashim Unveils Presidential Manifesto, Targets 50,000MW In 3 Years.",
-    "Court Vacates Order Restraining INEC From Recognising Gwarzo As Kano NDC Governorship Candidate.",
-    "Tinubu felicitates Senator Araraume at 68, salutes contributions to Imo, Nigeria.",
-    "We begin with this.",
-    "The presidential candidate of the Accord Party, Dr Gbenga Olawepo-Hashim, has unveiled an ambitious presidential manifesto promising to increase Nigeria’s electricity generation capacity to 50,000 megawatts within three years if elected president in the January 16, 2027 presidential election.",
-    "That's from Leadership.",
-    "In other news.",
-    "The dispute followed the omission of Gwarzo’s name from INEC’s final list of candidates for the 2027 governorship election in Kano.",
-    "That's from Channels TV.",
-    "Also today.",
-    "President Bola Ahmed Tinubu has congratulated Senator Ifeanyi Godwin Araraume on his 68th birthday.",
-    "That's from Blueprint.",
-    "Elsewhere.",
-    "The Federal High Court in Abuja has dismissed a suit seeking to remove Ambassador Aliyu Bin Abbas as the presidential candidate of the Action Democratic Party (ADP) for the 2027 general elections.",
-    "That's from Daily Trust.",
-    "Meanwhile.",
-    "Vice-President Kashim Shettima has announced the defection of former Niger state Governor, Dr Mu’azu Babangida Aliyu, to the All Progressives Congress (APC) at the party’s presidential campaign rally in Minna.",
-    "That's from Daily Trust.",
-    "In another development.",
-    "The Independent National Electoral Commission (INEC) says Adamawa State has recorded 2,431,146 registered voters as of October 2026, as preparations intensify for the 2027 General Elections.",
-    "That's from TVC News.",
-    "And finally.",
-    "The Deputy Director-General (Operations) of the All Progressives Congress (APC) Presidential Campaign Council, Senator Adams Oshiomhole, has said the people of Niger state are united in their support for President Bola Tinubu’s re-election bid and the return of Governor Mohammed Umaru Bago for another term.",
-    "That's from Leadership.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-17.mp3",
-    "seconds": 163.9,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-25T08:41:53+00:00"
+ "updatedAt": "2026-12-25T14:42:48+00:00"
 }
