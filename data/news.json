@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-25",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-25",
+   "publishAt": "2026-12-25T10:30:00+01:00",
+   "createdAt": "2026-12-25T08:41:05+00:00",
+   "items": [
+    {
+     "id": "e66d85d309b6",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Manufacturers seek lower interest rates, N1trn fund to drive 2027 growth",
+     "summary": "By Yinka Kolawole The Manufacturers Association of Nigeria (MAN) has projected improved manufacturing performance in 2027, targeting growth of between 3.9 and five per cent and capacity utilisation of 62 to 64 per cent, while calling for lower interest rates, cheaper energy and the immediate release of the N1 trillion Manufacturing Stabilisation Fund.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/manufacturers-seek-lower-interest-rates-n1trn-fund-to-drive-2027-growth-2/"
+    },
+    {
+     "id": "8f1f4f9b5559",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "MAN projects naira at N1,380–N1,420/$ in 2027, warns of slide to N1,600/$",
+     "summary": "The Manufacturers Association of Nigeria (MAN) has projected that the naira will exchange between N1,380 and N1,420 to the dollar in 2027 under its base-case scenario, while warning that election-related capital flight and declining oil receipts could push the currency to as weak as N1,600/$.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/25/man-projects-naira-at-n1380-n1420-in-2027-warns-of-slide-to-n1600/"
+    },
+    {
+     "id": "d0c6cba60167",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 25, 2026",
+     "summary": "The Nigerian naira enters the Christmas holiday holding near N1,393.41 per US dollar in official market tracking, reflecting a slight rebound from mid-week pressure, even as street-level rates in the parallel market remain significantly wider.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-25-2026/"
+    },
+    {
+     "id": "635be343b724",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Fuel Subsidy Removal: Finance Minister Defends Tinubu’s Decision, Explains Economic Rationale",
+     "summary": "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/fuel-subsidy-removal-finance-minister-defends-tinubus-decision-explains-economic-rationale/"
+    },
+    {
+     "id": "85e329cc6bd0",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Delta Flight Slides Off Taxiway At Minneapolis Airport, Disrupts Christmas Eve Travel",
+     "summary": "A Seattle-bound Delta Air Lines flight has slid off a taxiway at Minneapolis–St. Paul International Airport in the United States, prompting an aviation safety response and disrupting Christmas Eve travel.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/delta-flight-slides-off-taxiway-at-minneapolis-airport-disrupts-christmas-eve-travel/"
+    },
+    {
+     "id": "62b05cd0641b",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+     "summary": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    },
+    {
+     "id": "a13068853f50",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+     "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss"
+    },
+    {
+     "id": "e8764ae6baf4",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Friday, the twenty-fifth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Manufacturers seek lower interest rates, N1trn fund to drive 2027 growth.",
+    "MAN projects naira at N1,380–N1,420/$ in 2027, warns of slide to N1,600/$.",
+    "Dollar to Naira exchange rate today, December 25, 2026.",
+    "We begin at home.",
+    "By Yinka Kolawole The Manufacturers Association of Nigeria (MAN) has projected improved manufacturing performance in 2027, targeting growth of between 3.9 and five per cent and capacity utilisation of 62 to 64 per cent, while calling for lower interest rates, cheaper energy and the immediate release of the N1 trillion Manufacturing Stabilisation Fund.",
+    "That's from Vanguard.",
+    "Also at home.",
+    "The Manufacturers Association of Nigeria (MAN) has projected that the naira will exchange between N1,380 and N1,420 to the dollar in 2027 under its base-case scenario, while warning that election-related capital flight and declining oil receipts could push the currency to as weak as N1,600/$.",
+    "That's from Nairametrics.",
+    "Still in Nigeria.",
+    "The Nigerian naira enters the Christmas holiday holding near N1,393.41 per US dollar in official market tracking, reflecting a slight rebound from mid-week pressure, even as street-level rates in the parallel market remain significantly wider.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
+    "That's from TVC News.",
+    "Elsewhere at home.",
+    "A Seattle-bound Delta Air Lines flight has slid off a taxiway at Minneapolis–St. Paul International Airport in the United States, prompting an aviation safety response and disrupting Christmas Eve travel.",
+    "That's from TVC News.",
+    "Now, to the global economy.",
+    "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy.",
+    "That's from CNBC.",
+    "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Oil steady as Iran fears ease; crude set for 40% annual gain.",
+    "That's from Reuters.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-25.mp3",
+    "seconds": 192.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-24",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 163.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-17",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-17",
-   "publishAt": "2026-12-17T10:30:00+01:00",
-   "createdAt": "2026-12-17T08:41:21+00:00",
-   "items": [
-    {
-     "id": "6a53fc4058e1",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "IMF warns fiscal pressures could undermine monetary policy and inflation control in Africa",
-     "summary": "The International Monetary Fund (IMF) has warned that rising government financing needs and excessive reliance on central bank funding could weaken monetary policy effectiveness and complicate efforts to control inflation across Sub-Saharan Africa.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/17/imf-warns-fiscal-pressures-could-undermine-monetary-policy-and-inflation-control-in-africa/"
-    },
-    {
-     "id": "b4326b3f7bfb",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar to Naira exchange rate today, December 17, 2026",
-     "summary": "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-17-2026/"
-    },
-    {
-     "id": "b31d80bdf062",
-     "section": "local",
-     "source": "BusinessDay",
-     "title": "Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%",
-     "summary": "The African Export-Import Bank (Afreximbank), Dangote Refinery, and two investment firms have unveiled a new fuel financing facility designed to read more Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%",
-     "explain": null,
-     "link": "https://businessday.ng/companies/article/afreximbank-dangote-refinery-others-unveil-fuel-facility-to-cut-africas-fx-demand-by-75/"
-    },
-    {
-     "id": "f02a4b9e54ee",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Collect taxes without crippling manufacturers- Rewane charges FG",
-     "summary": "By Babajide Komolafe Chief Executive Officer, Financial Derivatives Company Ltd, Bismarck Rewane, has urged the Federal Government to collect the taxes it needs without weakening manufacturers, warning that excessive taxation could undermine investment and economic growth.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/collect-taxes-without-crippling-manufacturers-rewane-charges-fg/"
-    },
-    {
-     "id": "d06fbb2c2126",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "[VIDEO] NNPCL-Chinese Refinery Deal: We Shouldn’t Be Rent Collectors With National Assets — Agbon",
-     "summary": "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/16/video-nnpcl-chinese-refinery-deal-we-shouldnt-be-rent-collectors-with-national-assets-agbon/"
-    },
-    {
-     "id": "e4204aac6d9a",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Asian stocks rally as AI trades roar back, central banks loom",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
-    },
-    {
-     "id": "ee3c01f30cd3",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-     "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
-    },
-    {
-     "id": "cd62463176ce",
-     "section": "world",
-     "source": "BBC News",
-     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Thursday, the seventeenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "IMF warns fiscal pressures could undermine monetary policy and inflation control in Africa.",
-    "Dollar to Naira exchange rate today, December 17, 2026.",
-    "Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%.",
-    "We begin at home.",
-    "The International Monetary Fund (IMF) has warned that rising government financing needs and excessive reliance on central bank funding could weaken monetary policy effectiveness and complicate efforts to control inflation across Sub-Saharan Africa.",
-    "That's from Nairametrics.",
-    "Also at home.",
-    "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
-    "That's from Vanguard.",
-    "Still in Nigeria.",
-    "The African Export-Import Bank (Afreximbank), Dangote Refinery, and two investment firms have unveiled a new fuel financing facility designed to read more Afreximbank, Dangote refinery, others unveil fuel facility to cut Africa’s FX demand by 75%.",
-    "That's from BusinessDay.",
-    "In other business news.",
-    "By Babajide Komolafe Chief Executive Officer, Financial Derivatives Company Ltd, Bismarck Rewane, has urged the Federal Government to collect the taxes it needs without weakening manufacturers, warning that excessive taxation could undermine investment and economic growth.",
-    "That's from Vanguard.",
-    "Elsewhere at home.",
-    "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
-    "That's from Channels TV.",
-    "Now, to the global economy.",
-    "Asian stocks rally as AI trades roar back, central banks loom.",
-    "That's from Reuters.",
-    "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-    "That's from CNBC.",
-    "And finally.",
-    "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "That's from BBC News.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-17.mp3",
-    "seconds": 178.8,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-24T14:42:18+00:00"
+ "updatedAt": "2026-12-25T08:41:53+00:00"
 }
