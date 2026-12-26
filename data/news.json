@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-26",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-26",
+   "publishAt": "2026-12-26T17:45:00+01:00",
+   "createdAt": "2026-12-26T14:41:29+00:00",
+   "items": [
+    {
+     "id": "899e42d5349e",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2023 Presidency: “How Tinubu Defeated Me In APC Presidential Primaries” — Amaechi",
+     "summary": "Former Minister of Transportation and African Democratic Congress (ADC) vice-presidential candidate, Rotimi Amaechi, has blamed his defeat by President Bola Tinubu at the 2022 All Progressives Congress (APC) presidential primary on his decision to trust former President Muhammadu Buhari’s promise to endorse him.",
+     "explain": null,
+     "link": "https://leadership.ng/2023-presidency-how-tinubu-defeated-me-in-apc-presidential-primaries-amaechi/"
+    },
+    {
+     "id": "76cc9df1a596",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027: Amupitan tasks INEC staff on credible, transparent elections",
+     "summary": "With 22 days to the 2027 presidential and National Assembly elections, the Chairman of the Independent National Electoral Commission (INEC), Prof.",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-amupitan-tasks-inec-staff-on-credible-transparent-elections/"
+    },
+    {
+     "id": "19adefeda6e4",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Atiku demands immediate release of ADC Kebbi senatorial candidate, Mera",
+     "summary": "Former Vice-President Atiku Abubakar has demanded the immediate release of retired Deputy Comptroller-General of Customs, Ibrahim Mohammed Mera, the African Democratic Congress (ADC) senatorial candidate …",
+     "explain": null,
+     "link": "https://blueprint.ng/atiku-demands-immediate-release-of-adc-kebbi-senatorial-candidate-mera/"
+    },
+    {
+     "id": "52ac42025f3c",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Calabar Stampede: Tinubu, APC Must Be Held Responsible – ADC-PCC",
+     "summary": "The African Democratic Congress Presidential Campaign Council (ADC-PCC) has said President Bola Tinubu and the All Progressives Congress (APC) must be held responsible for the worsening economic hardship and hunger in the country, which it said contributed to the desperation that led to the Calabar stampede that claimed 19 lives.",
+     "explain": null,
+     "link": "https://leadership.ng/calabar-stampede-tinubu-apc-must-be-held-responsible-adc-pcc/"
+    },
+    {
+     "id": "81952fdccb76",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Celebrates Former Speaker Dogara On 58th Birthday",
+     "summary": "President Bola Tinubu has congratulated former Speaker of the House of Representatives, Yakubu Dogara, on his birthday, commending his contributions to legislative development, democratic governance and national unity.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-celebrates-former-speaker-dogara-on-58th-birthday/"
+    },
+    {
+     "id": "70e745644434",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Gives Islamic Teachers N850m, Supports 3,000 Almajirai",
+     "summary": "The National Commission for Almajiri and Out-of-School Children Education says 850 Islamic teachers, known as Alaramma, have received N850m in financial support from the Federal Government, while more than 3,000 Almajiri children are benefiting from educational and vocational skills programmes under President Bola Tinubu’s administration.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-gives-islamic-teachers-n850m-supports-3000-almajirai/"
+    },
+    {
+     "id": "7a9ee0674443",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "2027: Abia PDP, APGA adopt APC’s Kalu, Tinubu as sole candidates",
+     "summary": "The development means Kalu, who is seeking re-election on the APC platform, has secured endorsements from political parties that would ordinarily field candidates against him.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/2027-abia-pdp-apga-adopt-apcs-kalu-tinubu-as-sole-candidates/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Saturday, the twenty-sixth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2023 Presidency: “How Tinubu Defeated Me In APC Presidential Primaries” — Amaechi.",
+    "2027: Amupitan tasks INEC staff on credible, transparent elections.",
+    "Atiku demands immediate release of ADC Kebbi senatorial candidate, Mera.",
+    "We begin with this.",
+    "Former Minister of Transportation and African Democratic Congress (ADC) vice-presidential candidate, Rotimi Amaechi, has blamed his defeat by President Bola Tinubu at the 2022 All Progressives Congress (APC) presidential primary on his decision to trust former President Muhammadu Buhari’s promise to endorse him.",
+    "That's from Leadership.",
+    "In other news.",
+    "With 22 days to the 2027 presidential and National Assembly elections, the Chairman of the Independent National Electoral Commission (INEC), Prof.",
+    "That's from Blueprint.",
+    "Also today.",
+    "Former Vice-President Atiku Abubakar has demanded the immediate release of retired Deputy Comptroller-General of Customs, Ibrahim Mohammed Mera, the African Democratic Congress (ADC) senatorial candidate ….",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "The African Democratic Congress Presidential Campaign Council (ADC-PCC) has said President Bola Tinubu and the All Progressives Congress (APC) must be held responsible for the worsening economic hardship and hunger in the country, which it said contributed to the desperation that led to the Calabar stampede that claimed 19 lives.",
+    "That's from Leadership.",
+    "Meanwhile.",
+    "President Bola Tinubu has congratulated former Speaker of the House of Representatives, Yakubu Dogara, on his birthday, commending his contributions to legislative development, democratic governance and national unity.",
+    "That's from TVC News.",
+    "In another development.",
+    "The National Commission for Almajiri and Out-of-School Children Education says 850 Islamic teachers, known as Alaramma, have received N850m in financial support from the Federal Government, while more than 3,000 Almajiri children are benefiting from educational and vocational skills programmes under President Bola Tinubu’s administration.",
+    "That's from TVC News.",
+    "And finally.",
+    "The development means Kalu, who is seeking re-election on the APC platform, has secured endorsements from political parties that would ordinarily field candidates against him.",
+    "That's from Vanguard.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-26.mp3",
+    "seconds": 172.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-26",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 170.7,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-18",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-18",
-   "publishAt": "2026-12-18T17:45:00+01:00",
-   "createdAt": "2026-12-18T14:41:08+00:00",
-   "items": [
-    {
-     "id": "00339e173de4",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: Why Mustapha Abdullahi is supporting Tinubu’s re-election bid – Report",
-     "summary": "The argument for continuity in government has become part of the political conversation ahead of the 2027 general elections, with supporters of President Bola Ahmed …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-why-mustapha-abdullahi-is-supporting-tinubus-re-election-bid-report/"
-    },
-    {
-     "id": "134ab6766200",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "Appeal court upholds judgement barring Ondo governor from seeking second term",
-     "summary": "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit.",
-     "explain": null,
-     "link": "https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html"
-    },
-    {
-     "id": "3541940104e8",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Supreme Court clears NDC for 2027 polls, upholds party’s registration",
-     "summary": "The Supreme Court has upheld the registration of the Nigeria Democratic Congress (NDC) as a political party, clearing the way for its participation in the …",
-     "explain": null,
-     "link": "https://blueprint.ng/supreme-court-clears-ndc-for-2027-polls-upholds-partys-registration/"
-    },
-    {
-     "id": "7e804fd43e05",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Appeal Court Declares Governor Aiyedatiwa Ineligible For Re-Election",
-     "summary": "The appellate court held that Sections 137(3) and 182(3) of the 1999 Constitution, as amended, foreclosed the governor from seeking re-election.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/18/appeal-court-declares-governor-aiyedatiwa-ineligible-for-re-election/"
-    },
-    {
-     "id": "fbecfaae8357",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Imo West: Okorocha files 12 grounds of appeal at Supreme Court",
-     "summary": "A former governor of Imo State, Rochas Okorocha, has lodged a 12-ground appeal before the Supreme Court to challenge his removal as the candidate of the All Progressives Congress (APC) for the Imo West Senatorial election scheduled for January 16, 2027.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/imo-west-okorocha-files-12-grounds-of-appeal-at-supreme-court/"
-    },
-    {
-     "id": "8c0ef71a4d0f",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Wike Urges Rivers CAN Leaders To Back Tinubu’s Re-election",
-     "summary": "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has called on Christian leaders in Rivers State to support President Bola Ahmed Tinubu’s re-election bid in 2027, insisting that a second term would enable the administration to consolidate its economic and infrastructural reforms.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-wike-urges-rivers-can-leaders-to-back-tinubus-re-election/"
-    },
-    {
-     "id": "012f9e25cb08",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Tinubu’s Reforms Attract N1.3trn MTN Investment – Shettima",
-     "summary": "Vice President Kashim Shettima has reaffirmed the Federal Government’s commitment to sustaining its economic reforms, strengthening market stability and creating a conducive environment for private sector investments in Nigeria.",
-     "explain": null,
-     "link": "https://leadership.ng/tinubus-reforms-attract-n1-3trn-mtn-investment-shettima/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Friday, the eighteenth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027 elections: Why Mustapha Abdullahi is supporting Tinubu’s re-election bid – Report.",
-    "Appeal court upholds judgement barring Ondo governor from seeking second term.",
-    "Supreme Court clears NDC for 2027 polls, upholds party’s registration.",
-    "We begin with this.",
-    "The argument for continuity in government has become part of the political conversation ahead of the 2027 general elections, with supporters of President Bola Ahmed ….",
-    "That's from Blueprint.",
-    "In other news.",
-    "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit.",
-    "That's from Premium Times.",
-    "Also today.",
-    "The Supreme Court has upheld the registration of the Nigeria Democratic Congress (NDC) as a political party, clearing the way for its participation in the ….",
-    "That's from Blueprint.",
-    "Elsewhere.",
-    "The appellate court held that Sections 137(3) and 182(3) of the 1999 Constitution, as amended, foreclosed the governor from seeking re-election.",
-    "That's from Channels TV.",
-    "Meanwhile.",
-    "A former governor of Imo State, Rochas Okorocha, has lodged a 12-ground appeal before the Supreme Court to challenge his removal as the candidate of the All Progressives Congress (APC) for the Imo West Senatorial election scheduled for January 16, 2027.",
-    "That's from Vanguard.",
-    "In another development.",
-    "Minister of the Federal Capital Territory (FCT), Nyesom Wike, has called on Christian leaders in Rivers State to support President Bola Ahmed Tinubu’s re-election bid in 2027, insisting that a second term would enable the administration to consolidate its economic and infrastructural reforms.",
-    "That's from Leadership.",
-    "And finally.",
-    "Vice President Kashim Shettima has reaffirmed the Federal Government’s commitment to sustaining its economic reforms, strengthening market stability and creating a conducive environment for private sector investments in Nigeria.",
-    "That's from Leadership.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-18.mp3",
-    "seconds": 155.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-26T07:44:52+00:00"
+ "updatedAt": "2026-12-26T14:43:05+00:00"
 }
