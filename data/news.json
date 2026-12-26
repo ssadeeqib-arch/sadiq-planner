@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-26",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-26",
+   "publishAt": "2026-12-26T10:30:00+01:00",
+   "createdAt": "2026-12-26T07:43:12+00:00",
+   "items": [
+    {
+     "id": "e66d85d309b6",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Manufacturers seek lower interest rates, N1trn fund to drive 2027 growth",
+     "summary": "By Yinka Kolawole The Manufacturers Association of Nigeria (MAN) has projected improved manufacturing performance in 2027, targeting growth of between 3.9 and five per cent and capacity utilisation of 62 to 64 per cent, while calling for lower interest rates, cheaper energy and the immediate release of the N1 trillion Manufacturing Stabilisation Fund.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/manufacturers-seek-lower-interest-rates-n1trn-fund-to-drive-2027-growth-2/"
+    },
+    {
+     "id": "8f1f4f9b5559",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "MAN projects naira at N1,380–N1,420/$ in 2027, warns of slide to N1,600/$",
+     "summary": "The Manufacturers Association of Nigeria (MAN) has projected that the naira will exchange between N1,380 and N1,420 to the dollar in 2027 under its base-case scenario, while warning that election-related capital flight and declining oil receipts could push the currency to as weak as N1,600/$.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/25/man-projects-naira-at-n1380-n1420-in-2027-warns-of-slide-to-n1600/"
+    },
+    {
+     "id": "d0c6cba60167",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 25, 2026",
+     "summary": "The Nigerian naira enters the Christmas holiday holding near N1,393.41 per US dollar in official market tracking, reflecting a slight rebound from mid-week pressure, even as street-level rates in the parallel market remain significantly wider.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-25-2026/"
+    },
+    {
+     "id": "6968a77c78cf",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Kaduna state government earmarks N205.75 billion for infrastructure in 2027 budget",
+     "summary": "The Kaduna State Government has earmarked N205.75 billion for infrastructure development in its proposed N990.53 billion 2027 budget, representing 21 per cent of the total …",
+     "explain": null,
+     "link": "https://blueprint.ng/kaduna-state-government-earmarks-n205-75-billion-for-infrastructure-in-2027-budget/"
+    },
+    {
+     "id": "d94e4a24f0fe",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Christmas, 2027 elections: EFCC cautions against naira abuse, money laundering",
+     "summary": "As Nigeria approaches the general elections and basks in the euphoria of the festive season, the Economic and Financial Crimes Commission (EFCC), has reiterated its …",
+     "explain": null,
+     "link": "https://blueprint.ng/christmas-2027-elections-efcc-cautions-against-naira-abuse-money-laundering/"
+    },
+    {
+     "id": "8065532b2227",
+     "section": "world",
+     "source": "Reuters",
+     "title": "ProShares UltraShort Bloomberg Crude Oil (SCO.N) | Stock Price & Latest News",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBINmxvSDVEYlBWYW9WS0VMdHozaEhISFRENHc2TnFYaVY2eTZ2Sm1ST25hWnBqODdmWk1qQ1h3YjFLQldJa2JyWjBuS0w1eTJEQkNLVDdZLVVzQkxtUnJKbTF4LTBUTzViekE?oc=5"
+    },
+    {
+     "id": "e5304bebb63e",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "War and inflation define uncertain future prospects for Iranians",
+     "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
+    },
+    {
+     "id": "ebabcee65895",
+     "section": "world",
+     "source": "CNBC",
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Saturday, the twenty-sixth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Manufacturers seek lower interest rates, N1trn fund to drive 2027 growth.",
+    "MAN projects naira at N1,380–N1,420/$ in 2027, warns of slide to N1,600/$.",
+    "Dollar to Naira exchange rate today, December 25, 2026.",
+    "We begin at home.",
+    "By Yinka Kolawole The Manufacturers Association of Nigeria (MAN) has projected improved manufacturing performance in 2027, targeting growth of between 3.9 and five per cent and capacity utilisation of 62 to 64 per cent, while calling for lower interest rates, cheaper energy and the immediate release of the N1 trillion Manufacturing Stabilisation Fund.",
+    "That's from Vanguard.",
+    "Also at home.",
+    "The Manufacturers Association of Nigeria (MAN) has projected that the naira will exchange between N1,380 and N1,420 to the dollar in 2027 under its base-case scenario, while warning that election-related capital flight and declining oil receipts could push the currency to as weak as N1,600/$.",
+    "That's from Nairametrics.",
+    "Still in Nigeria.",
+    "The Nigerian naira enters the Christmas holiday holding near N1,393.41 per US dollar in official market tracking, reflecting a slight rebound from mid-week pressure, even as street-level rates in the parallel market remain significantly wider.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "The Kaduna State Government has earmarked N205.75 billion for infrastructure development in its proposed N990.53 billion 2027 budget, representing 21 per cent of the total ….",
+    "That's from Blueprint.",
+    "Elsewhere at home.",
+    "As Nigeria approaches the general elections and basks in the euphoria of the festive season, the Economic and Financial Crimes Commission (EFCC), has reiterated its ….",
+    "That's from Blueprint.",
+    "Now, to the global economy.",
+    "ProShares UltraShort Bloomberg Crude Oil (SCO.N) | Stock Price & Latest News.",
+    "That's from Reuters.",
+    "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand.",
+    "That's from CNBC.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-26.mp3",
+    "seconds": 189.0,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-25",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 155.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-18",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-18",
-   "publishAt": "2026-12-18T10:30:00+01:00",
-   "createdAt": "2026-12-18T08:41:08+00:00",
-   "items": [
-    {
-     "id": "1d391e092eea",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Again, Dangote reduces petrol price few days to Christmas",
-     "summary": "Dangote Petroleum Refinery has reduced its petrol gantry price by N28 per litre, bringing the cost of Premium Motor Spirit (PMS) down from N1,082 to …",
-     "explain": null,
-     "link": "https://blueprint.ng/again-dangote-reduces-petrol-price-few-days-to-christmas/"
-    },
-    {
-     "id": "806b8d222c94",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Nigerian stock market sheds N147.7 billion ending two-day rally",
-     "summary": "The Nigerian stock market reversed its two-day rally on Thursday, December 17, 2026, shedding N147.71 billion in market value amid losses across consumer goods, industrial goods, insurance, and oil and gas stocks.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/17/nigerian-stock-market-sheds-n147-7-billion-ending-two-day-rally/"
-    },
-    {
-     "id": "b4326b3f7bfb",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar to Naira exchange rate today, December 17, 2026",
-     "summary": "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-17-2026/"
-    },
-    {
-     "id": "721747f6e363",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Federal Government Cuts Ship Lease Tax By 80% To Lower Shipowners’ Costs",
-     "summary": "The federal government has introduced new tax incentives for Nigeria’s maritime industry, exempting commercial ships, marine engines and spare parts from Value Added Tax (VAT), while reducing withholding tax on ship leases by 80 per cent.",
-     "explain": null,
-     "link": "https://leadership.ng/federal-government-cuts-ship-lease-tax-by-80-to-lower-shipowners-costs/"
-    },
-    {
-     "id": "8ffb445a313e",
-     "section": "local",
-     "source": "BusinessDay",
-     "title": "Naira recovers as daily forex turnover climbs to two-month high of $2.09bn",
-     "summary": "The naira recovered against the dollar at the official foreign exchange market after three months of losses, as trading activity read more Naira recovers as daily forex turnover climbs to two-month high of $2.09bn",
-     "explain": null,
-     "link": "https://businessday.ng/business-economy/article/naira-recovers-as-daily-forex-turnover-climbs-to-two-month-high-of-2-09bn/"
-    },
-    {
-     "id": "fc74c11848b9",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
-     "summary": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
-    },
-    {
-     "id": "4fa4737a4927",
-     "section": "world",
-     "source": "Reuters",
-     "title": "French economic recovery on hold as central bank downgrades outlook",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5"
-    },
-    {
-     "id": "b57d83f77c9c",
-     "section": "world",
-     "source": "BBC News",
-     "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-     "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Friday, the eighteenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Again, Dangote reduces petrol price few days to Christmas.",
-    "Nigerian stock market sheds N147.7 billion ending two-day rally.",
-    "Dollar to Naira exchange rate today, December 17, 2026.",
-    "We begin at home.",
-    "Dangote Petroleum Refinery has reduced its petrol gantry price by N28 per litre, bringing the cost of Premium Motor Spirit (PMS) down from N1,082 to ….",
-    "That's from Blueprint.",
-    "Also at home.",
-    "The Nigerian stock market reversed its two-day rally on Thursday, December 17, 2026, shedding N147.71 billion in market value amid losses across consumer goods, industrial goods, insurance, and oil and gas stocks.",
-    "That's from Nairametrics.",
-    "Still in Nigeria.",
-    "The Nigerian naira traded at ₦1,399.38 per dollar at the official Nigerian Foreign Exchange Market (NFEM), while the United States dollar exchanged for ₦1,526 to buy and ₦1,535 to sell on the parallel market on Thursday, December 17, 2026.",
-    "That's from Vanguard.",
-    "In other business news.",
-    "The federal government has introduced new tax incentives for Nigeria’s maritime industry, exempting commercial ships, marine engines and spare parts from Value Added Tax (VAT), while reducing withholding tax on ship leases by 80 per cent.",
-    "That's from Leadership.",
-    "Elsewhere at home.",
-    "The naira recovered against the dollar at the official foreign exchange market after three months of losses, as trading activity read more Naira recovers as daily forex turnover climbs to two-month high of $2.09bn.",
-    "That's from BusinessDay.",
-    "Now, to the global economy.",
-    "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
-    "That's from CNBC.",
-    "French economic recovery on hold as central bank downgrades outlook.",
-    "That's from Reuters.",
-    "And finally.",
-    "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-    "That's from BBC News.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-18.mp3",
-    "seconds": 161.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-25T14:42:48+00:00"
+ "updatedAt": "2026-12-26T07:44:52+00:00"
 }
