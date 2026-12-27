@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-27",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-27",
+   "publishAt": "2026-12-27T10:30:00+01:00",
+   "createdAt": "2026-12-27T08:41:13+00:00",
+   "items": [
+    {
+     "id": "f6fe2083f352",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Why the naira is depreciating despite CBN interventions",
+     "summary": "The naira's recent depreciation in both the official and parallel foreign exchange markets reflects persistent demand for dollars that continues to outstrip available supply, according to market analysts.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/26/why-the-naira-is-depreciating-despite-cbn-interventions/"
+    },
+    {
+     "id": "e13fbdd505f9",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "NUP hails Tinubu as FG pays ₦12.7bn palliative to pensioners",
+     "summary": "…Union says 169,593 retirees receive ₦75,000 each, insists payment is not replacement for pensions By Johnbosco Agbakwuru ABUJA — The Nigeria Union of Pensioners (NUP) has commended President Bola Tinubu for fulfilling the Federal Government’s commitment to pay three months’ ₦25,000 palliative to eligible pensioners under the Defined Benefit Scheme (DBS).",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/nup-hails-tinubu-as-fg-pays-%e2%82%a612-7bn-palliative-to-pensioners/"
+    },
+    {
+     "id": "a724115fb75e",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2 Die, 4 Injured In Kano Engine Oil Recycling Explosion",
+     "summary": "Two people have died, while four others sustained injuries following an explosion at a facility recycling burnt engine oil in Fanisau Yan Tukwane, Ungogo Local Government Area of Kano State.",
+     "explain": null,
+     "link": "https://leadership.ng/2-die-4-injured-in-kano-engine-oil-recycling-explosion/"
+    },
+    {
+     "id": "718544b4e408",
+     "section": "local",
+     "source": "Leadership",
+     "title": "The Fertiliser Gamble: Can Tinubu’s 1.5m Bags Of Cheaper Fertiliser Change Nigeria’s Food Story?",
+     "summary": "With nearly 1.5 million subsidised bags planned for distribution during the dry-season farming window, the Tinubu administration is betting on cheaper farm inputs to raise food production, revive local fertiliser manufacturers and ease pressure on food prices, SILAS EZEUGWU writes.",
+     "explain": null,
+     "link": "https://leadership.ng/can-tinubus-1-5m-bags-of-cheaper-fertiliser-change-nigerias-food-story/"
+    },
+    {
+     "id": "acecddb60119",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Political office not for wealth accumulation but service, impacts – Rep Ogah",
+     "summary": "…Distributes N3.1bn empowerment items to constituents . Vows to quit after 2nd tenure By Steve Oko UMUAHIA — Member representing Isuikwuato/Umunneochi federal Constituency in the House of Representatives, Hon.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/political-office-not-for-wealth-accumulation-but-service-impacts-rep-ogah/"
+    },
+    {
+     "id": "a078f771a62d",
+     "section": "world",
+     "source": "Reuters",
+     "title": "United States Brent Oil Fund LP (BNO) | Stock Price & Latest News",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SeDNxbWlsckVPVzhGLVBvTGhGck0xYW56SC1UeXJYaHk1RkZhSHpOYTg5TUdwaFJJV3VxS1hGTE1xbVEtcTNYSXh0aUZEbEpJM0pyRzBkN2JuMzNqYWdtZ1A4dXdQbTQ?oc=5"
+    },
+    {
+     "id": "ebabcee65895",
+     "section": "world",
+     "source": "CNBC",
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+    },
+    {
+     "id": "5b152d929275",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Trump has not lost his power to shape US politics",
+     "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Sunday, the twenty-seventh of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Why the naira is depreciating despite CBN interventions.",
+    "NUP hails Tinubu as FG pays ₦12.7bn palliative to pensioners.",
+    "2 Die, 4 Injured In Kano Engine Oil Recycling Explosion.",
+    "We begin at home.",
+    "The naira's recent depreciation in both the official and parallel foreign exchange markets reflects persistent demand for dollars that continues to outstrip available supply, according to market analysts.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "…Union says 169,593 retirees receive ₦75,000 each, insists payment is not replacement for pensions By Johnbosco Agbakwuru ABUJA — The Nigeria Union of Pensioners (NUP) has commended President Bola Tinubu for fulfilling the Federal Government’s commitment to pay three months’ ₦25,000 palliative to eligible pensioners under the Defined Benefit Scheme (DBS).",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "Two people have died, while four others sustained injuries following an explosion at a facility recycling burnt engine oil in Fanisau Yan Tukwane, Ungogo Local Government Area of Kano State.",
+    "That's from Leadership.",
+    "In other business news.",
+    "With nearly 1.5 million subsidised bags planned for distribution during the dry-season farming window, the Tinubu administration is betting on cheaper farm inputs to raise food production, revive local fertiliser manufacturers and ease pressure on food prices, SILAS EZEUGWU writes.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "…Distributes N3.1bn empowerment items to constituents . Vows to quit after 2nd tenure By Steve Oko UMUAHIA — Member representing Isuikwuato/Umunneochi federal Constituency in the House of Representatives, Hon.",
+    "That's from Vanguard.",
+    "Now, to the global economy.",
+    "United States Brent Oil Fund LP (BNO) | Stock Price & Latest News.",
+    "That's from Reuters.",
+    "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand.",
+    "That's from CNBC.",
+    "And finally.",
+    "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+    "That's from Al Jazeera.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-27.mp3",
+    "seconds": 170.0,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-26",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 168.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-19",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-19",
-   "publishAt": "2026-12-19T10:30:00+01:00",
-   "createdAt": "2026-12-19T08:41:07+00:00",
-   "items": [
-    {
-     "id": "fa349a24d0a0",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Banks attract buyers as eight stocks face selling pressure in NGX midday trading",
-     "summary": "Buying interest improved in selected banking stocks during midday trading on the Nigerian Exchange (NGX) on Friday, December 18, 2026, even as eight major companies continued to struggle to find buyers despite being offered at 10% below their opening prices.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/18/banks-attract-buyers-as-eight-stocks-face-selling-pressure-in-ngx-midday-trading/"
-    },
-    {
-     "id": "309e05862d0b",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Naira weakens to N1,510/$ in parallel market",
-     "summary": "By Elizabeth Adegbesan The naira depreciated to N1,510 per dollar in the parallel foreign exchange market on Friday, from N1,506 per dollar recorded on Thursday.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/naira-weakens-to-n1510-in-parallel-market/"
-    },
-    {
-     "id": "a0d807b10a2f",
-     "section": "local",
-     "source": "BusinessDay",
-     "title": "Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027",
-     "summary": "Nigerians holding dollar-backed digital assets could gain another route to access their funds locally in 2027, as Onafriq, a pan-African read more Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027",
-     "explain": null,
-     "link": "https://businessday.ng/technology/article/nigerians-to-convert-usdc-into-naira-through-bank-accounts-mobile-wallets-in-2027/"
-    },
-    {
-     "id": "4e426e5befdc",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar to Naira exchange rate today, December 18, 2026",
-     "summary": "The Nigerian naira opened trading on Friday, December 18, 2026, with a slight divergence between the official and informal foreign exchange windows as holiday season demand continues to shape market sentiment.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-18-2026/"
-    },
-    {
-     "id": "3438b434808b",
-     "section": "local",
-     "source": "TVC News",
-     "title": "NNPC Urges Investors, States To Leverage AKK Gas Pipeline For Industrial Growth",
-     "summary": "The Nigerian National Petroleum Company (NNPC) Limited has urged investors and state governments to develop commercially viable projects along the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline corridor to accelerate industrialisation, attract investments and create economic opportunities.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/nnpc-urges-investors-states-to-leverage-akk-gas-pipeline-for-industrial-growth/"
-    },
-    {
-     "id": "483335902d64",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Thai refiner Tipco seeks supply deal to import Venezuelan crude, sources say",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnlYLWFMOWctUXJQZzEtLXNSalUxNjF3TTBEY3lzbWZ3Ri1BQTU3akRCYkxkTko5dTNJbGJ3aUZyVVRTdjhkb0FLSzlUTkRieFctMV9YRnI1WXNYVExTUk9GN2F0dHNQR3RWclNpZzFyMTlOdHMxRld3NXJSUzk0ZlY1emMzMWctQnJlcTF1T29kTWpubjh3RkViTW1QRDR3cGlSY0s3bVR3ZUVtODF5WVpHbjctOFR1OHkwdkdFdmxXQQ?oc=5"
-    },
-    {
-     "id": "df1a9db8892c",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-     "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss"
-    },
-    {
-     "id": "dcd6a6f306e6",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-     "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Saturday, the nineteenth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Banks attract buyers as eight stocks face selling pressure in NGX midday trading.",
-    "Naira weakens to N1,510/$ in parallel market.",
-    "Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027.",
-    "We begin at home.",
-    "Buying interest improved in selected banking stocks during midday trading on the Nigerian Exchange (NGX) on Friday, December 18, 2026, even as eight major companies continued to struggle to find buyers despite being offered at 10% below their opening prices.",
-    "That's from Nairametrics.",
-    "Also at home.",
-    "By Elizabeth Adegbesan The naira depreciated to N1,510 per dollar in the parallel foreign exchange market on Friday, from N1,506 per dollar recorded on Thursday.",
-    "That's from Vanguard.",
-    "Still in Nigeria.",
-    "Nigerians holding dollar-backed digital assets could gain another route to access their funds locally in 2027, as Onafriq, a pan-African read more Nigerians to convert USDC into naira through bank accounts, mobile wallets in 2027.",
-    "That's from BusinessDay.",
-    "In other business news.",
-    "The Nigerian naira opened trading on Friday, December 18, 2026, with a slight divergence between the official and informal foreign exchange windows as holiday season demand continues to shape market sentiment.",
-    "That's from Vanguard.",
-    "Elsewhere at home.",
-    "The Nigerian National Petroleum Company (NNPC) Limited has urged investors and state governments to develop commercially viable projects along the Ajaokuta-Kaduna-Kano (AKK) Gas Pipeline corridor to accelerate industrialisation, attract investments and create economic opportunities.",
-    "That's from TVC News.",
-    "Now, to the global economy.",
-    "Thai refiner Tipco seeks supply deal to import Venezuelan crude, sources say.",
-    "That's from Reuters.",
-    "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-    "That's from Al Jazeera.",
-    "And finally.",
-    "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-    "That's from CNBC.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-19.mp3",
-    "seconds": 170.7,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-26T14:43:05+00:00"
+ "updatedAt": "2026-12-27T08:42:06+00:00"
 }
