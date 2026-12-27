@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-27",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-27",
+   "publishAt": "2026-12-27T17:45:00+01:00",
+   "createdAt": "2026-12-27T14:41:14+00:00",
+   "items": [
+    {
+     "id": "e17835debd14",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Tinubu, Atiku, Obi Ramp Up Campaigns As Appeal Court Sacks ADC Exco",
+     "summary": "President Bola Tinubu of the All Progressives Congress (APC), former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar and that of Nigeria Democratic Congress (NDC), Peter Obi have accelerated their campaigns ahead of the January 16, 2027 presidential election.",
+     "explain": null,
+     "link": "https://leadership.ng/tinubu-atiku-obi-ramp-up-campaigns-as-appeal-court-sacks-adc-exco/"
+    },
+    {
+     "id": "ba4f2476ea20",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Dauda Lawal To Lead Zamfara APC Leaders To Tinubu’s 2027 Campaign Rally",
+     "summary": "Zamfara State Governor, Dauda Lawal, is expected to lead APC leaders, stakeholders and supporters to a presidential campaign rally in support of President Bola Tinubu on Monday, December 28.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/dauda-lawal-to-lead-zamfara-apc-leaders-to-tinubus-2027-campaign-rally/"
+    },
+    {
+     "id": "c59f519d4046",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: APC members defect to PDP in Ogun",
+     "summary": "More than 2,000 members of the All Progressives Congress (APC) have reportedly defected to the Peoples Democratic Party (PDP) in Agbado Constituency II of Ogun …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-apc-members-defect-to-pdp-in-ogun/"
+    },
+    {
+     "id": "7ae58edea4af",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "VECTOR targets 8.5m votes for Tinubu’s re-election, distributes tricycles, motorcycles, others",
+     "summary": "The National Director-General of Vision for Economic Continuity, Transformation, Opportunities and Reform (VECTOR 2027), Mukadam Asiru Idris, has said that the organisation is targeting 8.5 million votes for the re-election of President Bola Tinubu in the January 16, 2027 general elections, expressing confidence that the President will secure a second term to consolidate his administration’s reforms.",
+     "explain": null,
+     "link": "https://blueprint.ng/vector-targets-8-5m-votes-for-tinubus-re-election-distributes-tricycles-motorcycles-others/"
+    },
+    {
+     "id": "aeb071bd5896",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "‘Rainbow Coalition Under Threat in Kwara’, PDP Candidate Warns Tinubu",
+     "summary": "The National Rainbow Coalition’s push for a united political front ahead of President Bola Tinubu’s 2027 re-election bid has come under fresh pressure in Kwara State following allegations of political intimidation involving the Elemona of Ilemona, Oba Nurudeen Yusuf Alowonle.",
+     "explain": null,
+     "link": "https://dailytrust.com/rainbow-coalition-under-threat-in-kwara-pdp-candidate-warns-tinubu/"
+    },
+    {
+     "id": "c3ae8e471c92",
+     "section": "local",
+     "source": "Leadership",
+     "title": "ADC Accuses APC Of Plotting To Eliminate Atiku From 2027 Presidential Race",
+     "summary": "The African Democratic Congress (ADC) has accused the All Progressives Congress (APC) of plotting to frustrate the presidential ambition of former Vice President Atiku Abubakar, warning that Nigeria cannot have a credible 2027 presidential election without him.",
+     "explain": null,
+     "link": "https://leadership.ng/apc-of-plotting-to-eliminate-atiku-from-2027-presidential-race/"
+    },
+    {
+     "id": "e01cb5887ae2",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Shettima Attends Wedding of Former Niger Governor Sani Bello’s Son in Abuja",
+     "summary": "Vice President Kashim Shettima on Saturday attended the wedding Fatiha of Muhammad Abubakar Bello, son of former Niger State Governor and Senator representing Niger North, Abubakar Sani Bello, and his bride, Hafsah Muhammad Abdulrahman, in Abuja.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/shettima-attends-wedding-of-former-niger-governor-sani-bellos-son-in-abuja/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Sunday, the twenty-seventh of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Tinubu, Atiku, Obi Ramp Up Campaigns As Appeal Court Sacks ADC Exco.",
+    "Dauda Lawal To Lead Zamfara APC Leaders To Tinubu’s 2027 Campaign Rally.",
+    "2027 elections: APC members defect to PDP in Ogun.",
+    "We begin with this.",
+    "President Bola Tinubu of the All Progressives Congress (APC), former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar and that of Nigeria Democratic Congress (NDC), Peter Obi have accelerated their campaigns ahead of the January 16, 2027 presidential election.",
+    "That's from Leadership.",
+    "In other news.",
+    "Zamfara State Governor, Dauda Lawal, is expected to lead APC leaders, stakeholders and supporters to a presidential campaign rally in support of President Bola Tinubu on Monday, December 28.",
+    "That's from TVC News.",
+    "Also today.",
+    "More than 2,000 members of the All Progressives Congress (APC) have reportedly defected to the Peoples Democratic Party (PDP) in Agbado Constituency II of Ogun ….",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "The National Director-General of Vision for Economic Continuity, Transformation, Opportunities and Reform (VECTOR 2027), Mukadam Asiru Idris, has said that the organisation is targeting 8.5 million votes for the re-election of President Bola Tinubu in the January 16, 2027 general elections, expressing confidence that the President will secure a second term to consolidate his administration’s reforms.",
+    "That's from Blueprint.",
+    "Meanwhile.",
+    "The National Rainbow Coalition’s push for a united political front ahead of President Bola Tinubu’s 2027 re-election bid has come under fresh pressure in Kwara State following allegations of political intimidation involving the Elemona of Ilemona, Oba Nurudeen Yusuf Alowonle.",
+    "That's from Daily Trust.",
+    "In another development.",
+    "The African Democratic Congress (ADC) has accused the All Progressives Congress (APC) of plotting to frustrate the presidential ambition of former Vice President Atiku Abubakar, warning that Nigeria cannot have a credible 2027 presidential election without him.",
+    "That's from Leadership.",
+    "And finally.",
+    "Vice President Kashim Shettima on Saturday attended the wedding Fatiha of Muhammad Abubakar Bello, son of former Niger State Governor and Senator representing Niger North, Abubakar Sani Bello, and his bride, Hafsah Muhammad Abdulrahman, in Abuja.",
+    "That's from TVC News.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-27.mp3",
+    "seconds": 187.1,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-27",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 143.7,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-19",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-19",
-   "publishAt": "2026-12-19T17:45:00+01:00",
-   "createdAt": "2026-12-19T14:41:01+00:00",
-   "items": [
-    {
-     "id": "b0f8153c11c4",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "28 days to elections: Candidates’ futures hang in court",
-     "summary": "With only 28 days to the Presidential and National Assembly elections, several political parties and candidates contesting various elective positions are still not certain of their participation in the polls due to lingering court cases.",
-     "explain": null,
-     "link": "https://dailytrust.com/28-days-to-elections-candidates-futures-hang-in-court/"
-    },
-    {
-     "id": "e7546871b2ad",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "‘Govs opposing Rainbow Coalition pretending to be working for Tinubu’",
-     "summary": "The national secretary of the Peoples Democratic Party (PDP) and national coordinator of the Rainbow Coalition in the South-East, Samuel Anyanwu, has said that any All Progressives Congress (APC) governor opposing the Wike-backed Rainbow Coalition is merely pretending to be working for President Bola Tinubu.",
-     "explain": null,
-     "link": "https://dailytrust.com/govs-opposing-rainbow-coalition-pretending-to-be-working-for-tinubu/"
-    },
-    {
-     "id": "57e818705917",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Bayelsa Govt Rejects PDP’s Request To Use Samson Siasia Stadium For Tinubu Campaign Flag-Off",
-     "summary": "The Bayelsa State Government has rejected a request by the Peoples Democratic Party (PDP) to use the Samson Siasia Stadium in Yenagoa for the official launch of the Bayelsa State chapter of the National Rainbow Coalition (NRC) campaign for President Bola Tinubu.",
-     "explain": null,
-     "link": "https://leadership.ng/bayelsa-govt-rejects-pdps-request-to-use-samson-siasia-stadium-for-tinubu-campaign-flag-off/"
-    },
-    {
-     "id": "8ddddc77f4d1",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Why Tinubu Skipped Kano Campaign, ADC Alleges",
-     "summary": "The African Democratic Congress (ADC) Presidential Campaign Council has dismissed the Presidency’s explanation for President Bola Tinubu’s failure to attend the All Progressives Congress (APC) campaign rally in Kano, describing the weather-related excuse as “laughable” and alleging that the President may have avoided the event because of growing public dissatisfaction with his administration.",
-     "explain": null,
-     "link": "https://leadership.ng/why-tinubu-skipped-kano-campaign-adc-alleges/"
-    },
-    {
-     "id": "3a83bb08ed4c",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Saraki Celebrates 64th Birthday With PDP Leaders, Kwara Governorship Candidate",
-     "summary": "Former Senate President, Bukola Saraki, on Saturday welcomed the Peoples Democratic Party (PDP) governorship candidate in Kwara State, Sulaiman Kawu, and other party leaders to a prayer session held in celebration of his 64th birthday.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/saraki-celebrates-64th-birthday-with-pdp-leaders-kwara-governorship-candidate/"
-    },
-    {
-     "id": "cba6e3cd28e6",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Tinubu, Atiku and Obi: Where 2027 presidential candidates stand on key issues",
-     "summary": "Nigeria’s 2027 presidential election is expected to be shaped by public debate over the economy, security, education, healthcare, electricity, job creation and governance.",
-     "explain": null,
-     "link": "https://blueprint.ng/tinubu-atiku-and-obi-where-2027-presidential-candidates-stand-on-key-issues/"
-    },
-    {
-     "id": "134ab6766200",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "Appeal court upholds judgement barring Ondo governor from seeking second term",
-     "summary": "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit.",
-     "explain": null,
-     "link": "https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Saturday, the nineteenth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "28 days to elections: Candidates’ futures hang in court.",
-    "‘Govs opposing Rainbow Coalition pretending to be working for Tinubu’.",
-    "Bayelsa Govt Rejects PDP’s Request To Use Samson Siasia Stadium For Tinubu Campaign Flag-Off.",
-    "We begin with this.",
-    "With only 28 days to the Presidential and National Assembly elections, several political parties and candidates contesting various elective positions are still not certain of their participation in the polls due to lingering court cases.",
-    "That's from Daily Trust.",
-    "In other news.",
-    "The national secretary of the Peoples Democratic Party (PDP) and national coordinator of the Rainbow Coalition in the South-East, Samuel Anyanwu, has said that any All Progressives Congress (APC) governor opposing the Wike-backed Rainbow Coalition is merely pretending to be working for President Bola Tinubu.",
-    "That's from Daily Trust.",
-    "Also today.",
-    "The Bayelsa State Government has rejected a request by the Peoples Democratic Party (PDP) to use the Samson Siasia Stadium in Yenagoa for the official launch of the Bayelsa State chapter of the National Rainbow Coalition (NRC) campaign for President Bola Tinubu.",
-    "That's from Leadership.",
-    "Elsewhere.",
-    "The African Democratic Congress (ADC) Presidential Campaign Council has dismissed the Presidency’s explanation for President Bola Tinubu’s failure to attend the All Progressives Congress (APC) campaign rally in Kano, describing the weather-related excuse as “laughable” and alleging that the President may have avoided the event because of growing public dissatisfaction with his administration.",
-    "That's from Leadership.",
-    "Meanwhile.",
-    "Former Senate President, Bukola Saraki, on Saturday welcomed the Peoples Democratic Party (PDP) governorship candidate in Kwara State, Sulaiman Kawu, and other party leaders to a prayer session held in celebration of his 64th birthday.",
-    "That's from TVC News.",
-    "In another development.",
-    "Nigeria’s 2027 presidential election is expected to be shaped by public debate over the economy, security, education, healthcare, electricity, job creation and governance.",
-    "That's from Blueprint.",
-    "And finally.",
-    "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit.",
-    "That's from Premium Times.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-19.mp3",
-    "seconds": 168.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-27T08:42:06+00:00"
+ "updatedAt": "2026-12-27T14:42:38+00:00"
 }
