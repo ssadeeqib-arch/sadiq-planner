@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-28",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-28",
+   "publishAt": "2026-12-28T17:45:00+01:00",
+   "createdAt": "2026-12-28T14:41:26+00:00",
+   "items": [
+    {
+     "id": "47a83b56d3c7",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Tinubu’s Re-Election To Top Agenda As APC Govs Meet In Imo On Tuesday",
+     "summary": "The Governors will discuss common strategy on strengthening a united front among APC governors towards the successful re-election of President Tinubu in the 2027 presidential election.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/28/tinubus-re-election-to-top-agenda-as-apc-govs-meet-in-imo-on-tuesday/"
+    },
+    {
+     "id": "3b5655b91f92",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "2027 Election: Tinubu made Atiku what he is today — Shettima",
+     "summary": "Shettima also credited Tinubu and the South-West with helping former President Muhammadu Buhari emerge as the APC’s presidential candidate and win the presidency in 2015.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/2027-election-tinubu-made-atiku-what-he-is-today-shettima/"
+    },
+    {
+     "id": "74941a4d84c6",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Tight security in Kaduna as Atiku arrives for ADC rally",
+     "summary": "Security was tightened in Kaduna on Monday as heavily armed policemen, Civil Defence corps and personnel of the Kaduna Vigilance Service (KADVIS) were deployed around the Government House and major locations in the metropolis ahead of the arrival of former Vice President Atiku Abubakar.",
+     "explain": null,
+     "link": "https://dailytrust.com/tight-security-in-kaduna-as-atiku-arrives-for-adc-rally/"
+    },
+    {
+     "id": "a2111efbf44e",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Atiku in Ilorin, explains why Nigerians should vote ADC, resist electoral fraud",
+     "summary": "Nigeria’s former vice-president and presidential candidate of the African Democratic Congress (ADC), Alhaji Atiku Abubakar on Sunday took his campaign to Ilorin, Kwara state capital …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-atiku-in-ilorin-explains-why-nigerians-should-vote-adc-resist-electoral-fraud/"
+    },
+    {
+     "id": "784bddeb7fa9",
+     "section": "local",
+     "source": "Leadership",
+     "title": "‎Ex-Deputy Defence Minister Seeks Single Six-Year Presidential Term ‎",
+     "summary": "Former Deputy Minister of Defence, Prince Oluyemi Bajowa, has called for the abolition of the two-term presidential system in Nigeria, advocating a single six-year tenure to curb corruption and political patronage. ‎Bajowa, a retired Army General, said the pursuit of a second term often consumes a substantial part of a president’s first tenure, leaving little …",
+     "explain": null,
+     "link": "https://leadership.ng/ex-deputy-defence-minister-seeks-single-six-year-presidential-term/"
+    },
+    {
+     "id": "0d03c4ab91f7",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: Only Cross River ‘s enemies will vote against Tinubu – Otu’s aide",
+     "summary": "The special adviser to Governor Bassey Otu on General Duties, Ekpenyong Akiba, weekend said anyone in Cross River state who would vote against President Bola …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-only-cross-river-s-enemies-will-vote-against-tinubu-otus-aide/"
+    },
+    {
+     "id": "d7d935cac3b5",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Atiku Questions Tinubu’s Capacity To Govern Nigeria",
+     "summary": "Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has questioned President Bola Tinubu’s capacity to govern Nigeria, arguing that the demands of a presidential campaign raise concerns about his ability to manage the responsibilities of the presidency.",
+     "explain": null,
+     "link": "https://leadership.ng/atiku-questions-tinubus-capacity-to-govern-nigeria/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Monday, the twenty-eighth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Tinubu’s Re-Election To Top Agenda As APC Govs Meet In Imo On Tuesday.",
+    "2027 Election: Tinubu made Atiku what he is today — Shettima.",
+    "Tight security in Kaduna as Atiku arrives for ADC rally.",
+    "We begin with this.",
+    "The Governors will discuss common strategy on strengthening a united front among APC governors towards the successful re-election of President Tinubu in the 2027 presidential election.",
+    "That's from Channels TV.",
+    "In other news.",
+    "Shettima also credited Tinubu and the South-West with helping former President Muhammadu Buhari emerge as the APC’s presidential candidate and win the presidency in 2015.",
+    "That's from Vanguard.",
+    "Also today.",
+    "Security was tightened in Kaduna on Monday as heavily armed policemen, Civil Defence corps and personnel of the Kaduna Vigilance Service (KADVIS) were deployed around the Government House and major locations in the metropolis ahead of the arrival of former Vice President Atiku Abubakar.",
+    "That's from Daily Trust.",
+    "Elsewhere.",
+    "Nigeria’s former vice-president and presidential candidate of the African Democratic Congress (ADC), Alhaji Atiku Abubakar on Sunday took his campaign to Ilorin, Kwara state capital ….",
+    "That's from Blueprint.",
+    "Meanwhile.",
+    "Former Deputy Minister of Defence, Prince Oluyemi Bajowa, has called for the abolition of the two-term presidential system in Nigeria, advocating a single six-year tenure to curb corruption and political patronage. ‎Bajowa, a retired Army General, said the pursuit of a second term often consumes a substantial part of a president’s first tenure, leaving little ….",
+    "That's from Leadership.",
+    "In another development.",
+    "The special adviser to Governor Bassey Otu on General Duties, Ekpenyong Akiba, weekend said anyone in Cross River state who would vote against President Bola ….",
+    "That's from Blueprint.",
+    "And finally.",
+    "Former Vice President and presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, has questioned President Bola Tinubu’s capacity to govern Nigeria, arguing that the demands of a presidential campaign raise concerns about his ability to manage the responsibilities of the presidency.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-28.mp3",
+    "seconds": 165.4,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-28",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 184.1,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-20",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-20",
-   "publishAt": "2026-12-20T17:45:00+01:00",
-   "createdAt": "2026-12-20T14:40:59+00:00",
-   "items": [
-    {
-     "id": "a57ae6eb30d7",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "INEC: Ugochinyere hails referral of 54 officials to Police, says move ‘ll strengthen electoral integrity",
-     "summary": "The member representing Ideato North and South Federal Constituency in the House of Representatives, Hon.",
-     "explain": null,
-     "link": "https://blueprint.ng/inec-ugochinyere-hails-referral-of-54-officials-to-police-says-move-ll-strengthen-electoral-integrity/"
-    },
-    {
-     "id": "5508c4b855dd",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Accord party to formally endorse Tinubu today",
-     "summary": "The Accord Party is set to formally endorse President Bola Ahmed Tinubu and Vice President Kashim Shettima as the presidential and vice-presidential candidates of the …",
-     "explain": null,
-     "link": "https://blueprint.ng/accord-party-to-formally-endorse-tinubu-today/"
-    },
-    {
-     "id": "2d3be1478246",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "2027: Edo PDP Declares Support For Tinubu, Inaugurates Rainbow Coalition",
-     "summary": "Ahead of the 2027 general elections, the Edo State chapter of the Peoples Democratic Party (PDP) has inaugurated the steering committee of the Edo State Rainbow Coalition and urged members to support the re-election of President Bola Tinubu.",
-     "explain": null,
-     "link": "https://dailytrust.com/2027-edo-pdp-declares-support-for-tinubu-inaugurates-rainbow-coalition/"
-    },
-    {
-     "id": "02de645345d4",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "2027 Presidential Election: Four manifestos, four visions, one battle to rescue Nigeria",
-     "summary": "As January 16, 2027 presidential election looms, Tinubu (APC), Atiku (ADC), Peter Obi (NDC) and Makinde (APM) are offering Nigerians prescriptions",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/2027-presidential-election-four-manifestos-four-visions-one-battle-to-rescue-nigeria/"
-    },
-    {
-     "id": "216eec88c414",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "ADC kicks over police advice to postpone Kaduna rally because of Remi Tinubu",
-     "summary": "The African Democratic Congress (ADC) Presidential Campaign Council has faulted the Kaduna State Police Command for advising the party to postpone its political activities scheduled for Monday, December 21, 2026, to accommodate an engagement by Nigeria’s First Lady, Oluremi Tinubu.",
-     "explain": null,
-     "link": "https://dailytrust.com/adc-kicks-over-police-advice-to-postpone-kaduna-rally-because-of-remi-tinubu/"
-    },
-    {
-     "id": "9fa4fd9a53b5",
-     "section": "local",
-     "source": "Punch",
-     "title": "2027: APC woos labour unions, seeks support for Tinubu’s re-election",
-     "summary": "The APC Presidential Campaign Council will hold a town hall with NLC, TUC and other unions in Abuja to seek support for Tinubu’s 2027 re-election bid.",
-     "explain": null,
-     "link": "https://punchng.com/2027-apc-woos-labour-unions-seeks-support-for-tinubus-re-election/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-     "id": "578405aae3d2",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Tinubu’s G20 Trip Signals Shift From Aid-Seeking To Economic Partnership – Presidency",
-     "summary": "The Presidency says President Bola Tinubu’s participation in the 21st G20 Leaders’ Summit in Miami, United States, marked a significant shift in Nigeria’s foreign policy approach, with the country positioning itself as an economic partner rather than an aid seeker.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/tinubus-g20-trip-signals-shift-from-aid-seeking-to-economic-partnership-presidency/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Sunday, the twentieth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "INEC: Ugochinyere hails referral of 54 officials to Police, says move ‘ll strengthen electoral integrity.",
-    "Accord party to formally endorse Tinubu today.",
-    "2027: Edo PDP Declares Support For Tinubu, Inaugurates Rainbow Coalition.",
-    "We begin with this.",
-    "The member representing Ideato North and South Federal Constituency in the House of Representatives, Hon.",
-    "That's from Blueprint.",
-    "In other news.",
-    "The Accord Party is set to formally endorse President Bola Ahmed Tinubu and Vice President Kashim Shettima as the presidential and vice-presidential candidates of the ….",
-    "That's from Blueprint.",
-    "Also today.",
-    "Ahead of the 2027 general elections, the Edo State chapter of the Peoples Democratic Party (PDP) has inaugurated the steering committee of the Edo State Rainbow Coalition and urged members to support the re-election of President Bola Tinubu.",
-    "That's from Daily Trust.",
-    "Elsewhere.",
-    "As January 16, 2027 presidential election looms, Tinubu (APC), Atiku (ADC), Peter Obi (NDC) and Makinde (APM) are offering Nigerians prescriptions.",
-    "That's from Vanguard.",
-    "Meanwhile.",
-    "The African Democratic Congress (ADC) Presidential Campaign Council has faulted the Kaduna State Police Command for advising the party to postpone its political activities scheduled for Monday, December 21, 2026, to accommodate an engagement by Nigeria’s First Lady, Oluremi Tinubu.",
-    "That's from Daily Trust.",
-    "In another development.",
-    "The APC Presidential Campaign Council will hold a town hall with NLC, TUC and other unions in Abuja to seek support for Tinubu’s 2027 re-election bid.",
-    "That's from Punch.",
-    "And finally.",
-    "The Presidency says President Bola Tinubu’s participation in the 21st G20 Leaders’ Summit in Miami, United States, marked a significant shift in Nigeria’s foreign policy approach, with the country positioning itself as an economic partner rather than an aid seeker.",
-    "That's from TVC News.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-20.mp3",
-    "seconds": 151.3,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-28T07:55:21+00:00"
+ "updatedAt": "2026-12-28T14:42:40+00:00"
 }
