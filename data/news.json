@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-29",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-29",
+   "publishAt": "2026-12-29T10:30:00+01:00",
+   "createdAt": "2026-12-29T08:41:45+00:00",
+   "items": [
+    {
+     "id": "138c637dd967",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Banks’ deposits with CBN remain high at N7.05 trillion despite N2.78 trillion OMO, NTB allotments",
+     "summary": "Banks and discount houses maintained substantial deposits of N7.05 trillion with the Central Bank of Nigeria (CBN) through its Standing Deposit Facility (SDF) on December 24, 2026, despite the apex bank allotting N2.78 trillion in Nigerian Treasury Bills (NTBs) and Open Market Operations (OMO) bills across two consecutive auctions.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/29/banks-deposits-with-cbn-remain-high-at-n7-05-trillion-despite-n2-78-trillion-omo-ntb-allotments/"
+    },
+    {
+     "id": "d6b310e291be",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 29, 2026",
+     "summary": "The Nigerian naira is trading at ₦1,397.46 per dollar on the official Nigerian Foreign Exchange Market (NFEM) window on Tuesday, December 29, 2026, according to data published by the Central Bank of Nigeria (CBN), while dealers on the parallel market are quoting the greenback at an average of ₦1,495 to ₦1,500 per dollar.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-29-2026/"
+    },
+    {
+     "id": "f8071a9e0e30",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Economists Seek Food Import Waiver Sustenance, Local Manufacturing To Curb Inflation",
+     "summary": "Economic experts have urged the federal government to sustain the food importation waiver, incentivise domestic manufacturing and check election-related spending to moderate inflation and rising cost of living.",
+     "explain": null,
+     "link": "https://leadership.ng/economists-seek-food-import-waiver-sustenance-local-manufacturing-to-curb-inflation/"
+    },
+    {
+     "id": "c9e862b4f075",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "N35.3trn Borrowing: How local investors help FG deal with budget deficit",
+     "summary": "Domestic investors have provided most of the funding for 2026 budget, lending N35.3trn through the local debt market in the 11 months to November 2026",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/local-investors-help-fg-deal-with-budget-deficit/"
+    },
+    {
+     "id": "552b69d3a0d2",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027 Budget: Stakeholders Back Federal Govt Ban On New Projects, Seek Critical Infrastructure Protection",
+     "summary": "Stakeholders have backed the federal government’s decision to exclude new capital projects from the 2027 budget proposals of Ministries, Departments and Agencies (MDAs), but the Association of Small Business Owners of Nigeria (ASBON) has cautioned that the policy must not stall critical infrastructure.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-budget-stakeholders-back-federal-govt-ban-on-new-projects-seek-critical-infrastructure-protection/"
+    },
+    {
+     "id": "49dd48df9a1c",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Indian shares muted in thin trade, oil prices in focus",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5"
+    },
+    {
+     "id": "71c09a7bdde3",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+     "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
+    },
+    {
+     "id": "7ac43125be36",
+     "section": "world",
+     "source": "CNBC",
+     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+     "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Tuesday, the twenty-ninth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Banks’ deposits with CBN remain high at N7.05 trillion despite N2.78 trillion OMO, NTB allotments.",
+    "Dollar to Naira exchange rate today, December 29, 2026.",
+    "Economists Seek Food Import Waiver Sustenance, Local Manufacturing To Curb Inflation.",
+    "We begin at home.",
+    "Banks and discount houses maintained substantial deposits of N7.05 trillion with the Central Bank of Nigeria (CBN) through its Standing Deposit Facility (SDF) on December 24, 2026, despite the apex bank allotting N2.78 trillion in Nigerian Treasury Bills (NTBs) and Open Market Operations (OMO) bills across two consecutive auctions.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "The Nigerian naira is trading at ₦1,397.46 per dollar on the official Nigerian Foreign Exchange Market (NFEM) window on Tuesday, December 29, 2026, according to data published by the Central Bank of Nigeria (CBN), while dealers on the parallel market are quoting the greenback at an average of ₦1,495 to ₦1,500 per dollar.",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "Economic experts have urged the federal government to sustain the food importation waiver, incentivise domestic manufacturing and check election-related spending to moderate inflation and rising cost of living.",
+    "That's from Leadership.",
+    "In other business news.",
+    "Domestic investors have provided most of the funding for 2026 budget, lending N35.3trn through the local debt market in the 11 months to November 2026.",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "Stakeholders have backed the federal government’s decision to exclude new capital projects from the 2027 budget proposals of Ministries, Departments and Agencies (MDAs), but the Association of Small Business Owners of Nigeria (ASBON) has cautioned that the policy must not stall critical infrastructure.",
+    "That's from Leadership.",
+    "Now, to the global economy.",
+    "Indian shares muted in thin trade, oil prices in focus.",
+    "That's from Reuters.",
+    "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+    "That's from CNBC.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-29.mp3",
+    "seconds": 184.4,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-28",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 165.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-21",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-21",
-   "publishAt": "2026-12-21T10:30:00+01:00",
-   "createdAt": "2026-12-21T08:40:09+00:00",
-   "items": [
-    {
-     "id": "c124e1961f98",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "IMF urges stronger customs oversight of oil, gas and mining sectors to curb revenue losses",
-     "summary": "The International Monetary Fund (IMF) has urged resource-rich developing countries to strengthen customs oversight of their extractive industries, warning that weak controls over imports, exports and tax exemptions could expose governments to significant revenue losses.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/21/imf-urges-stronger-customs-oversight-of-oil-gas-and-mining-sectors-to-curb-revenue-losses/"
-    },
-    {
-     "id": "62978ab7a00c",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar to Naira exchange rate today, December 21, 2026",
-     "summary": "The Nigerian naira opened the week trading at ₦1,399 per US dollar in the official Nigerian Foreign Exchange Market (NFEM), carrying over its closing position from Friday, December 18, 2026, according to data from the Central Bank of Nigeria (CBN).",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-21-2026/"
-    },
-    {
-     "id": "7f2a298aec04",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Amid Unclear Ownership, Refining Record, Oil Workers, Marketers, Refiners Back NNPC-Sanjiang Deal",
-     "summary": "Oil workers, petroleum marketers and refiners have backed the proposed deal proposed partnership between the Nigerian National Petroleum Company (NNPC) Limited and the Sanjiang–New Future Consortium to revive the Warri and Port Harcourt Refineries, under which a Chinese-led consortium would take 51 per cent of both assets.",
-     "explain": null,
-     "link": "https://leadership.ng/refiners-back-nnpc-sanjiang-deal/"
-    },
-    {
-     "id": "e2c1ff076e02",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "NMDPRA launches $30bn investment for gas distribution",
-     "summary": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled a comprehensive last-mile agenda to take gas beyond trunk pipelines and export terminals into homes, factories, vehicles, universities and power plants across the country, while opening a $30 billion investment frontier to private capital by 2030.",
-     "explain": null,
-     "link": "https://dailytrust.com/nmdpra-launches-30bn-investment-for-gas-distribution/"
-    },
-    {
-     "id": "933662142eac",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Yuletide: Investors cash out as stock market sheds N684bn",
-     "summary": "Nigerian Exchange, NGX market capitalisation declined by N684bn to close last week at N219.394trn from N220.078 trillion the previous week",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/yuletide-investors-cash-out-as-stock-market-sheds-n684bn/"
-    },
-    {
-     "id": "145a528349c3",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Gold holds steady as markets await inflation data for Fed rate clues",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
-    },
-    {
-     "id": "b83302299fa5",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Investors are betting on a bond bounce in 2027. Here's why",
-     "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
-    },
-    {
-     "id": "af28424ac4a6",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "US Senate passes chip export controls amid Nvidia scandal",
-     "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Monday, the twenty-first of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "IMF urges stronger customs oversight of oil, gas and mining sectors to curb revenue losses.",
-    "Dollar to Naira exchange rate today, December 21, 2026.",
-    "Amid Unclear Ownership, Refining Record, Oil Workers, Marketers, Refiners Back NNPC-Sanjiang Deal.",
-    "We begin at home.",
-    "The International Monetary Fund (IMF) has urged resource-rich developing countries to strengthen customs oversight of their extractive industries, warning that weak controls over imports, exports and tax exemptions could expose governments to significant revenue losses.",
-    "That's from Nairametrics.",
-    "Also at home.",
-    "The Nigerian naira opened the week trading at ₦1,399 per US dollar in the official Nigerian Foreign Exchange Market (NFEM), carrying over its closing position from Friday, December 18, 2026, according to data from the Central Bank of Nigeria (CBN).",
-    "That's from Vanguard.",
-    "Still in Nigeria.",
-    "Oil workers, petroleum marketers and refiners have backed the proposed deal proposed partnership between the Nigerian National Petroleum Company (NNPC) Limited and the Sanjiang–New Future Consortium to revive the Warri and Port Harcourt Refineries, under which a Chinese-led consortium would take 51 per cent of both assets.",
-    "That's from Leadership.",
-    "In other business news.",
-    "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled a comprehensive last-mile agenda to take gas beyond trunk pipelines and export terminals into homes, factories, vehicles, universities and power plants across the country, while opening a $30 billion investment frontier to private capital by 2030.",
-    "That's from Daily Trust.",
-    "Elsewhere at home.",
-    "Nigerian Exchange, NGX market capitalisation declined by N684bn to close last week at N219.394trn from N220.078 trillion the previous week.",
-    "That's from Vanguard.",
-    "Now, to the global economy.",
-    "Gold holds steady as markets await inflation data for Fed rate clues.",
-    "That's from Reuters.",
-    "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
-    "That's from CNBC.",
-    "And finally.",
-    "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
-    "That's from Al Jazeera.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-21.mp3",
-    "seconds": 184.1,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-28T14:42:40+00:00"
+ "updatedAt": "2026-12-29T08:43:19+00:00"
 }
