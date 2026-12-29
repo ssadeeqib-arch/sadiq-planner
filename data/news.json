@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-29",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-29",
+   "publishAt": "2026-12-29T17:45:00+01:00",
+   "createdAt": "2026-12-29T14:41:31+00:00",
+   "items": [
+    {
+     "id": "bb4d45cc9663",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Arrives National Assembly To Present 2027 Budget",
+     "summary": "President Bola Tinubu has arrived at the National Assembly to present the 2027 Appropriation Bill to a joint session of the Senate and House of Representatives.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-arrives-national-assembly-to-present-2027-budget/"
+    },
+    {
+     "id": "866acd68d145",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "[LIVE] Tinubu Presents 2027 Appropriation Bill At Joint NASS Session",
+     "summary": "This is Bola Tinubu's fourth budget presentation since his inauguration as President in May, 2023.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/29/live-tinubu-presents-2027-appropriation-bill-at-joint-nass-session/"
+    },
+    {
+     "id": "3a40d21daedc",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: Zamfara APC Leaders, Ex-Governors Roots For Tinubu, Lawal",
+     "summary": "Leaders of the All Progressives Congress (APC) in Zamfara State on Monday closed ranks at the Presidential Campaign Council (PCC) rally in Gusau, mobilising support for President Bola Ahmed Tinubu and Governor Dauda Lawal ahead of the 2027 general elections.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-zamfara-apc-leaders-ex-governors-roots-for-tinubu-lawal/"
+    },
+    {
+     "id": "ac5b9961094e",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Tinubu picked Atiku from political gutters, rehabilitated him – Shettima",
+     "summary": "…As Gov. Lawal seeks stronger action against bandits, fund for victims …Yari lauds President’s efforts against insecurity By Omeiza Ajayi ABUJA: Vice President Kashim Shettima on Monday said President Bola Tinubu picked former Vice-President Atiku Abubakar “from the political gutters and made him what he is today”.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/tinubu-picked-atiku-from-political-gutters-rehabilitated-him-says-shettima/"
+    },
+    {
+     "id": "91c7c4bc1662",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Inside APC, ADC, NDC Manifestos: Tinubu, Atiku, Obi’s Competing Plans For Nigeria",
+     "summary": "With the 2027 general elections approaching, President Bola Tinubu, former Vice-President Atiku Abubakar and Nigeria Democratic Congress (NDC) presidential candidate Peter Obi are offering competing policy prescriptions for Nigeria’s economic, security and development challenges.",
+     "explain": null,
+     "link": "https://leadership.ng/inside-apc-adc-ndc-manifestos-tinubu-atiku-obis-competing-plans-for-nigeria/"
+    },
+    {
+     "id": "71aac1a7265e",
+     "section": "local",
+     "source": "TVC News",
+     "title": "BREAKING: Tinubu Presents N69.3tn 2027 Budget To NASS",
+     "summary": "President Bola Tinubu has proposed a N69.3tn budget for 2027, with N19.5tn earmarked for debt servicing and N26.83tn for capital expenditure.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/breaking-tinubu-presents-n69-3tn-2027-budget-to-nass/"
+    },
+    {
+     "id": "bb8eb4c277f8",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Insecurity: Shettima commissions 20 armoured vehicles in Zamfara",
+     "summary": "Vice President Kashim Shettima on Monday commissioned 20 armoured vehicles donated by Senator Abdul’aziz Yari Abubakar to the Zamfara State Government to support the fight against banditry in the state.",
+     "explain": null,
+     "link": "https://blueprint.ng/insecurity-shettima-commissions-20-armoured-vehicles-in-zamfara/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Tuesday, the twenty-ninth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Tinubu Arrives National Assembly To Present 2027 Budget.",
+    "[LIVE] Tinubu Presents 2027 Appropriation Bill At Joint NASS Session.",
+    "2027: Zamfara APC Leaders, Ex-Governors Roots For Tinubu, Lawal.",
+    "We begin with this.",
+    "President Bola Tinubu has arrived at the National Assembly to present the 2027 Appropriation Bill to a joint session of the Senate and House of Representatives.",
+    "That's from TVC News.",
+    "In other news.",
+    "This is Bola Tinubu's fourth budget presentation since his inauguration as President in May, 2023.",
+    "That's from Channels TV.",
+    "Also today.",
+    "Leaders of the All Progressives Congress (APC) in Zamfara State on Monday closed ranks at the Presidential Campaign Council (PCC) rally in Gusau, mobilising support for President Bola Ahmed Tinubu and Governor Dauda Lawal ahead of the 2027 general elections.",
+    "That's from Leadership.",
+    "Elsewhere.",
+    "…As Gov. Lawal seeks stronger action against bandits, fund for victims …Yari lauds President’s efforts against insecurity By Omeiza Ajayi ABUJA: Vice President Kashim Shettima on Monday said President Bola Tinubu picked former Vice-President Atiku Abubakar “from the political gutters and made him what he is today”.",
+    "That's from Vanguard.",
+    "Meanwhile.",
+    "With the 2027 general elections approaching, President Bola Tinubu, former Vice-President Atiku Abubakar and Nigeria Democratic Congress (NDC) presidential candidate Peter Obi are offering competing policy prescriptions for Nigeria’s economic, security and development challenges.",
+    "That's from Leadership.",
+    "In another development.",
+    "President Bola Tinubu has proposed a N69.3tn budget for 2027, with N19.5tn earmarked for debt servicing and N26.83tn for capital expenditure.",
+    "That's from TVC News.",
+    "And finally.",
+    "Vice President Kashim Shettima on Monday commissioned 20 armoured vehicles donated by Senator Abdul’aziz Yari Abubakar to the Zamfara State Government to support the fight against banditry in the state.",
+    "That's from Blueprint.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-29.mp3",
+    "seconds": 164.0,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-29",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 174.1,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-21",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-21",
-   "publishAt": "2026-12-21T17:45:00+01:00",
-   "createdAt": "2026-12-21T14:41:11+00:00",
-   "items": [
-    {
-     "id": "9af937ec9a93",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "54 INEC staff: Youth leaders commend Amupitan, demand prosecution of culpable officials",
-     "summary": "The Nigeria Youth Leaders Council has commended the Chairman of the Independent National Electoral Commission (INEC), Prof.",
-     "explain": null,
-     "link": "https://blueprint.ng/54-inec-staff-youth-leaders-commend-amupitan-demand-prosecution-of-culpable-officials/"
-    },
-    {
-     "id": "ab3f0453667f",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Breaking: Opposition Coalition postpones Kano unity rally over security concerns",
-     "summary": "The Coalition for Democracy has announced the postponement of its Kano Unity Rally earlier scheduled for Tuesday, December 22, 2026, citing security concerns and the …",
-     "explain": null,
-     "link": "https://blueprint.ng/breaking-opposition-coalition-postpones-kano-unity-rally-over-security-concern/"
-    },
-    {
-     "id": "d37cd05e617b",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "2027: Why we endorsed Tinubu – Adeleke, Accord",
-     "summary": "Osun State Governor, Senator Ademola Adeleke and his party, Accord have formally endorsed the re-election of President Bola Tinubu in 2027, saying the manifestos of the party and the All Progressives Congress APC are similar and that the South deserves a second term.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/2027-why-we-endorsed-tinubu-adeleke-accord/"
-    },
-    {
-     "id": "9c4aa049ffa6",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Ex-Kogi Governorship Aspirant Ugonoh Declares Support For APC Ahead Of 2027 Elections",
-     "summary": "A former Kogi State governorship aspirant and U.S.-based businessman, Saidu Ugonoh, has declared support for the All Progressives Congress (APC) ahead of the 2027 general elections, pledging allegiance to the party’s candidates across all levels of government.",
-     "explain": null,
-     "link": "https://leadership.ng/ex-kogi-governorship-aspirant-ugonoh-declares-support-for-apc-ahead-of-2027-elections/"
-    },
-    {
-     "id": "4401fb9b63de",
-     "section": "local",
-     "source": "TVC News",
-     "title": "APC Chieftain Omole Calls On Peter Obi To Quit Presidential Race Over Bank Account Allegations",
-     "summary": "Prince Ade Omole, a chieftain of the All Progressives Congress (APC), Renewed Hope Global advocate and diaspora mobiliser, has called on the presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, to withdraw from the 2027 presidential race over allegations surrounding a Fidelity Bank account reportedly listed in his asset declarations.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/apc-chieftain-omole-calls-on-peter-obi-to-quit-presidential-race-over-bank-account-allegations/"
-    },
-    {
-     "id": "0416f871971b",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Okorocha: South-East Support For Tinubu Is Strategic Move Towards Igbo Presidency",
-     "summary": "Former Imo State Governor, Rochas Okorocha, has said the South-East’s support for President Bola Tinubu in the 2027 general election is a strategic political move towards securing an Igbo presidency in the future.",
-     "explain": null,
-     "link": "https://leadership.ng/okorocha-south-east-support-for-tinubu-is-strategic-move-towards-igbo-presidency/"
-    },
-    {
-     "id": "415b414a9658",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "NDC Drags Tinubu Over 5-Day Miami Visit",
-     "summary": "The party said while President Tinubu spent five full days enjoying the bright lights of Miami on an extended holiday, Nigeria’s national electricity grid suffered successive collapses, plunging the country into darkness.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/21/ndc-drags-tinubu-over-5-day-miami-holiday-amid-plateau-killings-power-outages/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Monday, the twenty-first of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "54 INEC staff: Youth leaders commend Amupitan, demand prosecution of culpable officials.",
-    "Breaking: Opposition Coalition postpones Kano unity rally over security concerns.",
-    "2027: Why we endorsed Tinubu – Adeleke, Accord.",
-    "We begin with this.",
-    "The Nigeria Youth Leaders Council has commended the Chairman of the Independent National Electoral Commission (INEC), Prof.",
-    "That's from Blueprint.",
-    "In other news.",
-    "The Coalition for Democracy has announced the postponement of its Kano Unity Rally earlier scheduled for Tuesday, December 22, 2026, citing security concerns and the ….",
-    "That's from Blueprint.",
-    "Also today.",
-    "Osun State Governor, Senator Ademola Adeleke and his party, Accord have formally endorsed the re-election of President Bola Tinubu in 2027, saying the manifestos of the party and the All Progressives Congress APC are similar and that the South deserves a second term.",
-    "That's from Vanguard.",
-    "Elsewhere.",
-    "A former Kogi State governorship aspirant and U.S.-based businessman, Saidu Ugonoh, has declared support for the All Progressives Congress (APC) ahead of the 2027 general elections, pledging allegiance to the party’s candidates across all levels of government.",
-    "That's from Leadership.",
-    "Meanwhile.",
-    "Prince Ade Omole, a chieftain of the All Progressives Congress (APC), Renewed Hope Global advocate and diaspora mobiliser, has called on the presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, to withdraw from the 2027 presidential race over allegations surrounding a Fidelity Bank account reportedly listed in his asset declarations.",
-    "That's from TVC News.",
-    "In another development.",
-    "Former Imo State Governor, Rochas Okorocha, has said the South-East’s support for President Bola Tinubu in the 2027 general election is a strategic political move towards securing an Igbo presidency in the future.",
-    "That's from Leadership.",
-    "And finally.",
-    "The party said while President Tinubu spent five full days enjoying the bright lights of Miami on an extended holiday, Nigeria’s national electricity grid suffered successive collapses, plunging the country into darkness.",
-    "That's from Channels TV.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-21.mp3",
-    "seconds": 165.9,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-29T08:43:19+00:00"
+ "updatedAt": "2026-12-29T14:43:02+00:00"
 }
