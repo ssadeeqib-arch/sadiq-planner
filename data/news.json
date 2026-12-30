@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-30",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-30",
+   "publishAt": "2026-12-30T17:45:00+01:00",
+   "createdAt": "2026-12-30T14:41:16+00:00",
+   "items": [
+    {
+     "id": "6e5b55e7bfa4",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "How Tinubu made history as first president to present budget while sitting",
+     "summary": "President Bola Tinubu on Tuesday told lawmakers that the rigours of his re-election campaign and increasing strain on his knee prevented him from standing to deliver his 2027 budget speech before a joint session of the National Assembly.",
+     "explain": null,
+     "link": "https://dailytrust.com/how-tinubu-made-history-as-first-president-to-present-budget-while-sitting/"
+    },
+    {
+     "id": "2ea41e0789e1",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Chukwueke Targets 40–60% Tinubu Votes For Tinubu In Southeast",
+     "summary": "A member of the All Progressives Congress Presidential Campaign Council, Jerry Chukwueke, says the South-East is working towards delivering between 40 and 60 per cent of votes for President Bola Tinubu in the 2027 presidential election.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/chukwueke-targets-40-60-tinubu-votes-for-tinubu-in-southeast/"
+    },
+    {
+     "id": "624212e43ca7",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "APC governors strategise for Tinubu’s 2027 re-election",
+     "summary": "“We are currently moving across the country to showcase the achievements of the APC-led Federal Government and galvanise grassroots support ahead of the elections.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/apc-governors-strategise-for-tinubus-2027-re-election/"
+    },
+    {
+     "id": "bd47a7a13ad2",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027: Bafarawa lauds Tinubu’s achievements, confident of APC success",
+     "summary": "A chieftain of the All Progressives Congress (APC) in Sokoto State, Alhaji Sagir Bafarawa, says President Bola Tinubu’s achievements and performance records will secure his …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-bafarawa-lauds-tinubus-achievements-confident-of-apc-success/"
+    },
+    {
+     "id": "6777908e8174",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "TINUBU TO INEC: Your loyalty is to Constitution, not me",
+     "summary": "…Says no pressure, inducement, intimidation or influence should bend your judgment …No honeymoon, excuses, Amupitan sets four targets for new RECs …Declares loyalty to constitution, vows to combat violence, rigging, vote-buying By Johnbosco Agbakwuru & Omeiza Ajayi ABUJA — PRESIDENT Bola Tinubu yesterday challenged the Independent National Electoral Commission, INEC, to resist pressure, inducement, intimidation …",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/tinubu-to-inec-your-loyalty-is-to-constitution-not-me/"
+    },
+    {
+     "id": "36b50863a989",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Three budgets, one fiscal crisis",
+     "summary": "President Bola Ahmed Tinubu on Tuesday presented the 2027 Appropriation Bill to the National Assembly, two days before the end of the fiscal year, raising concerns about the administration’s budget crisis.",
+     "explain": null,
+     "link": "https://dailytrust.com/three-budgets-one-fiscal-crisis/"
+    },
+    {
+     "id": "c7b178e20635",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Adebayo Urges INEC To Publish List Of All SDP Candidates",
+     "summary": "Prince Adewole Adebayo, presidential candidate of the Social Democratic Party (SDP) and Legal Counsel to the Sadiq Gombe-led SDP, has urged the Independent National Electoral Commission (INEC) to publish the names of all the party’s duly nominated candidates for the 2027 general elections.",
+     "explain": null,
+     "link": "https://leadership.ng/adebayo-urges-inec-to-publish-list-of-all-sdp-candidates/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Wednesday, the thirtieth of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "How Tinubu made history as first president to present budget while sitting.",
+    "Chukwueke Targets 40–60% Tinubu Votes For Tinubu In Southeast.",
+    "APC governors strategise for Tinubu’s 2027 re-election.",
+    "We begin with this.",
+    "President Bola Tinubu on Tuesday told lawmakers that the rigours of his re-election campaign and increasing strain on his knee prevented him from standing to deliver his 2027 budget speech before a joint session of the National Assembly.",
+    "That's from Daily Trust.",
+    "In other news.",
+    "A member of the All Progressives Congress Presidential Campaign Council, Jerry Chukwueke, says the South-East is working towards delivering between 40 and 60 per cent of votes for President Bola Tinubu in the 2027 presidential election.",
+    "That's from TVC News.",
+    "Also today.",
+    "“We are currently moving across the country to showcase the achievements of the APC-led Federal Government and galvanise grassroots support ahead of the elections.",
+    "That's from Vanguard.",
+    "Elsewhere.",
+    "A chieftain of the All Progressives Congress (APC) in Sokoto State, Alhaji Sagir Bafarawa, says President Bola Tinubu’s achievements and performance records will secure his ….",
+    "That's from Blueprint.",
+    "Meanwhile.",
+    "…Says no pressure, inducement, intimidation or influence should bend your judgment …No honeymoon, excuses, Amupitan sets four targets for new RECs …Declares loyalty to constitution, vows to combat violence, rigging, vote-buying By Johnbosco Agbakwuru & Omeiza Ajayi ABUJA — PRESIDENT Bola Tinubu yesterday challenged the Independent National Electoral Commission, INEC, to resist pressure, inducement, intimidation ….",
+    "That's from Vanguard.",
+    "In another development.",
+    "President Bola Ahmed Tinubu on Tuesday presented the 2027 Appropriation Bill to the National Assembly, two days before the end of the fiscal year, raising concerns about the administration’s budget crisis.",
+    "That's from Daily Trust.",
+    "And finally.",
+    "Prince Adewole Adebayo, presidential candidate of the Social Democratic Party (SDP) and Legal Counsel to the Sadiq Gombe-led SDP, has urged the Independent National Electoral Commission (INEC) to publish the names of all the party’s duly nominated candidates for the 2027 general elections.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-30.mp3",
+    "seconds": 168.1,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-30",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 174.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-22",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-22",
-   "publishAt": "2026-12-22T17:45:00+01:00",
-   "createdAt": "2026-12-22T14:41:18+00:00",
-   "items": [
-    {
-     "id": "6efba75df503",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Shettima Arrives Gombe For APC’s Presidential Campaign Rally",
-     "summary": "Vice President Kashim Shettima has arrived in Gombe State to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 16, 2027 election.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/shettima-arrives-gombe-for-apcs-presidential-campaign-rally/"
-    },
-    {
-     "id": "b58d38ad4d55",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Political defections in Nigeria: How top politicians switched parties before 2027 elections",
-     "summary": "Nigeria’s political landscape is witnessing renewed movement of politicians across party lines as preparations for the 2027 general elections gather momentum.",
-     "explain": null,
-     "link": "https://blueprint.ng/political-defections-in-nigeria-how-top-politicians-switched-parties-before-2027-elections/"
-    },
-    {
-     "id": "d11d3dcc2959",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: Court orders INEC to delist 3 governorship candidates, deputies in Niger",
-     "summary": "A Federal High Court sitting in Minna has ordered the Independent National Electoral Commission (INEC) to delist the names of three governorship candidates from contesting …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-court-orders-inec-to-delist-3-governorship-candidates-deputies-in-niger/"
-    },
-    {
-     "id": "945523f03460",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "‘Atiku Did Not Privatise ADC’, Media Adviser Replies Tinubu",
-     "summary": "Speaking at the APC presidential campaign rally in Abuja on 21 December, Tinubu was reported as saying: “Atiku was in charge.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/22/atiku-did-not-privatise-adc-media-adviser-replies-tinubu/"
-    },
-    {
-     "id": "58d32f26d6ee",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "I’ll win 2027 election, Tinubu declares at Abuja rally",
-     "summary": "President Bola Tinubu has declared that he will win the January 16, 2027, presidential election, assuring residents of the Federal Capital Territory FCT that talk of moving the capital to Lagos was a lie.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/ill-win-2027-election-tinubu-declares-at-abuja-rally/"
-    },
-    {
-     "id": "9830d94e0cce",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Court bars NDC from contesting 2027 Kano governorship election",
-     "summary": "The judge further ruled that INEC had the discretion to exclude a political party from its final list of candidates if it failed to comply with Section 77(4) of the Electoral Act",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/breaking-court-rules-ndc-ineligible-to-contest-2027-kano-governorship-election/"
-    },
-    {
-     "id": "c9507a425224",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Kwankwasiyya To Appeal Court Ruling Barring NDC From Kano Governorship Race",
-     "summary": "The Kwankwasiyya Movement has vowed to appeal the Federal High Court judgment barring the Nigeria Democratic Congress (NDC) from fielding a candidate in the 2027 Kano State governorship election.",
-     "explain": null,
-     "link": "https://leadership.ng/kwankwasiyya-to-appeal-court-ruling-barring-ndc-from-kano-governorship-race/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Tuesday, the twenty-second of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "Shettima Arrives Gombe For APC’s Presidential Campaign Rally.",
-    "Political defections in Nigeria: How top politicians switched parties before 2027 elections.",
-    "2027 elections: Court orders INEC to delist 3 governorship candidates, deputies in Niger.",
-    "We begin with this.",
-    "Vice President Kashim Shettima has arrived in Gombe State to represent President Bola Tinubu at the All Progressives Congress (APC) presidential campaign rally ahead of the January 16, 2027 election.",
-    "That's from TVC News.",
-    "In other news.",
-    "Nigeria’s political landscape is witnessing renewed movement of politicians across party lines as preparations for the 2027 general elections gather momentum.",
-    "That's from Blueprint.",
-    "Also today.",
-    "A Federal High Court sitting in Minna has ordered the Independent National Electoral Commission (INEC) to delist the names of three governorship candidates from contesting ….",
-    "That's from Blueprint.",
-    "Elsewhere.",
-    "Speaking at the APC presidential campaign rally in Abuja on 21 December, Tinubu was reported as saying: “Atiku was in charge.",
-    "That's from Channels TV.",
-    "Meanwhile.",
-    "President Bola Tinubu has declared that he will win the January 16, 2027, presidential election, assuring residents of the Federal Capital Territory FCT that talk of moving the capital to Lagos was a lie.",
-    "That's from Vanguard.",
-    "In another development.",
-    "The judge further ruled that INEC had the discretion to exclude a political party from its final list of candidates if it failed to comply with Section 77(4) of the Electoral Act.",
-    "That's from Vanguard.",
-    "And finally.",
-    "The Kwankwasiyya Movement has vowed to appeal the Federal High Court judgment barring the Nigeria Democratic Congress (NDC) from fielding a candidate in the 2027 Kano State governorship election.",
-    "That's from Leadership.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-22.mp3",
-    "seconds": 146.0,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-30T08:42:58+00:00"
+ "updatedAt": "2026-12-30T14:42:02+00:00"
 }
