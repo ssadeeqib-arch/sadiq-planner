@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-30",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-30",
+   "publishAt": "2026-12-30T10:30:00+01:00",
+   "createdAt": "2026-12-30T08:41:25+00:00",
+   "items": [
+    {
+     "id": "9a902a326a84",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Nigeria’s N69.38 trillion 2027 budget faces credibility test over revenue, debt — Economists",
+     "summary": "Economists and public finance experts have raised concerns about the credibility and implementation of Nigeria’s proposed N69.38 trillion 2027 budget, warning that revenue shortfalls, rising debt obligations and overlapping budget cycles could undermine its economic objectives.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/30/nigerias-n69-38-trillion-2027-budget-faces-credibility-test-over-revenue-debt-economists/"
+    },
+    {
+     "id": "00aa978659f5",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Local refineries receive 182.5m barrels of crude in 2026 — NUPRC",
+     "summary": "Dangote Refinery takes 98%, as domestic crude supply compliance rises to 86% •Oil output peaks at 1.91mbpd as NUPRC eyes 2mbpd in 2027 By Obas Esiedesa, Abuja Local refineries received a total of 182.5 million barrels of crude oil under Nigeria’s Domestic Crude Supply Obligation, DCSO, in 2026, with Dangote Refinery accounting for 98 per …",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/local-refineries-receive-182-5m-barrels-of-crude-in-2026-nuprc/"
+    },
+    {
+     "id": "d6b310e291be",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Dollar to Naira exchange rate today, December 29, 2026",
+     "summary": "The Nigerian naira is trading at ₦1,397.46 per dollar on the official Nigerian Foreign Exchange Market (NFEM) window on Tuesday, December 29, 2026, according to data published by the Central Bank of Nigeria (CBN), while dealers on the parallel market are quoting the greenback at an average of ₦1,495 to ₦1,500 per dollar.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-29-2026/"
+    },
+    {
+     "id": "fca63cadb7d7",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Sets 4.81% GDP Growth, 12.64% Inflation Targets For 2027",
+     "summary": "President Bola Tinubu has proposed a 4.81 per cent economic growth rate and average inflation of 12.64 per cent as key assumptions underpinning Nigeria’s 2027 budget.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-sets-4-81-gdp-growth-12-64-inflation-targets-for-2027/"
+    },
+    {
+     "id": "ba103d53039e",
+     "section": "local",
+     "source": "TVC News",
+     "title": "EXPLAINER: Nigeria’s ₦69.38tn 2027 Budget – What It Means, Where the Money Will Go, What Nigerians Should Expect",
+     "summary": "President Bola Tinubu has presented a proposed ₦69.38 tn 2027 budget, christened the Budget of Continuity, Fiscal Transformation and Accelerated Growth, outlining his administration’s priorities for the country’s economy, infrastructure, security and social development.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/explainer-nigerias-%e2%82%a669-38tn-2027-budget-what-it-means-where-the-money-will-go-what-nigerians-should-expect/"
+    },
+    {
+     "id": "ea15f6080eee",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Indian shares gain as oil prices ease",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5"
+    },
+    {
+     "id": "135a92db900d",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+     "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+    },
+    {
+     "id": "9b2ab932b290",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
+     "summary": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Wednesday, the thirtieth of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Nigeria’s N69.38 trillion 2027 budget faces credibility test over revenue, debt — Economists.",
+    "Local refineries receive 182.5m barrels of crude in 2026 — NUPRC.",
+    "Dollar to Naira exchange rate today, December 29, 2026.",
+    "We begin at home.",
+    "Economists and public finance experts have raised concerns about the credibility and implementation of Nigeria’s proposed N69.38 trillion 2027 budget, warning that revenue shortfalls, rising debt obligations and overlapping budget cycles could undermine its economic objectives.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "Dangote Refinery takes 98%, as domestic crude supply compliance rises to 86% •Oil output peaks at 1.91mbpd as NUPRC eyes 2mbpd in 2027 By Obas Esiedesa, Abuja Local refineries received a total of 182.5 million barrels of crude oil under Nigeria’s Domestic Crude Supply Obligation, DCSO, in 2026, with Dangote Refinery accounting for 98 per ….",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "The Nigerian naira is trading at ₦1,397.46 per dollar on the official Nigerian Foreign Exchange Market (NFEM) window on Tuesday, December 29, 2026, according to data published by the Central Bank of Nigeria (CBN), while dealers on the parallel market are quoting the greenback at an average of ₦1,495 to ₦1,500 per dollar.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "President Bola Tinubu has proposed a 4.81 per cent economic growth rate and average inflation of 12.64 per cent as key assumptions underpinning Nigeria’s 2027 budget.",
+    "That's from TVC News.",
+    "Elsewhere at home.",
+    "President Bola Tinubu has presented a proposed ₦69.38 tn 2027 budget, christened the Budget of Continuity, Fiscal Transformation and Accelerated Growth, outlining his administration’s priorities for the country’s economy, infrastructure, security and social development.",
+    "That's from TVC News.",
+    "Now, to the global economy.",
+    "Indian shares gain as oil prices ease.",
+    "That's from Reuters.",
+    "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+    "That's from CNBC.",
+    "And finally.",
+    "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
+    "That's from Al Jazeera.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-30.mp3",
+    "seconds": 200.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-29",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 146.0,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-22",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-22",
-   "publishAt": "2026-12-22T10:30:00+01:00",
-   "createdAt": "2026-12-22T07:52:23+00:00",
-   "items": [
-    {
-     "id": "205a5ca81d69",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Nigerian stock market opens week with N470.76 billion gain",
-     "summary": "The Nigerian stock market opened the week on a positive note on Monday, December 21, 2026, gaining N470.76 billion as buying interest in selected banking, consumer goods and agricultural stocks lifted market valuation.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/21/nigerian-stock-market-opens-week-with-n470-76-billion-gain/"
-    },
-    {
-     "id": "8f29fb1737e3",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "SEC vows tougher sanctions for capital market violators in 2027",
-     "summary": "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/"
-    },
-    {
-     "id": "4e19285865bb",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Sanwo-Olu bags CIS fellowship, pledges to deepen capital market",
-     "summary": "By Peter Egwuatu Lagos State Governor, Babajide Sanwo-Olu, has been invested as a Fellow of the Chartered Institute of Stockbrokers (CIS), pledging to strengthen collaboration with the professional body and support initiatives aimed at deepening Nigeria’s capital market.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/sanwo-olu-bags-cis-fellowship-pledges-to-deepen-capital-market/"
-    },
-    {
-     "id": "c460a896216a",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Anambra Assembly passes 2027 budget, approves Soludo ‘s request to borrow ₦200 billion",
-     "summary": "Anambra State House of Assembly, Monday, approved governor Chukwuma Soludo’s requests to borrow a sum of ₦200 billion to finance capital projects in the 2027 …",
-     "explain": null,
-     "link": "https://blueprint.ng/anambra-assembly-passes-2027-budget-approves-soludo-s-request-to-borrow-%e2%82%a6200-billion/"
-    },
-    {
-     "id": "7d5438623836",
-     "section": "local",
-     "source": "TVC News",
-     "title": "NMDPRA Unveils $30bn Investment Plan To Expand Gas Access",
-     "summary": "By Boluwatife Kehinde-Idowu The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled plans to attract $30 billion in private investment into Nigeria’s gas infrastructure by 2030, as part of efforts to expand domestic gas distribution to homes, businesses, industries and power plants.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/nmdpra-unveils-30bn-investment-plan-to-expand-gas-access/"
-    },
-    {
-     "id": "380365b9c9dd",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Wall Street and oil gain as investors eye AI, inflation risks",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
-    },
-    {
-     "id": "b83302299fa5",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-     "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
-    },
-    {
-     "id": "424ce04dec09",
-     "section": "world",
-     "source": "BBC News",
-     "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-     "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-     "explain": null,
-     "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Tuesday, the twenty-second of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Nigerian stock market opens week with N470.76 billion gain.",
-    "SEC vows tougher sanctions for capital market violators in 2027.",
-    "Sanwo-Olu bags CIS fellowship, pledges to deepen capital market.",
-    "We begin at home.",
-    "The Nigerian stock market opened the week on a positive note on Monday, December 21, 2026, gaining N470.76 billion as buying interest in selected banking, consumer goods and agricultural stocks lifted market valuation.",
-    "That's from Nairametrics.",
-    "Also at home.",
-    "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
-    "That's from Vanguard.",
-    "Still in Nigeria.",
-    "By Peter Egwuatu Lagos State Governor, Babajide Sanwo-Olu, has been invested as a Fellow of the Chartered Institute of Stockbrokers (CIS), pledging to strengthen collaboration with the professional body and support initiatives aimed at deepening Nigeria’s capital market.",
-    "That's from Vanguard.",
-    "In other business news.",
-    "Anambra State House of Assembly, Monday, approved governor Chukwuma Soludo’s requests to borrow a sum of ₦200 billion to finance capital projects in the 2027 ….",
-    "That's from Blueprint.",
-    "Elsewhere at home.",
-    "By Boluwatife Kehinde-Idowu The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has unveiled plans to attract $30 billion in private investment into Nigeria’s gas infrastructure by 2030, as part of efforts to expand domestic gas distribution to homes, businesses, industries and power plants.",
-    "That's from TVC News.",
-    "Now, to the global economy.",
-    "Wall Street and oil gain as investors eye AI, inflation risks.",
-    "That's from Reuters.",
-    "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
-    "That's from CNBC.",
-    "And finally.",
-    "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-    "That's from BBC News.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-22.mp3",
-    "seconds": 174.1,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-29T14:43:02+00:00"
+ "updatedAt": "2026-12-30T08:42:58+00:00"
 }
