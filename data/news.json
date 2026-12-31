@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2026-12-31",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2026-12-31",
+   "publishAt": "2026-12-31T17:45:00+01:00",
+   "createdAt": "2026-12-31T14:41:14+00:00",
+   "items": [
+    {
+     "id": "799729bb5fe5",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Tinubu Must Account For Previous Budgets, N100trn Borrowing Before New Promises – Peter Obi",
+     "summary": "The presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, has challenged President Bola Tinubu to provide a transparent account of previous national budgets and approximately N100 trillion in borrowings before asking Nigerians to place their trust in another bud Obi said the President must explain how funds appropriated under previous budgets were utilised …",
+     "explain": null,
+     "link": "https://leadership.ng/tinubu-must-account-for-previous-budgets-n100trn-borrowing-before-new-promises-peter-obi/"
+    },
+    {
+     "id": "1f65e895f776",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Gov Ododo Signs N940.17bn Kogi 2027 Budget Into Law",
+     "summary": "Governor of Kogi State, Usman Ododo, has signed the 2027 budget, valued at more than N940.17bn, into law following its passage by the State House of Assembly.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/gov-ododo-signs-n940-17bn-kogi-2027-budget-into-law/"
+    },
+    {
+     "id": "d078dc8f666b",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Atiku, other candidates on the edge over court judgements 16 days to 2027 elections",
+     "summary": "With the 2027 general elections approaching, a series of court judgments involving prominent politicians and political parties is reshaping the electoral landscape, raising questions about …",
+     "explain": null,
+     "link": "https://blueprint.ng/atiku-other-candidates-on-the-edge-over-court-judgements-16-days-to-2027-elections/"
+    },
+    {
+     "id": "14e1bd1621c1",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "National security: FG has powers to deal with you, APC-PCC warns Atiku",
+     "summary": "The All Progressives Congress Presidential Campaign Council APC-PCC has declared that the Federal Government has the capacity to deal decisively with any threat to national stability, warning former Vice President and presidential candidate of the African Democratic Congress ADC, Atiku Abubakar, against his constant resort to issuing threats against Nigeria's corporate existence.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/national-security-fg-has-powers-to-deal-with-you-apc-pcc-warns-atiku/"
+    },
+    {
+     "id": "72fc2739f754",
+     "section": "local",
+     "source": "Leadership",
+     "title": "ADC Accuses Tinubu, APC Of Using State Institutions To Intimidate Opposition",
+     "summary": "The African Democratic Congress (ADC) has accused President Bola Tinubu and the ruling All Progressives Congress (APC) of seeking to use federal institutions to threaten and silence opposition figures ahead of the 2027 general elections.",
+     "explain": null,
+     "link": "https://leadership.ng/adc-accuses-tinubu-apc-of-using-state-institutions-to-intimidate-opposition/"
+    },
+    {
+     "id": "2fc0349ddff9",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "Governor Aiyedatiwa Signs ₦989.49bn 2027 Ondo Appropriation Bill Into Law",
+     "summary": "According to the governor, the budget aligns with the administration's OUR EASE Agenda, which prioritises security, investment, infrastructure, economic activities and public welfare.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2026/12/31/governor-aiyedatiwa-signs-%e2%82%a6989-49bn-2027-ondo-appropriation-bill-into-law/"
+    },
+    {
+     "id": "93af8c75bdc3",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Protest as court overturns ruling recognising Adebutu as Ogun gov’ship candidate",
+     "summary": "Some party members and residents have protested against the Court of Appeal judgement that overturned a Federal High Court ruling ordering the Independent National Electoral Commission (INEC) to reinstate Ladi Adebutu as the Peoples Democratic Party’s governorship candidate in Ogun State ahead of the 2027 elections.",
+     "explain": null,
+     "link": "https://dailytrust.com/protest-as-court-overturns-ruling-recognising-adebutu-as-ogun-govship-candidate/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Thursday, the thirty-first of December. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "Tinubu Must Account For Previous Budgets, N100trn Borrowing Before New Promises – Peter Obi.",
+    "Gov Ododo Signs N940.17bn Kogi 2027 Budget Into Law.",
+    "Atiku, other candidates on the edge over court judgements 16 days to 2027 elections.",
+    "We begin with this.",
+    "The presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, has challenged President Bola Tinubu to provide a transparent account of previous national budgets and approximately N100 trillion in borrowings before asking Nigerians to place their trust in another bud Obi said the President must explain how funds appropriated under previous budgets were utilised ….",
+    "That's from Leadership.",
+    "In other news.",
+    "Governor of Kogi State, Usman Ododo, has signed the 2027 budget, valued at more than N940.17bn, into law following its passage by the State House of Assembly.",
+    "That's from TVC News.",
+    "Also today.",
+    "With the 2027 general elections approaching, a series of court judgments involving prominent politicians and political parties is reshaping the electoral landscape, raising questions about ….",
+    "That's from Blueprint.",
+    "Elsewhere.",
+    "The All Progressives Congress Presidential Campaign Council APC-PCC has declared that the Federal Government has the capacity to deal decisively with any threat to national stability, warning former Vice President and presidential candidate of the African Democratic Congress ADC, Atiku Abubakar, against his constant resort to issuing threats against Nigeria's corporate existence.",
+    "That's from Vanguard.",
+    "Meanwhile.",
+    "The African Democratic Congress (ADC) has accused President Bola Tinubu and the ruling All Progressives Congress (APC) of seeking to use federal institutions to threaten and silence opposition figures ahead of the 2027 general elections.",
+    "That's from Leadership.",
+    "In another development.",
+    "According to the governor, the budget aligns with the administration's OUR EASE Agenda, which prioritises security, investment, infrastructure, economic activities and public welfare.",
+    "That's from Channels TV.",
+    "And finally.",
+    "Some party members and residents have protested against the Court of Appeal judgement that overturned a Federal High Court ruling ordering the Independent National Electoral Commission (INEC) to reinstate Ladi Adebutu as the Peoples Democratic Party’s governorship candidate in Ogun State ahead of the 2027 elections.",
+    "That's from Daily Trust.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-31.mp3",
+    "seconds": 186.4,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2026-12-31",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 169.0,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-23",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-23",
-   "publishAt": "2026-12-23T17:45:00+01:00",
-   "createdAt": "2026-12-23T14:41:14+00:00",
-   "items": [
-    {
-     "id": "8d830919be90",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Presidential Campaign Rally: When Gombe Stood Still For Tinubu, APC",
-     "summary": "Gombe State witnessed an extraordinary display of political solidarity and popular enthusiasm as thousands of APC supporters and residents thronged the Township Stadium and adjoining streets to welcome the presidential campaign delegation led by Vice-President Kashim Shettima, who represented President Bola Ahmed Tinubu.",
-     "explain": null,
-     "link": "https://leadership.ng/presidential-campaign-rally-when-gombe-stood-still-for-tinubu-apc/"
-    },
-    {
-     "id": "523aa840e739",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Uganda’s Ruling Party Endorses Museveni’s Son For 2031 Presidential Election",
-     "summary": "Uganda’s ruling party has endorsed the country’s military chief, Muhoozi Kainerugaba, son of President Yoweri Museveni, as its candidate for the 2031 presidential election, according to Reuters.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/ugandas-ruling-party-endorses-musevenis-son-for-2031-presidential-election/"
-    },
-    {
-     "id": "959854de96cb",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Muhamid Arabs’ influx: Police minister urges vigilance in Yobe border communities",
-     "summary": "The Minister of Police Affairs, Senator Ibrahim Gaidam, has called on residents of Geidam and other border communities to remain highly vigilant and promptly report any suspicious movements to security agencies.",
-     "explain": null,
-     "link": "https://dailytrust.com/muhamid-arabs-influx-police-minister-urges-vigilance-in-yobe-border-communities/"
-    },
-    {
-     "id": "aa49a6d1baf8",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Judge Tinubu By His Achievements, Not Promises, Shettima Tells Nigerians",
-     "summary": "Vice President Kashim Shettima stated that President Bola Ahmed Tinubu’s 2027 re-election bid is anchored by his administration’s development record rather than mere promises, citing key milestones reached in infrastructure projects and economic reforms.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-judge-tinubu-by-his-achievements-not-promises-shettima-tells-nigerians/"
-    },
-    {
-     "id": "9ffe9b59826b",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Jonathan Threatens To Sue Donald Duke Over Claims Of US Pressure During 2015 Election",
-     "summary": "Former President Goodluck Jonathan has threatened legal action against former Cross River State Governor and Peoples Redemption Party (PRP) presidential candidate, Donald Duke, over allegations that the United States government pressured him to concede the 2015 presidential election.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/jonathan-threatens-to-sue-donald-duke-over-claims-of-us-pressure-during-2015-election/"
-    },
-    {
-     "id": "b9335d485237",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Niger: 6 political thugs die in 2027 governorship campaign rally attack",
-     "summary": "Six people have reportedly been killed in a violent clash between political thugs and local vigilantes during Governor Mohammed Umaru Bago’s governorship campaign rally in …",
-     "explain": null,
-     "link": "https://blueprint.ng/niger-6-political-thugs-die-in-2027-governorship-campaign-rally-attack/"
-    },
-    {
-     "id": "c5d2153690c4",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: Kwakwasiya vows to appeal judgement against Kano governorship candidate",
-     "summary": "The Federal High Court sitting in Kano, Kano state, has barred the candidate of the Nigeria Democratic Congress (NDC), Abdussalam Aminu Gwarzo, from contesting in …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-kwakwasiya-vows-to-appeal-judgement-against-kano-governorship-candidate/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Wednesday, the twenty-third of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "Presidential Campaign Rally: When Gombe Stood Still For Tinubu, APC.",
-    "Uganda’s Ruling Party Endorses Museveni’s Son For 2031 Presidential Election.",
-    "Muhamid Arabs’ influx: Police minister urges vigilance in Yobe border communities.",
-    "We begin with this.",
-    "Gombe State witnessed an extraordinary display of political solidarity and popular enthusiasm as thousands of APC supporters and residents thronged the Township Stadium and adjoining streets to welcome the presidential campaign delegation led by Vice-President Kashim Shettima, who represented President Bola Ahmed Tinubu.",
-    "That's from Leadership.",
-    "In other news.",
-    "Uganda’s ruling party has endorsed the country’s military chief, Muhoozi Kainerugaba, son of President Yoweri Museveni, as its candidate for the 2031 presidential election, according to Reuters.",
-    "That's from TVC News.",
-    "Also today.",
-    "The Minister of Police Affairs, Senator Ibrahim Gaidam, has called on residents of Geidam and other border communities to remain highly vigilant and promptly report any suspicious movements to security agencies.",
-    "That's from Daily Trust.",
-    "Elsewhere.",
-    "Vice President Kashim Shettima stated that President Bola Ahmed Tinubu’s 2027 re-election bid is anchored by his administration’s development record rather than mere promises, citing key milestones reached in infrastructure projects and economic reforms.",
-    "That's from Leadership.",
-    "Meanwhile.",
-    "Former President Goodluck Jonathan has threatened legal action against former Cross River State Governor and Peoples Redemption Party (PRP) presidential candidate, Donald Duke, over allegations that the United States government pressured him to concede the 2015 presidential election.",
-    "That's from TVC News.",
-    "In another development.",
-    "Six people have reportedly been killed in a violent clash between political thugs and local vigilantes during Governor Mohammed Umaru Bago’s governorship campaign rally in ….",
-    "That's from Blueprint.",
-    "And finally.",
-    "The Federal High Court sitting in Kano, Kano state, has barred the candidate of the Nigeria Democratic Congress (NDC), Abdussalam Aminu Gwarzo, from contesting in ….",
-    "That's from Blueprint.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-23.mp3",
-    "seconds": 163.6,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-31T08:42:42+00:00"
+ "updatedAt": "2026-12-31T14:42:32+00:00"
 }
