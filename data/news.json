@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2026-12-31",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2026-12-31",
+   "publishAt": "2026-12-31T10:30:00+01:00",
+   "createdAt": "2026-12-31T08:41:37+00:00",
+   "items": [
+    {
+     "id": "109398a5cc02",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Nigerian Economy to expand by 5.13%, external reserves move up $58.49 billion in 2027 – CBN",
+     "summary": "The Central Bank of Nigeria (CBN) has projected that the Nigerian economy will grow by 5.13 per cent in 2027, while average headline inflation is …",
+     "explain": null,
+     "link": "https://blueprint.ng/nigerian-economy-to-expand-by-5-13-external-reserves-move-up-58-49-billion-in-2027-cbn/"
+    },
+    {
+     "id": "79fd1a710e03",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "Nigeria’s 2027 Proposed Budget And Opportunities For Capital Market Development",
+     "summary": "President Bola Ahmed Tinubu’s 2027 Budget of Continuity, Fiscal Transformation and Accelerated Growth presents an important opportunity to strengthen the capital market as a driver of investment, enterprise development and national prosperity.",
+     "explain": null,
+     "link": "https://dailytrust.com/nigerias-2027-proposed-budget-and-opportunities-for-capital-market-development/"
+    },
+    {
+     "id": "00aa978659f5",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Local refineries receive 182.5m barrels of crude in 2026 — NUPRC",
+     "summary": "Dangote Refinery takes 98%, as domestic crude supply compliance rises to 86% •Oil output peaks at 1.91mbpd as NUPRC eyes 2mbpd in 2027 By Obas Esiedesa, Abuja Local refineries received a total of 182.5 million barrels of crude oil under Nigeria’s Domestic Crude Supply Obligation, DCSO, in 2026, with Dangote Refinery accounting for 98 per …",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2026/12/local-refineries-receive-182-5m-barrels-of-crude-in-2026-nuprc/"
+    },
+    {
+     "id": "632261c097a7",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Naira strengthens to N1,384/$, strongest closing level in four weeks",
+     "summary": "The naira appreciated by N6 against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Wednesday, December 30, 2026, closing at N1,384/$, its strongest level in four weeks.",
+     "explain": null,
+     "link": "https://nairametrics.com/2026/12/31/naira-strengthens-to-n1384-strongest-closing-level-in-four-weeks/"
+    },
+    {
+     "id": "ab5349a89ddc",
+     "section": "local",
+     "source": "TVC News",
+     "title": "CBN Projects Stronger Economic Prospects For Nigeria In 2027",
+     "summary": "The Central Bank of Nigeria (CBN) has released its 2027 Macroeconomic Outlook, outlining the economic opportunities, projections and policy priorities expected to shape the country’s economic performance in the coming year.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/cbn-projects-stronger-economic-prospects-for-nigeria-in-2027/"
+    },
+    {
+     "id": "46165fbaffb8",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Citigroup Global Markets Holdings Medium Term Senior Notes REX 3x Long Crude Oil ETN Series N (UWTU.N) | Stock Price & Latest News",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaMnN5eUtNc0stQS1NeGlJTnQ1Wm5SaUIydnFCZHJ3bE90bkVadDdqTnI2dHowcE1xYzc1QW9lSzR6X1ZCUnp6UXZlWlVGYk9weXM1RG84YWc5VWREalh6OVl2RXBQSXV6RGhSbg?oc=5"
+    },
+    {
+     "id": "343a9d57dd64",
+     "section": "world",
+     "source": "CNBC",
+     "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+     "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
+    },
+    {
+     "id": "60681a4a72ba",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "AI in 2027: What experts and investment banks predict",
+     "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Thursday, the thirty-first of December. This is your business and economy update.",
+    "Here are the headlines.",
+    "Nigerian Economy to expand by 5.13%, external reserves move up $58.49 billion in 2027 – CBN.",
+    "Nigeria’s 2027 Proposed Budget And Opportunities For Capital Market Development.",
+    "Local refineries receive 182.5m barrels of crude in 2026 — NUPRC.",
+    "We begin at home.",
+    "The Central Bank of Nigeria (CBN) has projected that the Nigerian economy will grow by 5.13 per cent in 2027, while average headline inflation is ….",
+    "That's from Blueprint.",
+    "Also at home.",
+    "President Bola Ahmed Tinubu’s 2027 Budget of Continuity, Fiscal Transformation and Accelerated Growth presents an important opportunity to strengthen the capital market as a driver of investment, enterprise development and national prosperity.",
+    "That's from Daily Trust.",
+    "Still in Nigeria.",
+    "Dangote Refinery takes 98%, as domestic crude supply compliance rises to 86% •Oil output peaks at 1.91mbpd as NUPRC eyes 2mbpd in 2027 By Obas Esiedesa, Abuja Local refineries received a total of 182.5 million barrels of crude oil under Nigeria’s Domestic Crude Supply Obligation, DCSO, in 2026, with Dangote Refinery accounting for 98 per ….",
+    "That's from Vanguard.",
+    "In other business news.",
+    "The naira appreciated by N6 against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Wednesday, December 30, 2026, closing at N1,384/$, its strongest level in four weeks.",
+    "That's from Nairametrics.",
+    "Elsewhere at home.",
+    "The Central Bank of Nigeria (CBN) has released its 2027 Macroeconomic Outlook, outlining the economic opportunities, projections and policy priorities expected to shape the country’s economic performance in the coming year.",
+    "That's from TVC News.",
+    "Now, to the global economy.",
+    "Citigroup Global Markets Holdings Medium Term Senior Notes REX 3x Long Crude Oil ETN Series N (UWTU.N) | Stock Price & Latest News.",
+    "That's from Reuters.",
+    "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+    "That's from CNBC.",
+    "And finally.",
+    "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+    "That's from Al Jazeera.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-31.mp3",
+    "seconds": 190.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-30",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 163.6,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-23",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-23",
-   "publishAt": "2026-12-23T10:30:00+01:00",
-   "createdAt": "2026-12-23T08:35:01+00:00",
-   "items": [
-    {
-     "id": "2c239cc5dd70",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Nigerian stocks gain N231.83 billion as market cap reclaims N220 trillion",
-     "summary": "The Nigerian stock market extended its gains on Tuesday, December 22, 2026, adding N231.83 billion in market value as gains in selected hospitality, industrial goods and banking stocks outweighed losses elsewhere.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/22/nigerian-stocks-gain-n231-83-billion-as-market-cap-reclaims-n220-trillion/"
-    },
-    {
-     "id": "98740336ae21",
-     "section": "local",
-     "source": "Leadership",
-     "title": "NMDPRA Plans Reconciliation Of Crude Delivered to Warri, Port Harcourt Refineries",
-     "summary": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has said it will meet with the Nigerian National Petroleum Company Limited and the Nigerian Upstream Petroleum Regulatory Authority to reconcile conflicting records on crude oil supplied to two state-owned refineries.",
-     "explain": null,
-     "link": "https://leadership.ng/nmdpra-plans-reconciliation-of-crude-delivered-to-warri-port-harcourt-refineries/"
-    },
-    {
-     "id": "8f29fb1737e3",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "SEC vows tougher sanctions for capital market violators in 2027",
-     "summary": "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/"
-    },
-    {
-     "id": "aa6b0838839d",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: Budget Of Consolidation, Legacy And Sustainable Prosperity (II)",
-     "summary": "Agriculture and Livestock Development Agriculture remains central to Jigawa State’s economic diversification and job creation.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-budget-of-consolidation-legacy-and-sustainable-prosperity-ii/"
-    },
-    {
-     "id": "896ab0eb13ad",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Economic activity sustains expansion as PMI hits 54.6pts — CBN",
-     "summary": "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/economic-activity-sustains-expansion-as-pmi-hits-54-6pts-cbn/"
-    },
-    {
-     "id": "8fb30b9eaf38",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-     "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss"
-    },
-    {
-     "id": "6ece87378fe6",
-     "section": "world",
-     "source": "CNBC",
-     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-     "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
-    },
-    {
-     "id": "b53651b3ae9e",
-     "section": "world",
-     "source": "Reuters",
-     "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Wednesday, the twenty-third of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Nigerian stocks gain N231.83 billion as market cap reclaims N220 trillion.",
-    "NMDPRA Plans Reconciliation Of Crude Delivered to Warri, Port Harcourt Refineries.",
-    "SEC vows tougher sanctions for capital market violators in 2027.",
-    "We begin at home.",
-    "The Nigerian stock market extended its gains on Tuesday, December 22, 2026, adding N231.83 billion in market value as gains in selected hospitality, industrial goods and banking stocks outweighed losses elsewhere.",
-    "That's from Nairametrics.",
-    "Also at home.",
-    "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has said it will meet with the Nigerian National Petroleum Company Limited and the Nigerian Upstream Petroleum Regulatory Authority to reconcile conflicting records on crude oil supplied to two state-owned refineries.",
-    "That's from Leadership.",
-    "Still in Nigeria.",
-    "By Peter Egwuatu The Securities and Exchange Commission (SEC) has warned that it will impose tougher sanctions on companies and market operators that deliberately violate capital market regulations from 2027, as it moves to strengthen investor protection and improve transparency in the Nigerian capital market.",
-    "That's from Vanguard.",
-    "In other business news.",
-    "Agriculture and Livestock Development Agriculture remains central to Jigawa State’s economic diversification and job creation.",
-    "That's from Leadership.",
-    "Elsewhere at home.",
-    "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
-    "That's from Vanguard.",
-    "Now, to the global economy.",
-    "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-    "That's from Al Jazeera.",
-    "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-    "That's from CNBC.",
-    "And finally.",
-    "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on.",
-    "That's from Reuters.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-23.mp3",
-    "seconds": 174.9,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-30T14:42:02+00:00"
+ "updatedAt": "2026-12-31T08:42:42+00:00"
 }
