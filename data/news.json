@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2027-01-01",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2027-01-01",
+   "publishAt": "2027-01-01T10:30:00+01:00",
+   "createdAt": "2027-01-01T08:41:08+00:00",
+   "items": [
+    {
+     "id": "8df765c117dc",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "Naira closes 2026 at N1,374/$, strongest year-end level since 2024",
+     "summary": "The naira closed 2026 at N1,374 against the US dollar at the Nigerian Foreign Exchange Market (NFEM), its strongest year-end exchange rate since 2024, based on Nairametrics' analysis of Central Bank of Nigeria (CBN) data.",
+     "explain": null,
+     "link": "https://nairametrics.com/2027/01/01/naira-closes-2026-at-n1374-strongest-year-end-level-since-2024/"
+    },
+    {
+     "id": "8a5f3d52a78a",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "CBN targets single-digit inflation in 2027 — Cardoso",
+     "summary": "The Central Bank of Nigeria (CBN) has said it will sustain efforts to reduce inflation to single digits in 2027, while pursuing lasting price stability, safeguarding the financial system and deepening financial markets.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2027/01/cbn-targets-single-digit-inflation-in-2027-cardoso/"
+    },
+    {
+     "id": "0f19da6450f7",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Banks Extend N64.14trn Credit To Economy, Deposit N261.44trn With CBN",
+     "summary": "Banks in Nigeria extended a total of N64.14 trillion in credit to key sectors of the economy in the third quarter of 2026, even as deposit money and merchant banks placed N261.44 trillion with the Central Bank of Nigeria (CBN) through its Standing Deposit Facility (SDF) during the period.",
+     "explain": null,
+     "link": "https://leadership.ng/banks-extend-n64-14trn-credit-to-economy-deposit-n261-44trn-with-cbn/"
+    },
+    {
+     "id": "b9f73be0d061",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Stock market gains 52.33% in 2026 as market capitalisation hits N230.24tn",
+     "summary": "Annual turnover reaches N10.40trn •We are witnessing a fundamental shift in the role of capital market – Popoola We cannot finance Nigeria’s economic future 90 days or 364 days at a time — NASD CEO By Peter Egwuatu The Nigerian stock market delivered a blockbuster rally in 2026, ending the trading year with the Nigerian …",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2027/01/stock-market-gains-52-33-in-2026-as-market-capitalisation-hits-n230-24tn/"
+    },
+    {
+     "id": "60e914817aa3",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "CBN Forecasts N21.18tn Fresh Borrowing In 2027",
+     "summary": "According to the apex bank projected that N16.94tn would come from the domestic debt market, while N4.24tn would be sourced externally.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2027/01/01/cbn-forecasts-n21-18tn-fresh-borrowing-in-2027/"
+    },
+    {
+     "id": "3bb5155a866f",
+     "section": "world",
+     "source": "CNBC",
+     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+     "explain": null,
+     "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+     "id": "189cef34bf93",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Trump announces 15 percent tariff on copper imports to US",
+     "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+    },
+    {
+     "id": "957323064497",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Ingles Markets, Incorporated (IMKTA.B) | Stock Price & Latest News",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iX1RLUmdwQlRJRXR4SzRoY0hnbGt5QVc3dXNUZ3k0OGo0V0R0RkdjSXN3UzFXTHlwVTV3dVlKZi1sanFaeFFXeTRoNVBQZWhpWGtkcWpfN0FMbWVGbDVPSmJGdFJhZWZWcE1PRA?oc=5"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Friday, the first of January. This is your business and economy update.",
+    "Here are the headlines.",
+    "Naira closes 2026 at N1,374/$, strongest year-end level since 2024.",
+    "CBN targets single-digit inflation in 2027 — Cardoso.",
+    "Banks Extend N64.14trn Credit To Economy, Deposit N261.44trn With CBN.",
+    "We begin at home.",
+    "The naira closed 2026 at N1,374 against the US dollar at the Nigerian Foreign Exchange Market (NFEM), its strongest year-end exchange rate since 2024, based on Nairametrics' analysis of Central Bank of Nigeria (CBN) data.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "The Central Bank of Nigeria (CBN) has said it will sustain efforts to reduce inflation to single digits in 2027, while pursuing lasting price stability, safeguarding the financial system and deepening financial markets.",
+    "That's from Vanguard.",
+    "Still in Nigeria.",
+    "Banks in Nigeria extended a total of N64.14 trillion in credit to key sectors of the economy in the third quarter of 2026, even as deposit money and merchant banks placed N261.44 trillion with the Central Bank of Nigeria (CBN) through its Standing Deposit Facility (SDF) during the period.",
+    "That's from Leadership.",
+    "In other business news.",
+    "Annual turnover reaches N10.40trn •We are witnessing a fundamental shift in the role of capital market – Popoola We cannot finance Nigeria’s economic future 90 days or 364 days at a time — NASD CEO By Peter Egwuatu The Nigerian stock market delivered a blockbuster rally in 2026, ending the trading year with the Nigerian ….",
+    "That's from Vanguard.",
+    "Elsewhere at home.",
+    "According to the apex bank projected that N16.94tn would come from the domestic debt market, while N4.24tn would be sourced externally.",
+    "That's from Channels TV.",
+    "Now, to the global economy.",
+    "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "That's from CNBC.",
+    "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Ingles Markets, Incorporated (IMKTA.B) | Stock Price & Latest News.",
+    "That's from Reuters.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2027-01-01.mp3",
+    "seconds": 180.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2026-12-31",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 156.6,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-24",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-24",
-   "publishAt": "2026-12-24T10:30:00+01:00",
-   "createdAt": "2026-12-24T08:34:15+00:00",
-   "items": [
-    {
-     "id": "2365cbcf56ea",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar to Naira exchange rate today, December 24, 2026",
-     "summary": "The Nigerian naira traded at ₦1,398.50 per dollar in early official market data on Thursday, December 24, 2026, showing slight movement as the foreign exchange market navigates heightened year-end festive demand.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-24-2026/"
-    },
-    {
-     "id": "d5345b216e8c",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "Nigerian equities gain N219.28 billion as insurance and healthcare stocks lift market",
-     "summary": "Trading on the Nigerian Exchange Limited (NGX) ended on a positive note on Wednesday, December 23, 2026, as sustained investor demand lifted equity market capitalisation by N219.28 billion to close at N220.32 trillion.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/23/nigerian-equities-gain-n219-28-billion-as-insurance-and-healthcare-stocks-lift-market/"
-    },
-    {
-     "id": "e51daac67084",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "NASS set for hectic session as Tinubu presents 2027 budget",
-     "summary": "Both chambers of the National Assembly are set for a hectic session on Tuesday next week as President Bola Ahmed Tinubu presents 2027 budget proposals …",
-     "explain": null,
-     "link": "https://blueprint.ng/nass-set-for-hectic-session-as-tinubu-presents-2027-budget/"
-    },
-    {
-     "id": "896ab0eb13ad",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Economic activity sustains expansion as PMI hits 54.6pts — CBN",
-     "summary": "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/economic-activity-sustains-expansion-as-pmi-hits-54-6pts-cbn/"
-    },
-    {
-     "id": "eb00864d2e35",
-     "section": "local",
-     "source": "Channels TV",
-     "title": "Makinde Signs ₦1.115tn 2027 Budget Of Sustained Progress Into Law",
-     "summary": "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
-     "explain": null,
-     "link": "https://www.channelstv.com/2026/12/23/makinde-signs-%e2%82%a61-115tn-2027-budget-of-sustained-progress-into-law/"
-    },
-    {
-     "id": "cc8edfd9924e",
-     "section": "world",
-     "source": "CNBC",
-     "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-     "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-    },
-    {
-     "id": "4fcc0b4fcbc6",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "Can India challenge China’s manufacturing dominance?",
-     "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss"
-    },
-    {
-     "id": "eed2883a2ff2",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Wall Street gains, oil dips after US inflation report",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Thursday, the twenty-fourth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Dollar to Naira exchange rate today, December 24, 2026.",
-    "Nigerian equities gain N219.28 billion as insurance and healthcare stocks lift market.",
-    "NASS set for hectic session as Tinubu presents 2027 budget.",
-    "We begin at home.",
-    "The Nigerian naira traded at ₦1,398.50 per dollar in early official market data on Thursday, December 24, 2026, showing slight movement as the foreign exchange market navigates heightened year-end festive demand.",
-    "That's from Vanguard.",
-    "Also at home.",
-    "Trading on the Nigerian Exchange Limited (NGX) ended on a positive note on Wednesday, December 23, 2026, as sustained investor demand lifted equity market capitalisation by N219.28 billion to close at N220.32 trillion.",
-    "That's from Nairametrics.",
-    "Still in Nigeria.",
-    "Both chambers of the National Assembly are set for a hectic session on Tuesday next week as President Bola Ahmed Tinubu presents 2027 budget proposals ….",
-    "That's from Blueprint.",
-    "In other business news.",
-    "By Elizabeth Adegbesan Economic activity in Nigeria expanded for the seventh consecutive month in December 2026, with the composite Purchasing Managers’ Index (PMI) rising to 54.6 points from 54.3 points in November, indicating sustained growth across major sectors of the economy.",
-    "That's from Vanguard.",
-    "Elsewhere at home.",
-    "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
-    "That's from Channels TV.",
-    "Now, to the global economy.",
-    "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-    "That's from CNBC.",
-    "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-    "That's from Al Jazeera.",
-    "And finally.",
-    "Wall Street gains, oil dips after US inflation report.",
-    "That's from Reuters.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-24.mp3",
-    "seconds": 169.0,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2026-12-31T14:42:32+00:00"
+ "updatedAt": "2027-01-01T08:42:41+00:00"
 }
