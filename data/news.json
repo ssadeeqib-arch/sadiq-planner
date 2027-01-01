@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2027-01-01",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2027-01-01",
+   "publishAt": "2027-01-01T17:45:00+01:00",
+   "createdAt": "2027-01-01T14:41:30+00:00",
+   "items": [
+    {
+     "id": "1eec4bfd542e",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "The media and accuracy in 2027 election coverage",
+     "summary": "With the Presidential/National Assembly polls scheduled for January 16, and the Governorship/State Houses of Assembly elections set for February 6, 2027, the stakes for democratic …",
+     "explain": null,
+     "link": "https://blueprint.ng/the-media-and-accuracy-in-2027-election-coverage/"
+    },
+    {
+     "id": "9a32e8938706",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "ACF engages Tinubu, Atiku over North, invites other candidates",
+     "summary": "The Arewa Consultative Forum (ACF) says it has engaged President Bola Ahmed Tinubu and former Vice President Atiku Abubakar ahead of the 2027 general elections as part of efforts to present the concerns and aspirations of Northern Nigeria to presidential candidates.",
+     "explain": null,
+     "link": "https://dailytrust.com/acf-engages-tinubu-atiku-over-north-invites-other-candidates/"
+    },
+    {
+     "id": "6ba447df53ec",
+     "section": "local",
+     "source": "TVC News",
+     "title": "2027: APC Rules Out Election Postponement, Says January 16 Poll Will Hold",
+     "summary": "The All Progressives Congress (APC) has ruled out the possibility of postponing the January 16, 2027 presidential election, insisting that there are no indications that the electoral timetable will be disrupted.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/2027-apc-rules-out-election-postponement-says-january-16-poll-will-hold/"
+    },
+    {
+     "id": "4a540396ffc5",
+     "section": "local",
+     "source": "Daily Trust",
+     "title": "North can’t achieve full development without peace, security – Shettima",
+     "summary": "Vice President Kashim Shettima says the North-West must overcome insecurity and restore lasting peace to unlock its economic and development potential.",
+     "explain": null,
+     "link": "https://dailytrust.com/north-cant-achieve-full-development-without-peace-security-shettima/"
+    },
+    {
+     "id": "100d57676283",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "Group condemns Okorocha over alleged disruption of Imo APC rally, demands party sanctions",
+     "summary": "The International Institute of Experts on Political Economy and Administration (IIEPEA) has condemned former Imo State Governor and Senator, Rochas Okorocha, over his alleged conduct …",
+     "explain": null,
+     "link": "https://blueprint.ng/group-condemns-okorocha-over-alleged-disruption-of-imo-apc-rally-demands-party-sanctions/"
+    },
+    {
+     "id": "e0c78d2e0350",
+     "section": "local",
+     "source": "Leadership",
+     "title": "10 Major Things In Tinubu’s New Year Message To Nigerians",
+     "summary": "President Bola Ahmed Tinubu, in his New Year message to Nigerians on January 1, 2027, outlined his administration’s priorities for the year, highlighting the economy, security, job creation, social welfare, elections and procurement reforms.",
+     "explain": null,
+     "link": "https://leadership.ng/10-major-things-in-tinubus-new-year-message-to-nigerians/"
+    },
+    {
+     "id": "db14fc427c3d",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Tinubu’s Reforms Will Ease Economic Hardship This Year – Dafinone",
+     "summary": "Senator representing Delta Central Senatorial District, Ede Dafinone, has expressed optimism that President Bola Tinubu’s economic reforms will ease the hardship facing Nigerians in 2027, predicting that their benefits will become more evident in the second and third quarters of the year.",
+     "explain": null,
+     "link": "https://leadership.ng/tinubus-reforms-will-ease-economic-hardship-this-year-dafinone/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Friday, the first of January. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "The media and accuracy in 2027 election coverage.",
+    "ACF engages Tinubu, Atiku over North, invites other candidates.",
+    "2027: APC Rules Out Election Postponement, Says January 16 Poll Will Hold.",
+    "We begin with this.",
+    "With the Presidential/National Assembly polls scheduled for January 16, and the Governorship/State Houses of Assembly elections set for February 6, 2027, the stakes for democratic ….",
+    "That's from Blueprint.",
+    "In other news.",
+    "The Arewa Consultative Forum (ACF) says it has engaged President Bola Ahmed Tinubu and former Vice President Atiku Abubakar ahead of the 2027 general elections as part of efforts to present the concerns and aspirations of Northern Nigeria to presidential candidates.",
+    "That's from Daily Trust.",
+    "Also today.",
+    "The All Progressives Congress (APC) has ruled out the possibility of postponing the January 16, 2027 presidential election, insisting that there are no indications that the electoral timetable will be disrupted.",
+    "That's from TVC News.",
+    "Elsewhere.",
+    "Vice President Kashim Shettima says the North-West must overcome insecurity and restore lasting peace to unlock its economic and development potential.",
+    "That's from Daily Trust.",
+    "Meanwhile.",
+    "The International Institute of Experts on Political Economy and Administration (IIEPEA) has condemned former Imo State Governor and Senator, Rochas Okorocha, over his alleged conduct ….",
+    "That's from Blueprint.",
+    "In another development.",
+    "President Bola Ahmed Tinubu, in his New Year message to Nigerians on January 1, 2027, outlined his administration’s priorities for the year, highlighting the economy, security, job creation, social welfare, elections and procurement reforms.",
+    "That's from Leadership.",
+    "And finally.",
+    "Senator representing Delta Central Senatorial District, Ede Dafinone, has expressed optimism that President Bola Tinubu’s economic reforms will ease the hardship facing Nigerians in 2027, predicting that their benefits will become more evident in the second and third quarters of the year.",
+    "That's from Leadership.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2027-01-01.mp3",
+    "seconds": 161.9,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2027-01-01",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 192.9,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-24",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-24",
-   "publishAt": "2026-12-24T17:45:00+01:00",
-   "createdAt": "2026-12-24T14:41:19+00:00",
-   "items": [
-    {
-     "id": "b8f07987019c",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027 elections: ADC heads to Supreme Court, insists Atiku remains presidential candidate",
-     "summary": "The African Democratic Congress (ADC) has resolved to challenge the judgment of the Court of Appeal affirming the nullification of the Senator David Mark-led leadership …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-elections-adc-heads-to-supreme-court-insists-atiku-remains-presidential-candidate/"
-    },
-    {
-     "id": "d7d6ce00fb0e",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "2027: Southeast business leaders, stakeholders back Gbajabiamila for Tinubu’s re-election",
-     "summary": "South-East business leaders, industrialists and political stakeholders have expressed support for President Bola Tinubu’s 2027 re-election bid following an engagement with the President’s Chief of …",
-     "explain": null,
-     "link": "https://blueprint.ng/2027-southeast-business-leaders-stakeholders-back-gbajabiamila-for-tinubus-re-election/"
-    },
-    {
-     "id": "6f5d85a05438",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Tinubu appoints five new permanent secretaries",
-     "summary": "Tinubu appoints five new permanent secretaries By Jide Olusola President Bola Tinubu has approved the appointment of five new permanent secretaries in the Federal Civil Service to fill vacancies across four states and the North-Central geopolitical zone.",
-     "explain": null,
-     "link": "https://dailytrust.com/tinubu-appoints-five-new-permanent-secretaries/"
-    },
-    {
-     "id": "635be343b724",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Fuel Subsidy Removal: Finance Minister Defends Tinubu’s Decision, Explains Economic Rationale",
-     "summary": "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/fuel-subsidy-removal-finance-minister-defends-tinubus-decision-explains-economic-rationale/"
-    },
-    {
-     "id": "d6f557d6dcda",
-     "section": "local",
-     "source": "Premium Times",
-     "title": "Inside the power struggle shaping Nasarawa’s 2027 governorship race",
-     "summary": "Developments in recent months suggest the rivalry is becoming increasingly hostile, with confrontations between supporters raising questions about the safety of political activities as the election approaches.",
-     "explain": null,
-     "link": "https://www.premiumtimesng.com/news/headlines/934501-inside-the-power-struggle-shaping-nasarawas-2027-governorship-race.html"
-    },
-    {
-     "id": "d5a6e78081e6",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "2027 Election: Atiku will defeat Tinubu outright — Kenneth Okonkwo",
-     "summary": "Comparing fuel and food prices before and during Tinubu’s administration, Okonkwo said the President’s economic policies had made life increasingly difficult for Nigerians.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/2027-election-atiku-will-defeat-tinubu-outright-kenneth-okonkwo/"
-    },
-    {
-     "id": "38ae1691e8ea",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Opposition parties and the burden of pre-election litigations",
-     "summary": "Disputes over party membership, primary elections and candidate eligibility threaten to weaken opposition parties ahead of Nigeria’s 2027 governorship elections.",
-     "explain": null,
-     "link": "https://dailytrust.com/opposition-parties-and-the-burden-of-pre-election-litigations/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Thursday, the twenty-fourth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "2027 elections: ADC heads to Supreme Court, insists Atiku remains presidential candidate.",
-    "2027: Southeast business leaders, stakeholders back Gbajabiamila for Tinubu’s re-election.",
-    "Tinubu appoints five new permanent secretaries.",
-    "We begin with this.",
-    "The African Democratic Congress (ADC) has resolved to challenge the judgment of the Court of Appeal affirming the nullification of the Senator David Mark-led leadership ….",
-    "That's from Blueprint.",
-    "In other news.",
-    "South-East business leaders, industrialists and political stakeholders have expressed support for President Bola Tinubu’s 2027 re-election bid following an engagement with the President’s Chief of ….",
-    "That's from Blueprint.",
-    "Also today.",
-    "Tinubu appoints five new permanent secretaries By Jide Olusola President Bola Tinubu has approved the appointment of five new permanent secretaries in the Federal Civil Service to fill vacancies across four states and the North-Central geopolitical zone.",
-    "That's from Daily Trust.",
-    "Elsewhere.",
-    "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
-    "That's from TVC News.",
-    "Meanwhile.",
-    "Developments in recent months suggest the rivalry is becoming increasingly hostile, with confrontations between supporters raising questions about the safety of political activities as the election approaches.",
-    "That's from Premium Times.",
-    "In another development.",
-    "Comparing fuel and food prices before and during Tinubu’s administration, Okonkwo said the President’s economic policies had made life increasingly difficult for Nigerians.",
-    "That's from Vanguard.",
-    "And finally.",
-    "Disputes over party membership, primary elections and candidate eligibility threaten to weaken opposition parties ahead of Nigeria’s 2027 governorship elections.",
-    "That's from Daily Trust.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-24.mp3",
-    "seconds": 156.6,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2027-01-01T08:42:41+00:00"
+ "updatedAt": "2027-01-01T14:42:23+00:00"
 }
