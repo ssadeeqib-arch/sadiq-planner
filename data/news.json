@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "business-2027-01-02",
+   "kind": "business",
+   "title": "Business & Economy",
+   "date": "2027-01-02",
+   "publishAt": "2027-01-02T10:30:00+01:00",
+   "createdAt": "2027-01-02T08:41:44+00:00",
+   "items": [
+    {
+     "id": "1867d794bb01",
+     "section": "local",
+     "source": "Nairametrics",
+     "title": "CBN projects Nigeria’s debt-to-GDP ratio to ease to 31.69% despite N21.18 trillion new borrowing",
+     "summary": "The Central Bank of Nigeria (CBN) has projected that Nigeria’s public debt-to-GDP ratio will decline marginally to 31.69% by the end of 2027, from 31.78% at the end of June 2026, despite an anticipated N21.18 trillion in additional borrowing.",
+     "explain": null,
+     "link": "https://nairametrics.com/2027/01/01/cbn-projects-nigerias-debt-to-gdp-ratio-to-ease-to-31-69-despite-n21-18-trillion-new-borrowing/"
+    },
+    {
+     "id": "7a3c071348e9",
+     "section": "local",
+     "source": "BusinessDay",
+     "title": "Oil prices expected to open at near $100 a barrel, analysts warn",
+     "summary": "US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with markets closely watching for any Iranian attacks on regional energy infrastructure. read more Oil prices expected to open at near $100 a barrel, analysts warn",
+     "explain": null,
+     "link": "https://businessday.ng/news-2/article/oil-prices-expected-to-open-at-near-100-a-barrel-analysts-warn/"
+    },
+    {
+     "id": "8a5f3d52a78a",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "CBN targets single-digit inflation in 2027 — Cardoso",
+     "summary": "The Central Bank of Nigeria (CBN) has said it will sustain efforts to reduce inflation to single digits in 2027, while pursuing lasting price stability, safeguarding the financial system and deepening financial markets.",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2027/01/cbn-targets-single-digit-inflation-in-2027-cardoso/"
+    },
+    {
+     "id": "2b7ccf2165b0",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Oil Makes Year-end Twist: Brent Jumps 7% to $90 on Trump’s Iran Strike Fears",
+     "summary": "Renewed fears of U.S. strikes on Iran powered Brent crude to a 7.1 per cent gain on December 31, 2026, lifting the March 2027 contract by $6.01 to settle at $90.33 a barrel in thin year-end trading.",
+     "explain": null,
+     "link": "https://leadership.ng/oil-makes-year-end-twist-brent-jumps-7-to-90-on-trumps-iran-strike-fears/"
+    },
+    {
+     "id": "b9f73be0d061",
+     "section": "local",
+     "source": "Vanguard",
+     "title": "Stock market gains 52.33% in 2026 as market capitalisation hits N230.24tn",
+     "summary": "Annual turnover reaches N10.40trn •We are witnessing a fundamental shift in the role of capital market – Popoola We cannot finance Nigeria’s economic future 90 days or 364 days at a time — NASD CEO By Peter Egwuatu The Nigerian stock market delivered a blockbuster rally in 2026, ending the trading year with the Nigerian …",
+     "explain": null,
+     "link": "https://www.vanguardngr.com/2027/01/stock-market-gains-52-33-in-2026-as-market-capitalisation-hits-n230-24tn/"
+    },
+    {
+     "id": "46165fbaffb8",
+     "section": "world",
+     "source": "Reuters",
+     "title": "Citigroup Global Markets Holdings Medium Term Senior Notes REX 3x Long Crude Oil ETN Series N (UWTU.N) | Stock Price & Latest News",
+     "summary": "",
+     "explain": null,
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaMnN5eUtNc0stQS1NeGlJTnQ1Wm5SaUIydnFCZHJ3bE90bkVadDdqTnI2dHowcE1xYzc1QW9lSzR6X1ZCUnp6UXZlWlVGYk9weXM1RG84YWc5VWREalh6OVl2RXBQSXV6RGhSbg?oc=5"
+    },
+    {
+     "id": "eabfe628005f",
+     "section": "world",
+     "source": "Al Jazeera",
+     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+     "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+     "explain": null,
+     "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss"
+    },
+    {
+     "id": "ade397af5f39",
+     "section": "world",
+     "source": "BBC News",
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+     "explain": null,
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "script": [
+    "Good morning, Sadiq. It's Saturday, the second of January. This is your business and economy update.",
+    "Here are the headlines.",
+    "CBN projects Nigeria’s debt-to-GDP ratio to ease to 31.69% despite N21.18 trillion new borrowing.",
+    "Oil prices expected to open at near $100 a barrel, analysts warn.",
+    "CBN targets single-digit inflation in 2027 — Cardoso.",
+    "We begin at home.",
+    "The Central Bank of Nigeria (CBN) has projected that Nigeria’s public debt-to-GDP ratio will decline marginally to 31.69% by the end of 2027, from 31.78% at the end of June 2026, despite an anticipated N21.18 trillion in additional borrowing.",
+    "That's from Nairametrics.",
+    "Also at home.",
+    "US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with markets closely watching for any Iranian attacks on regional energy infrastructure. read more Oil prices expected to open at near $100 a barrel, analysts warn.",
+    "That's from BusinessDay.",
+    "Still in Nigeria.",
+    "The Central Bank of Nigeria (CBN) has said it will sustain efforts to reduce inflation to single digits in 2027, while pursuing lasting price stability, safeguarding the financial system and deepening financial markets.",
+    "That's from Vanguard.",
+    "In other business news.",
+    "Renewed fears of U.S. strikes on Iran powered Brent crude to a 7.1 per cent gain on December 31, 2026, lifting the March 2027 contract by $6.01 to settle at $90.33 a barrel in thin year-end trading.",
+    "That's from Leadership.",
+    "Elsewhere at home.",
+    "Annual turnover reaches N10.40trn •We are witnessing a fundamental shift in the role of capital market – Popoola We cannot finance Nigeria’s economic future 90 days or 364 days at a time — NASD CEO By Peter Egwuatu The Nigerian stock market delivered a blockbuster rally in 2026, ending the trading year with the Nigerian ….",
+    "That's from Vanguard.",
+    "Now, to the global economy.",
+    "Citigroup Global Markets Holdings Medium Term Senior Notes REX 3x Long Crude Oil ETN Series N (UWTU.N) | Stock Price & Latest News.",
+    "That's from Reuters.",
+    "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+    "That's from Al Jazeera.",
+    "And finally.",
+    "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+    "That's from BBC News.",
+    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2027-01-02.mp3",
+    "seconds": 195.1,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "politics-2027-01-01",
    "kind": "politics",
    "title": "Politics & General News",
@@ -1681,125 +1799,7 @@
     "seconds": 174.5,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "business-2026-12-25",
-   "kind": "business",
-   "title": "Business & Economy",
-   "date": "2026-12-25",
-   "publishAt": "2026-12-25T10:30:00+01:00",
-   "createdAt": "2026-12-25T08:41:05+00:00",
-   "items": [
-    {
-     "id": "e66d85d309b6",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Manufacturers seek lower interest rates, N1trn fund to drive 2027 growth",
-     "summary": "By Yinka Kolawole The Manufacturers Association of Nigeria (MAN) has projected improved manufacturing performance in 2027, targeting growth of between 3.9 and five per cent and capacity utilisation of 62 to 64 per cent, while calling for lower interest rates, cheaper energy and the immediate release of the N1 trillion Manufacturing Stabilisation Fund.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/manufacturers-seek-lower-interest-rates-n1trn-fund-to-drive-2027-growth-2/"
-    },
-    {
-     "id": "8f1f4f9b5559",
-     "section": "local",
-     "source": "Nairametrics",
-     "title": "MAN projects naira at N1,380–N1,420/$ in 2027, warns of slide to N1,600/$",
-     "summary": "The Manufacturers Association of Nigeria (MAN) has projected that the naira will exchange between N1,380 and N1,420 to the dollar in 2027 under its base-case scenario, while warning that election-related capital flight and declining oil receipts could push the currency to as weak as N1,600/$.",
-     "explain": null,
-     "link": "https://nairametrics.com/2026/12/25/man-projects-naira-at-n1380-n1420-in-2027-warns-of-slide-to-n1600/"
-    },
-    {
-     "id": "d0c6cba60167",
-     "section": "local",
-     "source": "Vanguard",
-     "title": "Dollar to Naira exchange rate today, December 25, 2026",
-     "summary": "The Nigerian naira enters the Christmas holiday holding near N1,393.41 per US dollar in official market tracking, reflecting a slight rebound from mid-week pressure, even as street-level rates in the parallel market remain significantly wider.",
-     "explain": null,
-     "link": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-25-2026/"
-    },
-    {
-     "id": "635be343b724",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Fuel Subsidy Removal: Finance Minister Defends Tinubu’s Decision, Explains Economic Rationale",
-     "summary": "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/fuel-subsidy-removal-finance-minister-defends-tinubus-decision-explains-economic-rationale/"
-    },
-    {
-     "id": "85e329cc6bd0",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Delta Flight Slides Off Taxiway At Minneapolis Airport, Disrupts Christmas Eve Travel",
-     "summary": "A Seattle-bound Delta Air Lines flight has slid off a taxiway at Minneapolis–St. Paul International Airport in the United States, prompting an aviation safety response and disrupting Christmas Eve travel.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/delta-flight-slides-off-taxiway-at-minneapolis-airport-disrupts-christmas-eve-travel/"
-    },
-    {
-     "id": "62b05cd0641b",
-     "section": "world",
-     "source": "CNBC",
-     "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-     "summary": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy.",
-     "explain": null,
-     "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
-    },
-    {
-     "id": "a13068853f50",
-     "section": "world",
-     "source": "Al Jazeera",
-     "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-     "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-     "explain": null,
-     "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss"
-    },
-    {
-     "id": "e8764ae6baf4",
-     "section": "world",
-     "source": "Reuters",
-     "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-     "summary": "",
-     "explain": null,
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
-    }
-   ],
-   "script": [
-    "Good morning, Sadiq. It's Friday, the twenty-fifth of December. This is your business and economy update.",
-    "Here are the headlines.",
-    "Manufacturers seek lower interest rates, N1trn fund to drive 2027 growth.",
-    "MAN projects naira at N1,380–N1,420/$ in 2027, warns of slide to N1,600/$.",
-    "Dollar to Naira exchange rate today, December 25, 2026.",
-    "We begin at home.",
-    "By Yinka Kolawole The Manufacturers Association of Nigeria (MAN) has projected improved manufacturing performance in 2027, targeting growth of between 3.9 and five per cent and capacity utilisation of 62 to 64 per cent, while calling for lower interest rates, cheaper energy and the immediate release of the N1 trillion Manufacturing Stabilisation Fund.",
-    "That's from Vanguard.",
-    "Also at home.",
-    "The Manufacturers Association of Nigeria (MAN) has projected that the naira will exchange between N1,380 and N1,420 to the dollar in 2027 under its base-case scenario, while warning that election-related capital flight and declining oil receipts could push the currency to as weak as N1,600/$.",
-    "That's from Nairametrics.",
-    "Still in Nigeria.",
-    "The Nigerian naira enters the Christmas holiday holding near N1,393.41 per US dollar in official market tracking, reflecting a slight rebound from mid-week pressure, even as street-level rates in the parallel market remain significantly wider.",
-    "That's from Vanguard.",
-    "In other business news.",
-    "The Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele, has explained the economic considerations behind the removal of petrol subsidy by President Bola Tinubu in 2023, insisting that structural reforms are necessary to achieve long-term economic stability and sustainable growth.",
-    "That's from TVC News.",
-    "Elsewhere at home.",
-    "A Seattle-bound Delta Air Lines flight has slid off a taxiway at Minneapolis–St. Paul International Airport in the United States, prompting an aviation safety response and disrupting Christmas Eve travel.",
-    "That's from TVC News.",
-    "Now, to the global economy.",
-    "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy.",
-    "That's from CNBC.",
-    "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-    "That's from Al Jazeera.",
-    "And finally.",
-    "Oil steady as Iran fears ease; crude set for 40% annual gain.",
-    "That's from Reuters.",
-    "That's your business and economy update. The full stories are in your planner. Have a productive day, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/business-2026-12-25.mp3",
-    "seconds": 192.9,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2027-01-01T14:42:23+00:00"
+ "updatedAt": "2027-01-02T08:42:44+00:00"
 }
