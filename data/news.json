@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "id": "politics-2027-01-02",
+   "kind": "politics",
+   "title": "Politics & General News",
+   "date": "2027-01-02",
+   "publishAt": "2027-01-02T17:45:00+01:00",
+   "createdAt": "2027-01-02T14:41:15+00:00",
+   "items": [
+    {
+     "id": "091dda413ba1",
+     "section": "local",
+     "source": "Channels TV",
+     "title": "2027 Polls: SDP Pledges To End Foreign Dependence, Prioritise Security, Education",
+     "summary": "The party's Vice Presidential Candidate, Dr. Usman Bugaje, pledged on Saturday during the SDP presidential campaign rally and the launch of the book \"Farewell to Poverty and Insecurity: A New Nigeria is Arising\" written by the party's presidential candidate, Adewole Adebayo, in Katsina.",
+     "explain": null,
+     "link": "https://www.channelstv.com/2027/01/02/2027-polls-sdp-pledges-to-end-foreign-dependence-prioritise-security-education/"
+    },
+    {
+     "id": "44dea64fe207",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027: Northern group backs Tinubu’s re-election, says North must benefit from reforms",
+     "summary": "Commends A4A for rallying support for President …Urges northerners to uphold zoning arrangement, insists prosperity must reach grassroots The prominent group, APC Northern Progressive Network …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-northern-group-backs-tinubus-re-election-says-north-must-benefit-from-reforms/"
+    },
+    {
+     "id": "41fcca0e26cf",
+     "section": "local",
+     "source": "Leadership",
+     "title": "2027: ‘Tinubu Will Be Betrayed’ — Prophet Joshua Iginla Releases Fresh Prophecies",
+     "summary": "The Founder & Senior Pastor of Champions Royal Assembly, Prophet Joshua Iginla, has predicted that President Bola Tinubu will face betrayal ahead of the 2027 general election, while former Labour Party presidential candidate, Peter Obi, will experience increased political support.",
+     "explain": null,
+     "link": "https://leadership.ng/2027-tinubu-will-be-betrayed-prophet-joshua-iginla-releases-fresh-prophecies/"
+    },
+    {
+     "id": "e0609c453804",
+     "section": "local",
+     "source": "Leadership",
+     "title": "Ex-Speakers Pledge 9m Votes For Tinubu’s Re-Election, Adopt Him As APC Candidate",
+     "summary": "Former Speakers and Deputy Speakers of the House of Representatives have pledged to mobilise at least nine million votes for President Bola Tinubu’s re-election in 2027, while adopting him as the All Progressives Congress (APC) presidential candidate.",
+     "explain": null,
+     "link": "https://leadership.ng/ex-speakers-pledge-9m-votes-for-tinubus-re-election-adopt-him-as-apc-candidate/"
+    },
+    {
+     "id": "12e038725fdf",
+     "section": "local",
+     "source": "Blueprint",
+     "title": "2027 elections: What God told me about Tinubu – Umahi",
+     "summary": "Minister of Works, David Umahi, has claimed that God revealed to him that President Bola Tinubu would win all 13 local government areas of Ebonyi …",
+     "explain": null,
+     "link": "https://blueprint.ng/2027-elections-what-god-told-me-about-tinubu-umahi/"
+    },
+    {
+     "id": "7123d27db5c7",
+     "section": "local",
+     "source": "Punch",
+     "title": "Gombe-led ADC faction gives INEC 48 hours to delist Atiku, others",
+     "summary": "The Gombe-led ADC faction gave INEC 48 hours to delist Atiku and other Mark-led candidates, threatening court action and protests at INEC offices nationwid Read More: https://punchng.com/gombe-led-adc-faction-gives-inec-48-hours-to-delist-atiku-others/",
+     "explain": null,
+     "link": "https://punchng.com/gombe-led-adc-faction-gives-inec-48-hours-to-delist-atiku-others/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+     "id": "37eb71af813a",
+     "section": "local",
+     "source": "TVC News",
+     "title": "Tinubu Emerges Africa’s Second-Best Performing President In 2026 Economic Scorecard",
+     "summary": "President Bola Tinubu has been ranked second among 13 African leaders in a newsroom assessment of economic performance in 2026, placing behind Zambia’s President Hakainde Hichilema, who emerged top of the ranking.",
+     "explain": null,
+     "link": "https://www.tvcnews.tv/tinubu-emerges-africas-second-best-performing-president-in-2026-economic-scorecard/"
+    }
+   ],
+   "script": [
+    "Good evening, Sadiq. It's Saturday, the second of January. Here is your news update from across Nigeria.",
+    "The headlines.",
+    "2027 Polls: SDP Pledges To End Foreign Dependence, Prioritise Security, Education.",
+    "2027: Northern group backs Tinubu’s re-election, says North must benefit from reforms.",
+    "2027: ‘Tinubu Will Be Betrayed’ — Prophet Joshua Iginla Releases Fresh Prophecies.",
+    "We begin with this.",
+    "The party's Vice Presidential Candidate, Dr. Usman Bugaje, pledged on Saturday during the SDP presidential campaign rally and the launch of the book \"Farewell to Poverty and Insecurity: A New Nigeria is Arising\" written by the party's presidential candidate, Adewole Adebayo, in Katsina.",
+    "That's from Channels TV.",
+    "In other news.",
+    "Commends A4A for rallying support for President …Urges northerners to uphold zoning arrangement, insists prosperity must reach grassroots The prominent group, APC Northern Progressive Network ….",
+    "That's from Blueprint.",
+    "Also today.",
+    "The Founder & Senior Pastor of Champions Royal Assembly, Prophet Joshua Iginla, has predicted that President Bola Tinubu will face betrayal ahead of the 2027 general election, while former Labour Party presidential candidate, Peter Obi, will experience increased political support.",
+    "That's from Leadership.",
+    "Elsewhere.",
+    "Former Speakers and Deputy Speakers of the House of Representatives have pledged to mobilise at least nine million votes for President Bola Tinubu’s re-election in 2027, while adopting him as the All Progressives Congress (APC) presidential candidate.",
+    "That's from Leadership.",
+    "Meanwhile.",
+    "Minister of Works, David Umahi, has claimed that God revealed to him that President Bola Tinubu would win all 13 local government areas of Ebonyi ….",
+    "That's from Blueprint.",
+    "In another development.",
+    "The Gombe-led ADC faction gave INEC 48 hours to delist Atiku and other Mark-led candidates, threatening court action and protests at INEC offices nationwid Read More: https://punchng.com/gombe-led-adc-faction-gives-inec-48-hours-to-delist-atiku-others/.",
+    "That's from Punch.",
+    "And finally.",
+    "President Bola Tinubu has been ranked second among 13 African leaders in a newsroom assessment of economic performance in 2026, placing behind Zambia’s President Hakainde Hichilema, who emerged top of the ranking.",
+    "That's from TVC News.",
+    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
+   ],
+   "audio": {
+    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2027-01-02.mp3",
+    "seconds": 173.5,
+    "voice": "af_heart"
+   }
+  },
+  {
    "id": "business-2027-01-02",
    "kind": "business",
    "title": "Business & Economy",
@@ -1692,114 +1799,7 @@
     "seconds": 189.0,
     "voice": "af_heart"
    }
-  },
-  {
-   "id": "politics-2026-12-25",
-   "kind": "politics",
-   "title": "Politics & General News",
-   "date": "2026-12-25",
-   "publishAt": "2026-12-25T17:45:00+01:00",
-   "createdAt": "2026-12-25T14:41:13+00:00",
-   "items": [
-    {
-     "id": "8b1261337441",
-     "section": "local",
-     "source": "TVC News",
-     "title": "ADC Crisis: Keyamo Says Party May Be Unable To Upload Polling Agents, Sign Election Results",
-     "summary": "Minister of Aviation and Aerospace Development, Festus Keyamo, has warned that the African Democratic Congress (ADC) faces serious legal and organisational challenges ahead of the 2027 general elections, following a Court of Appeal judgment on its leadership dispute.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/adc-crisis-keyamo-says-party-may-be-unable-to-upload-polling-agents-sign-election-results/"
-    },
-    {
-     "id": "d12ab6af61ca",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Opposition threatens mass protests",
-     "summary": "Different reactions have continued to trail Wednesday’s judgement on the leadership of the African Democratic Congress (ADC), and the recent scrutiny focused on the presidential candidate of the Nigeria Democratic Congress (ADC), Peter Obi, with the coalition of opposition parties threatening to mobilise Nigerians for a peaceful nationwide protest if they are not given the …",
-     "explain": null,
-     "link": "https://dailytrust.com/opposition-threatens-mass-protests/"
-    },
-    {
-     "id": "1d9f6513fd09",
-     "section": "local",
-     "source": "Daily Trust",
-     "title": "Tinubu, governors’ Christmas message",
-     "summary": "President Bola Ahmed Tinubu and several governors have extended their felicitations to Christians on the occasion of Christmas.",
-     "explain": null,
-     "link": "https://dailytrust.com/tinubu-governors-christmas-message/"
-    },
-    {
-     "id": "ecefe738d264",
-     "section": "local",
-     "source": "Leadership",
-     "title": "2027: APC Reschedules North East Town Hall, Mobilisation Rally for Tinubu to Dec 30",
-     "summary": "The Parliamentary Mobilisation Directorate (North East Zone) of the All Progressives Congress (APC) Presidential Campaign Council has rescheduled its North East Zonal Town Hall Meeting and Mobilisation Rally for the re-election of President Bola Ahmed Tinubu to Tuesday, December 30, 2026.",
-     "explain": null,
-     "link": "https://leadership.ng/2027-apc-reschedules-north-east-town-hall-mobilisation-rally-for-tinubu-to-dec-30/"
-    },
-    {
-     "id": "6850164b27bc",
-     "section": "local",
-     "source": "TVC News",
-     "title": "Christmas: Adamawa Bishop Urges FG To Strengthen Border Security After Attacks",
-     "summary": "The Bishop of Yola Diocese, Most Reverend Stephen Mamza, has urged the Federal Government to strengthen security along Nigeria’s borders, particularly around vulnerable communities in Gombi, Hong and Madagali Local Government Areas of Adamawa State, following recent attacks.",
-     "explain": null,
-     "link": "https://www.tvcnews.tv/christmas-adamawa-bishop-urges-fg-to-strengthen-border-security-after-attacks/"
-    },
-    {
-     "id": "a7a7a4803f62",
-     "section": "local",
-     "source": "Blueprint",
-     "title": "Aliyu knocks opposition, says Tinubu not anti-North",
-     "summary": "Sokoto State Governor, Dr Ahmed Aliyu, has dismissed opposition claims that President Bola Ahmed Tinubu is anti-North, describing the allegation as false, misleading and an …",
-     "explain": null,
-     "link": "https://blueprint.ng/aliyu-knocks-opposition-says-tinubu-not-anti-north/"
-    },
-    {
-     "id": "ffd49829205c",
-     "section": "local",
-     "source": "Leadership",
-     "title": "Sowore Calls Peter Obi ‘Packaged Fraud’, Compares Him To Tinubu, Atiku",
-     "summary": "The presidential candidate of the African Action Congress (AAC), Omoyele Sowore, has described his counterpart from the Nigeria Democratic Congress (NDC), Peter Obi, as a “packaged fraud.” Sowore accused Obi of failing to adequately respond to allegations questioning his integrity, insisting that the former Anambra State governor was no different from President Bola Tinubu …",
-     "explain": null,
-     "link": "https://leadership.ng/sowore-calls-peter-obi-packaged-fraud-compares-him-to-tinubu-atiku/"
-    }
-   ],
-   "script": [
-    "Good evening, Sadiq. It's Friday, the twenty-fifth of December. Here is your news update from across Nigeria.",
-    "The headlines.",
-    "ADC Crisis: Keyamo Says Party May Be Unable To Upload Polling Agents, Sign Election Results.",
-    "Opposition threatens mass protests.",
-    "Tinubu, governors’ Christmas message.",
-    "We begin with this.",
-    "Minister of Aviation and Aerospace Development, Festus Keyamo, has warned that the African Democratic Congress (ADC) faces serious legal and organisational challenges ahead of the 2027 general elections, following a Court of Appeal judgment on its leadership dispute.",
-    "That's from TVC News.",
-    "In other news.",
-    "Different reactions have continued to trail Wednesday’s judgement on the leadership of the African Democratic Congress (ADC), and the recent scrutiny focused on the presidential candidate of the Nigeria Democratic Congress (ADC), Peter Obi, with the coalition of opposition parties threatening to mobilise Nigerians for a peaceful nationwide protest if they are not given the ….",
-    "That's from Daily Trust.",
-    "Also today.",
-    "President Bola Ahmed Tinubu and several governors have extended their felicitations to Christians on the occasion of Christmas.",
-    "That's from Daily Trust.",
-    "Elsewhere.",
-    "The Parliamentary Mobilisation Directorate (North East Zone) of the All Progressives Congress (APC) Presidential Campaign Council has rescheduled its North East Zonal Town Hall Meeting and Mobilisation Rally for the re-election of President Bola Ahmed Tinubu to Tuesday, December 30, 2026.",
-    "That's from Leadership.",
-    "Meanwhile.",
-    "The Bishop of Yola Diocese, Most Reverend Stephen Mamza, has urged the Federal Government to strengthen security along Nigeria’s borders, particularly around vulnerable communities in Gombi, Hong and Madagali Local Government Areas of Adamawa State, following recent attacks.",
-    "That's from TVC News.",
-    "In another development.",
-    "Sokoto State Governor, Dr Ahmed Aliyu, has dismissed opposition claims that President Bola Ahmed Tinubu is anti-North, describing the allegation as false, misleading and an ….",
-    "That's from Blueprint.",
-    "And finally.",
-    "The presidential candidate of the African Action Congress (AAC), Omoyele Sowore, has described his counterpart from the Nigeria Democratic Congress (NDC), Peter Obi, as a “packaged fraud.” Sowore accused Obi of failing to adequately respond to allegations questioning his integrity, insisting that the former Anambra State governor was no different from President Bola Tinubu ….",
-    "That's from Leadership.",
-    "And that's the news for this evening. The full stories are in your planner. Have a peaceful evening, Sadiq."
-   ],
-   "audio": {
-    "url": "https://github.com/ssadeeqib-arch/sadiq-planner/releases/download/media/politics-2026-12-25.mp3",
-    "seconds": 174.5,
-    "voice": "af_heart"
-   }
   }
  ],
- "updatedAt": "2027-01-02T08:42:44+00:00"
+ "updatedAt": "2027-01-02T14:42:44+00:00"
 }
